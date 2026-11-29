@@ -28,7 +28,7 @@
     document.documentElement.setAttribute("data-theme", theme);
     if (persist) writeCookie(THEME_COOKIE, theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#121316" : "#b71c1c");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#121018" : "#8a1548");
     document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-theme-set") === theme ? "true" : "false");
     });
@@ -536,12 +536,12 @@
     if (isNaN(index)) index = 0;
     var timer = null;
     var faces = [
-      {name:"RG Luffy",href:"/decklists/rg-luffy.html",img:"/img/cards/OP13/OP13-001.webp"},
-      {name:"RG Luffy",href:"/decklists/rg-luffy.html",img:"/img/cards/OP13/OP13-001.webp"},
+      {name:"Saint Gunko",href:"/decklists/saint-gunko.html",img:"/img/cards/OP18/OP18-060.webp"},
+      {name:"OP18 Luffy",href:"/decklists/op18-luffy.html",img:"/img/cards/OP18/OP18-022.webp"},
       {name:"Rocks D. Xebec",href:"/decklists/op17/rocks-d-xebec.html",img:"/img/cards/OP17/OP17-039.webp"},
-      {name:"Enel",href:"/decklists/op05-enel.html",img:"/img/cards/OP05/OP05-098.webp"},
-      {name:"Kaido",href:"/decklists/op17/kaido.html",img:"/img/cards/OP17/OP17-058.webp"},
-      {name:"Boa Hancock",href:"/decklists/boa-hancock.html",img:"/img/cards/OP14/OP14-041.webp"}
+      {name:"Enel",href:"/decklists/enel.html",img:"/img/cards/OP15/OP15-058.webp"},
+      {name:"Franky",href:"/decklists/franky-op18.html",img:"/img/cards/OP18/OP18-021.webp"},
+      {name:"Spandam",href:"/decklists/spandam.html",img:"/img/cards/OP18/OP18-079.webp"}
     ];
 
     function setCard(i) {
@@ -597,6 +597,75 @@
     setCard(index);
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     play();
+  }
+
+  function initCardHover() {
+    var fine = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    if (!fine) return;
+    var pop = document.getElementById("opdl-card-pop");
+    if (!pop) {
+      pop = document.createElement("img");
+      pop.id = "opdl-card-pop";
+      pop.alt = "";
+      pop.setAttribute("aria-hidden", "true");
+      document.body.appendChild(pop);
+    }
+    var current = null;
+    var pad = 12;
+    var gap = 18;
+    function move(e) {
+      var w = pop.naturalWidth ? Math.min(240, pop.naturalWidth) : (pop.offsetWidth || 240);
+      var h = pop.offsetHeight || 336;
+      if (pop.naturalWidth && pop.naturalHeight) {
+        w = Math.min(240, window.innerWidth * 0.72);
+        h = w * (pop.naturalHeight / pop.naturalWidth);
+        if (h > window.innerHeight * 0.72) {
+          h = window.innerHeight * 0.72;
+          w = h * (pop.naturalWidth / pop.naturalHeight);
+        }
+      }
+      var x = e.clientX + gap;
+      var y = e.clientY + gap;
+      if (x + w > window.innerWidth - pad) x = e.clientX - w - gap;
+      if (y + h > window.innerHeight - pad) y = e.clientY - h - gap;
+      if (x < pad) x = pad;
+      if (y < pad) y = pad;
+      pop.style.width = Math.round(w) + "px";
+      pop.style.left = Math.round(x) + "px";
+      pop.style.top = Math.round(y) + "px";
+    }
+    function show(line, e) {
+      var src = line.querySelector(".card-pop");
+      if (!src) return;
+      var url = src.currentSrc || src.getAttribute("src") || "";
+      if (!url) return;
+      if (pop.getAttribute("src") !== url) pop.src = url;
+      pop.alt = src.getAttribute("alt") || "";
+      current = line;
+      pop.classList.add("is-on");
+      move(e);
+    }
+    function hide() {
+      current = null;
+      pop.classList.remove("is-on");
+    }
+    document.addEventListener("pointerover", function (e) {
+      var line = e.target && e.target.closest && e.target.closest(".text-line");
+      if (!line) return;
+      show(line, e);
+    });
+    document.addEventListener("pointermove", function (e) {
+      if (!current) return;
+      var line = e.target && e.target.closest && e.target.closest(".text-line");
+      if (line !== current) return;
+      move(e);
+    });
+    document.addEventListener("pointerout", function (e) {
+      if (!current) return;
+      var next = e.relatedTarget;
+      if (next && current.contains(next)) return;
+      hide();
+    });
   }
 
   var VIGNETTE_ANCHOR = [
@@ -797,6 +866,7 @@
     initAllListFilters();
     initSiteSearch();
     initHomeSplash();
+    initCardHover();
     bindCardImageFallback();
     markVignetteLinks(document);
   }

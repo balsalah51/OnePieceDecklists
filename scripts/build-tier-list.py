@@ -572,7 +572,12 @@ def aggregate(stats: dict[str, dict]) -> tuple[list[dict], dict[str, dict]]:
         if lid in BANNED_LEADERS:
             tier = "Unranked"
         else:
-            if hits.get(lid, 0) < 2 and s.get("recent_top8", 0) == 0 and s.get("recent_lists", 0) < 4:
+            if (
+                not seo.is_new_set_leader(lid)
+                and hits.get(lid, 0) < 2
+                and s.get("recent_top8", 0) == 0
+                and s.get("recent_lists", 0) < 4
+            ):
                 continue
             if score >= 32:
                 tier = "S"
@@ -604,8 +609,28 @@ def aggregate(stats: dict[str, dict]) -> tuple[list[dict], dict[str, dict]]:
                 **s,
             }
         )
+    present = {r["id"] for r in ranked}
+    for lid, L in BY_ID.items():
+        if lid in present or lid in BANNED_LEADERS or not seo.is_new_set_leader(lid):
+            continue
+        s = stats.get(lid) or {}
+        ranked.append(
+            {
+                "id": lid,
+                "name": L["name"],
+                "href": "/" + L["page"],
+                "image": leader_img(lid),
+                "color": L.get("color") or "",
+                "color_label": color_name(L),
+                "tier": "C",
+                "score": 0,
+                "sources": 0,
+                "votes": {},
+                **s,
+            }
+        )
     ranked.sort(
-        key=lambda r: (order.get(r["tier"], 99), -r["score"], -r["recent_top8"], -r["recent_lists"], r["name"])
+        key=lambda r: (order.get(r["tier"], 99), -r["score"], -r.get("recent_top8") or 0, -r.get("recent_lists") or 0, r["name"])
     )
     return sources, {r["id"]: r for r in ranked}
 
@@ -633,8 +658,9 @@ def render_board(rows: list[dict]) -> str:
                 note = f"{r['recent_top8']} recent top 8s"
             else:
                 note = f"{r['recent_lists']} recent lists"
+            tile_class = html.escape((r.get("color") or "") + seo.new_set_class(r.get("id") or ""))
             cards.append(
-                f"""            <a class="tier-leader {html.escape(r['color'])}" href="{html.escape(r['href'], quote=True)}">
+                f"""            <a class="tier-leader {tile_class}" href="{html.escape(r['href'], quote=True)}">
               <img src="{html.escape(r['image'], quote=True)}" alt="{html.escape(r['name'])} leader card" width="86" height="120" loading="lazy" />
               <div class="name">{html.escape(r['name'])}</div>
               <div class="meta">{html.escape(note)}</div>
@@ -758,6 +784,10 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
                 "Why are RG Luffy and Mihawk unranked?",
                 "Both leaders are banned in constructed, so they sit in an unranked section instead of S through D.",
             ),
+            (
+                f"Why do {seo.NEW_SET} leaders have a red border?",
+                f"The red border marks the newest English set. When the next set releases, the highlight moves off {seo.NEW_SET}.",
+            ),
         ]
     )
     head = (
@@ -793,7 +823,7 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
         <div class="crumb"><a href="/">Home</a> / Tier List</div>
         <h2>OP-18 Meta tier list</h2>
         <p>{html.escape(intro)}</p>
-        <p class="muted">Updated {date.today().isoformat()}. Leader pictures link to the 50-card lists on this site.</p>
+        <p class="muted">Updated {date.today().isoformat()}. Leader pictures link to the 50-card lists on this site. {html.escape(seo.NEW_SET)} leaders have a red border while they are the new set.</p>
         <div class="tier-board" aria-label="OP-18 leader tier list">
 {board}
         </div>
@@ -815,6 +845,10 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
           <details>
             <summary>Why are RG Luffy and Mihawk unranked?</summary>
             <p>RG Luffy (OP13-001) and Mihawk (OP14-020) are banned in constructed. They stay on the board in an unranked row so you can still open their hosted lists, but they are not part of the current ranking.</p>
+          </details>
+          <details>
+            <summary>Why do some leaders have a red border?</summary>
+            <p>Red borders mark leaders from the newest English set ({html.escape(seo.NEW_SET)}). When the next set releases, that highlight moves to the new leaders.</p>
           </details>
         </section>
       </div>

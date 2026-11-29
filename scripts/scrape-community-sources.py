@@ -131,30 +131,42 @@ def ddg(query: str) -> str:
     return body
 
 
-def scrape_youtube(found: list[dict], seen: set[str]) -> None:
-    queries = [
-        "UP Luffy OP11-040 decklist youtube",
-        "Blue Purple Luffy OP11-040 decklist youtube OP17",
-        "OP11-040 Monkey D Luffy decklist youtube",
-        "Charlotte Pudding OP08-058 decklist youtube",
-        "Purple Yellow Pudding OP08 decklist youtube",
-        "OP17 Rocks Xebec OP17-039 decklist youtube",
-        "OP17 Kaido OP17-058 decklist youtube",
-        "OP17 Luffy OP17-079 decklist youtube",
-        "OP17 Shanks OP17-020 decklist youtube",
-        "OP17 Linlin OP17-099 decklist youtube",
-        "OP17 Newgate OP17-001 decklist youtube",
-        "OP16 Ace OP16-001 decklist youtube August 2026",
-        "OP14 Mihawk decklist youtube August 2026",
-        "OP16 Buggy OP16-041 decklist youtube",
-        "OP16 Sengoku OP16-060 decklist youtube",
-        "OP14 Doflamingo OP14-060 decklist youtube",
-        "OP15 Lucy OP15-002 decklist youtube",
-        "OP16 Blackbeard OP16-080 decklist youtube",
-        "OP16 Yamato OP16-079 decklist youtube",
-        "OP16 GB Luffy OP16-022 decklist youtube",
-        "OP17 deck profile youtube August 2026",
-    ]
+YOUTUBE_QUERIES = [
+    "UP Luffy OP11-040 decklist youtube",
+    "Blue Purple Luffy OP11-040 decklist youtube OP17",
+    "OP11-040 Monkey D Luffy decklist youtube",
+    "Charlotte Pudding OP08-058 decklist youtube",
+    "Purple Yellow Pudding OP08 decklist youtube",
+    "OP17 Rocks Xebec OP17-039 decklist youtube",
+    "OP17 Kaido OP17-058 decklist youtube",
+    "OP17 Luffy OP17-079 decklist youtube",
+    "OP17 Shanks OP17-020 decklist youtube",
+    "OP17 Linlin OP17-099 decklist youtube",
+    "OP17 Newgate OP17-001 decklist youtube",
+    "OP16 Ace OP16-001 decklist youtube August 2026",
+    "OP14 Mihawk decklist youtube August 2026",
+    "OP16 Buggy OP16-041 decklist youtube",
+    "OP16 Sengoku OP16-060 decklist youtube",
+    "OP14 Doflamingo OP14-060 decklist youtube",
+    "OP15 Lucy OP15-002 decklist youtube",
+    "OP16 Blackbeard OP16-080 decklist youtube",
+    "OP16 Yamato OP16-079 decklist youtube",
+    "OP16 GB Luffy OP16-022 decklist youtube",
+    "OP17 deck profile youtube August 2026",
+    "OP18 Gunko OP18-060 decklist youtube",
+    "OP18 Saint Gunko decklist youtube",
+    "OP18 Franky OP18-021 decklist youtube",
+    "OP18 Spandam OP18-079 decklist youtube",
+    "OP18 Karoo OP18-001 decklist youtube",
+    "OP18 Ms All Sunday OP18-041 decklist youtube",
+    "OP18 Luffy OP18-022 decklist youtube",
+    "OP18 The Dominance of God decklist youtube",
+]
+OP18_YOUTUBE_QUERIES = [q for q in YOUTUBE_QUERIES if "OP18" in q]
+
+
+def scrape_youtube(found: list[dict], seen: set[str], queries: list[str] | None = None) -> None:
+    queries = queries or YOUTUBE_QUERIES
     video_ids: list[str] = []
     for q in queries:
         body = ddg(q)

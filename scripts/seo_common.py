@@ -16,8 +16,11 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-4"
-JS_VER = "op18-2"
+CSS_VER = "op18-5"
+JS_VER = "op18-3"
+# Red border on the newest English set's leaders. When OP-19 releases, set
+# this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
+NEW_SET = "OP18"
 BRAND_LOGO_HTML = (
     '<img class="logo" src="/img/opdl-avatar.png" width="56" height="56" alt="One Piece Decklists" />'
 )
@@ -29,6 +32,17 @@ THEME_BOOT_SCRIPT = (
     "}catch(e){}})();\n"
     "  </script>\n"
 )
+def is_new_set_leader(cid: str) -> bool:
+    prefix = (NEW_SET or "").strip().upper()
+    if not prefix:
+        return False
+    return (cid or "").upper().startswith(prefix + "-")
+
+
+def new_set_class(cid: str) -> str:
+    return " is-new-set" if is_new_set_leader(cid) else ""
+
+
 THEME_TOGGLE_HTML = (
     '      <div class="theme-toggle" role="group" aria-label="Color theme">\n'
     '        <button type="button" class="theme-toggle-btn" data-theme-set="light" aria-pressed="true">Light</button>\n'
@@ -266,7 +280,7 @@ def google_head_tags(url: str, *, indexable: bool = True) -> str:
     return (
         f'  <meta name="robots" content="{robots}" />\n'
         f'  <meta name="googlebot" content="{robots}" />\n'
-        f'  <meta name="theme-color" content="#b71c1c" />\n'
+        f'  <meta name="theme-color" content="#8a1548" />\n'
         f'  <link rel="icon" href="{html.escape(LOGO_192, quote=True)}" type="image/png" sizes="192x192" />\n'
         f'  <link rel="apple-touch-icon" href="{html.escape(LOGO_192, quote=True)}" sizes="192x192" />\n'
         f'  <link rel="manifest" href="/site.webmanifest" />\n'

@@ -1365,20 +1365,29 @@ def page_chrome(
         pop.style.bottom = '';
         pop.classList.remove('flip-left', 'flip-down');
       }}
-      function place(line){{
+      function place(line, ev){{
         var pop = line.querySelector('.card-pop');
-        var title = line.querySelector('.card-title');
-        if (!pop || !title) return;
+        if (!pop) return;
         resetPop(pop);
-        var tr = title.getBoundingClientRect();
         var width = pop.offsetWidth || 220;
         var height = pop.offsetHeight || 308;
-        var left = tr.left;
-        var top = tr.top - height - 10;
+        var left;
+        var top;
+        if (ev && typeof ev.clientX === 'number') {{
+          left = ev.clientX + 18;
+          top = ev.clientY + 18;
+          if (left + width > window.innerWidth - 12) left = ev.clientX - width - 18;
+          if (top + height > window.innerHeight - 12) top = ev.clientY - height - 18;
+        }} else {{
+          var tr = (line.querySelector('.card-title') || line).getBoundingClientRect();
+          left = tr.left;
+          top = tr.top - height - 10;
+          if (top < 12) top = tr.bottom + 10;
+        }}
         if (left + width > window.innerWidth - 12) left = window.innerWidth - width - 12;
         if (left < 12) left = 12;
-        if (top < 12) top = tr.bottom + 10;
         if (top + height > window.innerHeight - 12) top = Math.max(12, window.innerHeight - height - 12);
+        if (top < 12) top = 12;
         pop.style.position = 'fixed';
         pop.style.left = left + 'px';
         pop.style.top = top + 'px';
@@ -1386,14 +1395,15 @@ def page_chrome(
         pop.style.right = 'auto';
       }}
       lines.forEach(function(line){{
-        line.addEventListener('mouseenter', function(){{ place(line); }});
+        line.addEventListener('mouseenter', function(e){{ place(line, e); }});
+        line.addEventListener('mousemove', function(e){{ place(line, e); }});
         line.addEventListener('focus', function(){{ place(line); }});
         line.addEventListener('click', function(e){{
           if (window.matchMedia('(hover: hover)').matches) return;
           e.stopPropagation();
           lines.forEach(function(other){{ if (other !== line) other.classList.remove('is-open'); }});
           line.classList.toggle('is-open');
-          place(line);
+          place(line, e);
         }});
       }});
       document.addEventListener('click', function(e){{
