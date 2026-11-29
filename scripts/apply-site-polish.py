@@ -35,7 +35,7 @@ LEADER_IDS = {leader["id"] for leader in gen.LEADERS}
 
 def remote_url(cid: str) -> str:
     set_code = cid.split("-")[0]
-    if set_code in {"EB05", "OP18"}:
+    if set_code == "EB05":
         return f"https://cards.oplaytcg.com/{set_code}/en/{cid}.webp"
     return (
         "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/"

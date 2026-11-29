@@ -18037,5 +18037,16 @@
       "kind": "web",
       "date": "2026-11-21"
     }
+  ],
+  "OP18-041": [
+    {
+      "slug": "opdb-3734",
+      "href": "/decklists/ms-all-sunday/opdb-3734.html",
+      "title": "파랑로빈",
+      "subtitle": "Public OnePieceDB list · 2026-11-15",
+      "source_url": "https://onepiecedb.io/deck/-3734",
+      "kind": "web",
+      "date": "2026-11-15"
+    }
   ]
 }

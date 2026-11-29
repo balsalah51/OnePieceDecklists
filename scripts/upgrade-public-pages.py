@@ -493,11 +493,12 @@ def render_home_body(data: dict | None = None) -> str:
     tier_block = home_meta.home_tier_html()
     featured_block = home_meta.featured_html(data.get("featured") or [])
     notes_block = home_notes_html(data)
+    gunko = gen.card_image_url("OP18-060")
+    luffy18 = gen.card_image_url("OP18-022")
     rocks = gen.card_image_url("OP17-039")
-    enel = gen.card_image_url("OP05-098")
-    rg = gen.card_image_url("OP13-001")
-    kaido = gen.card_image_url("OP17-058")
-    hancock = gen.card_image_url("OP14-041")
+    enel = gen.card_image_url("OP15-058")
+    franky = gen.card_image_url("OP18-021")
+    spandam = gen.card_image_url("OP18-079")
     recent = data["recent_home"]
     visible = min(home_meta.HOME_RECENT_VISIBLE, len(recent))
     count_label = f"{visible} of {len(recent)}"
@@ -509,12 +510,12 @@ def render_home_body(data: dict | None = None) -> str:
         <section class="home-splash" id="home-splash" aria-label="One Piece Decklists banners" style="--splash-i:0">
           <div class="home-splash-viewport">
             <div class="home-splash-track">
-              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov8" alt="One Piece Decklists with RG Luffy, Rocks D. Xebec, Enel, and Kaido" width="1920" height="1080" fetchpriority="high" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov8" alt="One Piece Decklists with RG Luffy" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov8" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov8" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov8" alt="One Piece Decklists with Kaido" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov8" alt="One Piece Decklists with Boa Hancock" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
             </div>
             <div class="home-splash-copy">
               <p class="home-splash-kicker">OP-18 Meta</p>
@@ -523,9 +524,9 @@ def render_home_body(data: dict | None = None) -> str:
             </div>
           </div>
           <div class="home-splash-fade" aria-hidden="true"></div>
-          <a class="home-splash-card" data-splash-card href="/decklists/rg-luffy.html" aria-label="RG Luffy lists">
-            <img src="{rg}" alt="RG Luffy leader card" width="300" height="419" onerror="{gen.IMG_ONERROR}" />
-            <span class="home-splash-card-label" data-splash-card-label>RG Luffy lists</span>
+          <a class="home-splash-card" data-splash-card href="/decklists/saint-gunko.html" aria-label="Saint Gunko lists">
+            <img src="{gunko}" alt="Saint Gunko leader card" width="300" height="419" onerror="{gen.IMG_ONERROR}" />
+            <span class="home-splash-card-label" data-splash-card-label>Saint Gunko lists</span>
           </a>
           <div class="home-splash-nav">
             <button type="button" data-splash-prev aria-label="Previous banner">‹</button>
@@ -545,12 +546,12 @@ def render_home_body(data: dict | None = None) -> str:
           var root=document.getElementById("home-splash");
           if(!root) return;
           var faces=[
-            {{name:"RG Luffy",href:"/decklists/rg-luffy.html",img:"{rg}"}},
-            {{name:"RG Luffy",href:"/decklists/rg-luffy.html",img:"{rg}"}},
+            {{name:"Saint Gunko",href:"/decklists/saint-gunko.html",img:"{gunko}"}},
+            {{name:"OP18 Luffy",href:"/decklists/op18-luffy.html",img:"{luffy18}"}},
             {{name:"Rocks D. Xebec",href:"/decklists/op17/rocks-d-xebec.html",img:"{rocks}"}},
-            {{name:"Enel",href:"/decklists/op05-enel.html",img:"{enel}"}},
-            {{name:"Kaido",href:"/decklists/op17/kaido.html",img:"{kaido}"}},
-            {{name:"Boa Hancock",href:"/decklists/boa-hancock.html",img:"{hancock}"}}
+            {{name:"Enel",href:"/decklists/enel.html",img:"{enel}"}},
+            {{name:"Franky",href:"/decklists/franky-op18.html",img:"{franky}"}},
+            {{name:"Spandam",href:"/decklists/spandam.html",img:"{spandam}"}}
           ];
           var i=Math.floor(Math.random()*6);
           var f=faces[i%faces.length];

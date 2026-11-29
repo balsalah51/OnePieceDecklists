@@ -636,6 +636,26 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
     )
     chunks = []
     shown = 0
+    shown_ids: set[str] = set()
+
+    def tile_html(r: dict, letter: str) -> str:
+        href = r.get("href") or "#"
+        img = r.get("image") or gen.card_image_url(r.get("id") or "")
+        if letter == "Unranked":
+            note = "Banned"
+        elif r.get("recent_top8"):
+            note = f"{r.get('recent_top8') or 0} recent top 8s"
+        else:
+            note = f"{r.get('recent_lists') or 0} recent lists"
+        klass = html.escape((r.get("color") or "") + seo.new_set_class(r.get("id") or ""))
+        return (
+            f"""            <a class="tier-leader {klass}" href="{html.escape(href)}">
+              <img src="{html.escape(img)}" alt="{html.escape(r.get('name') or '')} leader card" width="86" height="120" loading="lazy" decoding="async" onerror="{gen.IMG_ONERROR}" />
+              <div class="name">{html.escape(r.get('name') or '')}</div>
+              <div class="meta">{html.escape(note)}</div>
+            </a>"""
+        )
+
     for letter in letters:
         group = [r for r in rows if r.get("tier") == letter]
         if not group:
@@ -643,26 +663,28 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
         cards = []
         for r in group:
             shown += 1
-            href = r.get("href") or "#"
-            img = r.get("image") or gen.card_image_url(r.get("id") or "")
-            if letter == "Unranked":
-                note = "Banned"
-            elif r.get("recent_top8"):
-                note = f"{r.get('recent_top8') or 0} recent top 8s"
-            else:
-                note = f"{r.get('recent_lists') or 0} recent lists"
-            cards.append(
-                f"""            <a class="tier-leader {html.escape(r.get('color') or '')}" href="{html.escape(href)}">
-              <img src="{html.escape(img)}" alt="{html.escape(r.get('name') or '')} leader card" width="86" height="120" loading="lazy" decoding="async" onerror="{gen.IMG_ONERROR}" />
-              <div class="name">{html.escape(r.get('name') or '')}</div>
-              <div class="meta">{html.escape(note)}</div>
-            </a>"""
-            )
+            shown_ids.add(r.get("id") or "")
+            cards.append(tile_html(r, letter))
         label_txt = "Unr." if letter == "Unranked" else letter
         row_class = "unranked" if letter == "Unranked" else ("splus" if letter == "S+" else letter.lower())
         chunks.append(
             f"""        <div class="tier-row tier-{row_class}">
           <div class="tier-label">{html.escape(label_txt)}</div>
+          <div class="tier-leaders">
+{chr(10).join(cards)}
+          </div>
+        </div>"""
+        )
+    missing_new = [
+        r
+        for r in rows
+        if seo.is_new_set_leader(r.get("id") or "") and (r.get("id") or "") not in shown_ids
+    ]
+    if missing_new:
+        cards = [tile_html(r, r.get("tier") or "C") for r in missing_new]
+        chunks.append(
+            f"""        <div class="tier-row tier-new">
+          <div class="tier-label">New</div>
           <div class="tier-leaders">
 {chr(10).join(cards)}
           </div>
@@ -676,7 +698,7 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
             <h3>Tier list</h3>
             <a href="/tier-list.html">Full board →</a>
           </div>
-          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through B on this page; banned leaders sit unranked. C and D on the full board.</p>
+          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through B on this page; banned leaders sit unranked. {html.escape(seo.NEW_SET)} leaders have a red border. C and D on the full board.</p>
           <div class="tier-board" aria-label="Current format tier list">
 {chr(10).join(chunks)}
           </div>
@@ -688,8 +710,9 @@ def leader_cards_html(leaders: list[dict]) -> str:
     cards = []
     for leader in leaders:
         img = gen.card_image_url(leader["id"])
+        extra = seo.new_set_class(leader.get("id") or "")
         cards.append(
-            f"""            <a class="leader-card-link" href="/{leader["page"]}">
+            f"""            <a class="leader-card-link{extra}" href="/{leader["page"]}">
               <img src="{img}" alt="{html.escape(leader["name"])} leader card" width="300" height="419" loading="lazy" decoding="async" onerror="{gen.IMG_ONERROR}" />
               <div class="caption">{html.escape(leader["name"])}</div>
             </a>"""

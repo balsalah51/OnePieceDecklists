@@ -23999,5 +23999,37 @@
     "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP18/OP18-037_EN.webp",
     "source": "https://onepiece.limitlesstcg.com/cards/OP18-037",
     "tcgplayer_id": 732971
+  },
+  "OP18-056": {
+    "id": "OP18-056",
+    "name": "Mr.13 & Ms.Friday",
+    "category": "Character",
+    "color": "Blue",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "+1000",
+    "attribute": "Wisdom",
+    "types": "Animal/Baroque Works",
+    "effect": "[DON!! x1] This Character gains +1000 power.\n[On Play] You may place 1 of your Characters with a type including \"Baroque Works\" other than this Character at the bottom of your deck: Your opponent trashes 1 card from their hand.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP18/OP18-056_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP18-056",
+    "tcgplayer_id": 721348
+  },
+  "OP18-057": {
+    "id": "OP18-057",
+    "name": "Atomic Dicer",
+    "category": "Event",
+    "color": "Blue",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "attribute": null,
+    "types": "Baroque Works",
+    "effect": "[Main] You may rest 3 of your DON!! cards: Return up to 1 Character with a cost of 5 or less to the owner's hand.\n[Counter] Your Leader gains +3000 power during this battle.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP18/OP18-057_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP18-057",
+    "tcgplayer_id": 732981
   }
 }
