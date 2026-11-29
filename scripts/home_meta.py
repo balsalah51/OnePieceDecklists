@@ -88,7 +88,7 @@ QTY_ID_RE = re.compile(
 )
 OP_SET_RE = re.compile(r"^OP(\d{2})-")
 CURRENT_META_SET = "OP18"
-HOME_TIER_LETTERS = ("S+", "S", "A", "B", "Unranked")
+HOME_TIER_LETTERS = ("S+", "S", "A", "B", "C", "Unranked")
 
 spec = importlib.util.spec_from_file_location("genlists", ROOT / "scripts/generate-tournament-lists.py")
 gen = importlib.util.module_from_spec(spec)
@@ -635,8 +635,6 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
         ),
     )
     chunks = []
-    shown = 0
-    shown_ids: set[str] = set()
 
     def tile_html(r: dict, letter: str) -> str:
         href = r.get("href") or "#"
@@ -662,29 +660,12 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
             continue
         cards = []
         for r in group:
-            shown += 1
-            shown_ids.add(r.get("id") or "")
             cards.append(tile_html(r, letter))
         label_txt = "Unr." if letter == "Unranked" else letter
         row_class = "unranked" if letter == "Unranked" else ("splus" if letter == "S+" else letter.lower())
         chunks.append(
             f"""        <div class="tier-row tier-{row_class}">
           <div class="tier-label">{html.escape(label_txt)}</div>
-          <div class="tier-leaders">
-{chr(10).join(cards)}
-          </div>
-        </div>"""
-        )
-    missing_new = [
-        r
-        for r in rows
-        if seo.is_new_set_leader(r.get("id") or "") and (r.get("id") or "") not in shown_ids
-    ]
-    if missing_new:
-        cards = [tile_html(r, r.get("tier") or "C") for r in missing_new]
-        chunks.append(
-            f"""        <div class="tier-row tier-new">
-          <div class="tier-label">New</div>
           <div class="tier-leaders">
 {chr(10).join(cards)}
           </div>
@@ -698,7 +679,7 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
             <h3>Tier list</h3>
             <a href="/tier-list.html">Full board →</a>
           </div>
-          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through B on this page; banned leaders sit unranked. {html.escape(seo.NEW_SET)} leaders have a red border. C and D on the full board.</p>
+          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through C on this page; banned leaders sit unranked. {html.escape(seo.NEW_SET)} leaders have a red border. D on the full board.</p>
           <div class="tier-board" aria-label="Current format tier list">
 {chr(10).join(chunks)}
           </div>

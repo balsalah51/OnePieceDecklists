@@ -16,7 +16,7 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-5"
+CSS_VER = "op18-6"
 JS_VER = "op18-3"
 # Red border on the newest English set's leaders. When OP-19 releases, set
 # this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
