@@ -510,12 +510,12 @@ def render_home_body(data: dict | None = None) -> str:
         <section class="home-splash" id="home-splash" aria-label="One Piece Decklists banners" style="--splash-i:0">
           <div class="home-splash-viewport">
             <div class="home-splash-track">
-              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29b" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29b" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29b" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29b" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29b" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29b" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
             </div>
             <div class="home-splash-copy">
               <p class="home-splash-kicker">OP-18 Meta</p>
@@ -576,34 +576,6 @@ def render_home_body(data: dict | None = None) -> str:
             <button type="submit">Search</button>
           </div>
         </form>
-
-        <section class="card home-panel home-recent" id="recent">
-          <p class="home-leaders-kicker">Results</p>
-          <div class="section-title">
-            <h3>Recent lists</h3>
-            <div class="muted">{count_label}</div>
-          </div>
-          <p class="muted home-recent-lede">Updated {date.today().isoformat()}. Newest first. Championships, regionals, and finals are marked so they stand out from online cups.</p>
-          <div class="recent-cols" aria-hidden="true">
-            <span></span>
-            <span>List</span>
-            <span>Event</span>
-            <span>Date</span>
-          </div>
-          <ul class="recent-list" id="home-recent-list" data-recent-collapse aria-label="Recent decklists">
-{recent_rows_html(recent, hide_after=home_meta.HOME_RECENT_VISIBLE)}
-          </ul>
-{more_btn}
-        </section>
-
-        <a class="events-banner" id="events" href="https://en.onepiece-cardgame.com/events/" target="_blank" rel="noopener">
-          <div>
-            <div class="kicker">Official calendar</div>
-            <div class="title">ONE PIECE CARD GAME events</div>
-            <div class="muted" style="margin-top:4px">Championships, regionals, Treasure Cups, and store tournaments</div>
-          </div>
-          <div class="go">Official events →</div>
-        </a>
 
         <nav class="home-big3" aria-label="Main sections">
           <a class="home-big home-big-tier" href="/tier-list.html">
@@ -669,10 +641,19 @@ def render_home_body(data: dict | None = None) -> str:
           </a>
         </nav>
 
+        <a class="events-banner" id="events" href="https://en.onepiece-cardgame.com/events/" target="_blank" rel="noopener">
+          <div>
+            <div class="kicker">Official calendar</div>
+            <div class="title">ONE PIECE CARD GAME events</div>
+            <div class="muted" style="margin-top:4px">Championships, regionals, Treasure Cups, and store tournaments</div>
+          </div>
+          <div class="go">Official events →</div>
+        </a>
+
+{pie_block}
+{tier_block}
 {featured_block}
 {notes_block}
-{tier_block}
-{pie_block}
         <section class="home-leaders-flow" id="leaders">
           <div class="home-leaders-intro">
             <p class="home-leaders-kicker">Popular now</p>
@@ -686,6 +667,25 @@ def render_home_body(data: dict | None = None) -> str:
 {cards}
             </div>
           </div>
+        </section>
+
+        <section class="card home-panel home-recent" id="recent">
+          <p class="home-leaders-kicker">Results</p>
+          <div class="section-title">
+            <h3>Recent lists</h3>
+            <div class="muted">{count_label}</div>
+          </div>
+          <p class="muted home-recent-lede">Updated {date.today().isoformat()}. Newest first. Championships, regionals, and finals are marked so they stand out from online cups.</p>
+          <div class="recent-cols" aria-hidden="true">
+            <span></span>
+            <span>List</span>
+            <span>Event</span>
+            <span>Date</span>
+          </div>
+          <ul class="recent-list" id="home-recent-list" data-recent-collapse aria-label="Recent decklists">
+{recent_rows_html(recent, hide_after=home_meta.HOME_RECENT_VISIBLE)}
+          </ul>
+{more_btn}
         </section>
         <!-- /HOME_BODY -->"""
 

@@ -9,7 +9,7 @@
     <script id="opdl-theme-boot">
     (function(){try{var m=document.cookie.match(/(?:^|; )opdl-theme=([^;]*)/);var t=m&&decodeURIComponent(m[1]);if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
   </script>
-<link rel="stylesheet" href="/css/site.css?v=op18-5" />
+<link rel="stylesheet" href="/css/site.css?v=op18-6" />
   <link rel="canonical" href="https://onepiecedecklists.com/" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -100,12 +100,12 @@
         <section class="home-splash" id="home-splash" aria-label="One Piece Decklists banners" style="--splash-i:0">
           <div class="home-splash-viewport">
             <div class="home-splash-track">
-              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29b" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29b" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29b" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29b" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29b" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29b" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
             </div>
             <div class="home-splash-copy">
               <p class="home-splash-kicker">OP-18 Meta</p>
@@ -166,6 +166,596 @@
             <button type="submit">Search</button>
           </div>
         </form>
+
+        <nav class="home-big3" aria-label="Main sections">
+          <a class="home-big home-big-tier" href="/tier-list.html">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.1 13.85 5.2h-3.7L12 2.1Z"/>
+                <rect x="10.15" y="5.35" width="3.7" height="1.85" rx="0.4"/>
+                <path d="M9 20.6V8.9h6v11.7H9Z"/>
+                <path d="M3.6 20.6v-6.4H9v6.4H3.6Z" opacity=".88"/>
+                <path d="M15 20.6v-4.7h5.4v4.7H15Z" opacity=".72"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Tier List</span>
+            <span class="home-big-note">OP-18 S through D with leader pictures</span>
+          </a>
+          <a class="home-big home-big-egb" href="/extra-grand-battle.html">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <path d="M12 8v8M8 12h8"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Extra Grand Battle</span>
+            <span class="home-big-note">EXTRA cups with their own pie, tier, and recent lists</span>
+          </a>
+          <a class="home-big home-big-recent" href="#recent">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M8 7h11M8 12h11M8 17h11M4 7h.01M4 12h.01M4 17h.01"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Recent Lists</span>
+            <span class="home-big-note">Newest complete 50-card results</span>
+          </a>
+          <a class="home-big home-big-leaders" href="#leaders">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="12" height="16" rx="2"/>
+                <rect x="9" y="3" width="12" height="16" rx="2"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Leaders</span>
+            <span class="home-big-note">Top ten from the newest 200 lists</span>
+          </a>
+          <a class="home-big home-big-shop" href="/shop/">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 8h12l-1 12H7L6 8Z"/>
+                <path d="M9 8V7a3 3 0 0 1 6 0v1"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Shop</span>
+            <span class="home-big-note">Sleeves, dice, playmats, and deck boxes</span>
+          </a>
+          <a class="home-big home-big-discord" href="https://discord.gg/adZ2WUQ3D" target="_blank" rel="noopener">
+            <span class="home-big-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.3 5.2A17.4 17.4 0 0 0 14.9 4l-.2.4a15.2 15.2 0 0 1 3.6 1.1c-3.3-1.5-6.6-1.5-9.8 0 .4-.2.9-.4 1.3-.6l-.2-.4A17.3 17.3 0 0 0 4.7 5.2C1.9 9.4 1.1 13.5 1.5 17.5a17.7 17.7 0 0 0 5.4 2.7l.7-1.1a11.5 11.5 0 0 1-2.1-1l.2-.1c1.6.7 3.3 1.2 5.1 1.2s3.5-.4 5.1-1.2l.2.1a11.5 11.5 0 0 1-2.1 1l.7 1.1a17.7 17.7 0 0 0 5.4-2.7c.5-4.6-.7-8.7-3.8-12.3ZM8.8 14.8c-1 0-1.9-.9-1.9-2s.8-2 1.9-2 1.9.9 1.9 2-.8 2-1.9 2Zm6.4 0c-1 0-1.9-.9-1.9-2s.8-2 1.9-2 1.9.9 1.9 2-.8 2-1.9 2Z"/>
+              </svg>
+            </span>
+            <span class="home-big-title">Discord</span>
+            <span class="home-big-note">Share lists and talk the meta</span>
+          </a>
+        </nav>
+
+        <a class="events-banner" id="events" href="https://en.onepiece-cardgame.com/events/" target="_blank" rel="noopener">
+          <div>
+            <div class="kicker">Official calendar</div>
+            <div class="title">ONE PIECE CARD GAME events</div>
+            <div class="muted" style="margin-top:4px">Championships, regionals, Treasure Cups, and store tournaments</div>
+          </div>
+          <div class="go">Official events →</div>
+        </a>
+
+        <section class="card home-panel home-meta-pie" id="meta-share">
+          <p class="home-leaders-kicker">Format share</p>
+          <div class="section-title">
+            <h3>OP-18 Meta</h3>
+            <a href="/tier-list.html">Tier list →</a>
+          </div>
+          <p class="muted home-recent-lede">Share of the newest hosted lists that play at least one OP18 card. The hole is the leader converting best among these lists. Names sit on every slice.</p>
+          <div class="meta-pie-board">
+            <div class="meta-pie-disk" style="background:conic-gradient(#6a1b9a 0.00% 23.68%, #1565c0 24.24% 34.62%, #212121 35.18% 42.43%, #b71c1c 42.99% 49.72%, #2e7d32 50.28% 55.97%, #71a774 56.53% 61.18%, #ce6565 61.74% 65.87%, #5d895f 66.43% 70.03%, #6096d4 70.59% 73.68%, #4f7bae 74.24% 77.32%, #8a8580 77.88% 100.00%)">
+              <a class="meta-pie-hole" href="/decklists/saint-gunko.html" aria-label="Saint Gunko"><img class="meta-pie-hole-face" src="/img/cards/OP18/OP18-060.webp" alt="" width="220" height="220" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" /></a>
+              <a class="meta-pie-on" href="/decklists/saint-gunko.html" style="left:78.71%;top:19.35%">Gunko</a>
+              <a class="meta-pie-on" href="/decklists/buggy-op09-042.html" style="left:90.39%;top:61.53%">Buggy</a>
+              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/spandam.html" style="left:79.44%;top:84.69%">Spandam</a>
+              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/rg-luffy.html" style="left:57.83%;top:83.60%">RG Luffy</a>
+              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/eb05-nico-robin.html" style="left:41.12%;top:94.63%">Robin</a>
+              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/franky-op18.html" style="left:31.78%;top:79.30%">Franky</a>
+              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/sabo.html" style="left:15.31%;top:79.44%">Sabo</a>
+              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/op18-luffy.html" style="left:18.58%;top:64.24%">OP18 Luffy</a>
+              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/nami.html" style="left:5.24%;top:58.15%">Nami</a>
+              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/ms-all-sunday.html" style="left:15.54%;top:48.31%">Sunday</a>
+              <a class="meta-pie-on" href="/decklists/op17.html" style="left:22.83%;top:17.97%">Other</a>
+            </div>
+            <ul class="meta-pie-legend" aria-label="OP18 list share">
+            <li style="--slice:#6a1b9a">
+              <span class="meta-pie-swatch" style="background:#6a1b9a"></span>
+              <img class="meta-pie-face" src="/img/cards/OP18/OP18-060.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/saint-gunko.html">Saint Gunko</a>
+                <span class="meta-pie-legend-tier">S+ · 8</span>
+              </span>
+              <span class="meta-pie-legend-pct">24%</span>
+            </li>
+            <li style="--slice:#1565c0">
+              <span class="meta-pie-swatch" style="background:#1565c0"></span>
+              <img class="meta-pie-face" src="/img/cards/OP09/OP09-042.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/buggy-op09-042.html">Buggy</a>
+                <span class="meta-pie-legend-tier">S · 6</span>
+              </span>
+              <span class="meta-pie-legend-pct">11%</span>
+            </li>
+            <li style="--slice:#212121">
+              <span class="meta-pie-swatch" style="background:#212121"></span>
+              <img class="meta-pie-face" src="/img/cards/OP18/OP18-079.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/spandam.html">Spandam</a>
+                <span class="meta-pie-legend-tier">B · 2</span>
+              </span>
+              <span class="meta-pie-legend-pct">7.8%</span>
+            </li>
+            <li style="--slice:#b71c1c">
+              <span class="meta-pie-swatch" style="background:#b71c1c"></span>
+              <img class="meta-pie-face" src="/img/cards/OP13/OP13-001.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/rg-luffy.html">RG Luffy</a>
+                <span class="meta-pie-legend-tier">Banned</span>
+              </span>
+              <span class="meta-pie-legend-pct">7.3%</span>
+            </li>
+            <li style="--slice:#2e7d32">
+              <span class="meta-pie-swatch" style="background:#2e7d32"></span>
+              <img class="meta-pie-face" src="/img/cards/EB05/EB05-010.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/eb05-nico-robin.html">Nico Robin</a>
+                <span class="meta-pie-legend-tier">S · 6</span>
+              </span>
+              <span class="meta-pie-legend-pct">6.2%</span>
+            </li>
+            <li style="--slice:#71a774">
+              <span class="meta-pie-swatch" style="background:#71a774"></span>
+              <img class="meta-pie-face" src="/img/cards/OP18/OP18-021.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/franky-op18.html">Franky</a>
+                <span class="meta-pie-legend-tier">C · 1</span>
+              </span>
+              <span class="meta-pie-legend-pct">5.2%</span>
+            </li>
+            <li style="--slice:#ce6565">
+              <span class="meta-pie-swatch" style="background:#ce6565"></span>
+              <img class="meta-pie-face" src="/img/cards/OP13/OP13-004.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/sabo.html">Sabo</a>
+                <span class="meta-pie-legend-tier">A · 30</span>
+              </span>
+              <span class="meta-pie-legend-pct">4.7%</span>
+            </li>
+            <li style="--slice:#5d895f">
+              <span class="meta-pie-swatch" style="background:#5d895f"></span>
+              <img class="meta-pie-face" src="/img/cards/OP18/OP18-022.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/op18-luffy.html">OP18 Luffy</a>
+                <span class="meta-pie-legend-tier">C · 1</span>
+              </span>
+              <span class="meta-pie-legend-pct">4.2%</span>
+            </li>
+            <li style="--slice:#6096d4">
+              <span class="meta-pie-swatch" style="background:#6096d4"></span>
+              <img class="meta-pie-face" src="/img/cards/OP11/OP11-041.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/nami.html">Nami</a>
+                <span class="meta-pie-legend-tier">B · 12</span>
+              </span>
+              <span class="meta-pie-legend-pct">3.6%</span>
+            </li>
+            <li style="--slice:#4f7bae">
+              <span class="meta-pie-swatch" style="background:#4f7bae"></span>
+              <img class="meta-pie-face" src="/img/cards/OP18/OP18-041.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/ms-all-sunday.html">Ms. All Sunday</a>
+                <span class="meta-pie-legend-tier">C · 1</span>
+              </span>
+              <span class="meta-pie-legend-pct">3.6%</span>
+            </li>
+            <li style="--slice:#8a8580">
+              <span class="meta-pie-swatch" style="background:#8a8580"></span>
+              <span class="meta-pie-face meta-pie-face-empty" aria-hidden="true"></span>
+              <span class="meta-pie-legend-copy">
+                <a href="/decklists/op17.html">Other</a>
+                <span class="meta-pie-legend-tier">Unranked</span>
+              </span>
+              <span class="meta-pie-legend-pct">22%</span>
+            </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card home-panel home-tier" id="tier">
+          <p class="home-leaders-kicker">Current format</p>
+          <div class="section-title">
+            <h3>Tier list</h3>
+            <a href="/tier-list.html">Full board →</a>
+          </div>
+          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through C on this page; banned leaders sit unranked. OP18 leaders have a red border. D on the full board.</p>
+          <div class="tier-board" aria-label="Current format tier list">
+        <div class="tier-row tier-splus">
+          <div class="tier-label">S+</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-purple-black is-new-set" href="/decklists/saint-gunko.html">
+              <img src="/img/cards/OP18/OP18-060.webp" alt="Saint Gunko leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Saint Gunko</div>
+              <div class="meta">12 recent top 8s</div>
+            </a>
+          </div>
+        </div>
+        <div class="tier-row tier-s">
+          <div class="tier-label">S</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-blue" href="/decklists/op17/rocks-d-xebec.html">
+              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Rocks D. Xebec</div>
+              <div class="meta">29 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-blue" href="/decklists/buggy-op09-042.html">
+              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Buggy</div>
+              <div class="meta">17 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-green-yellow" href="/decklists/eb05-nico-robin.html">
+              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Nico Robin</div>
+              <div class="meta">9 recent top 8s</div>
+            </a>
+          </div>
+        </div>
+        <div class="tier-row tier-a">
+          <div class="tier-label">A</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-red-black" href="/decklists/sabo.html">
+              <img src="/img/cards/OP13/OP13-004.webp" alt="Sabo leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Sabo</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-purple" href="/decklists/enel.html">
+              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Enel</div>
+              <div class="meta">7 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-red" href="/decklists/portgas-d-ace.html">
+              <img src="/img/cards/OP16/OP16-001.webp" alt="Portgas D. Ace leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Portgas D. Ace</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-black" href="/decklists/op17/monkey-d-luffy.html">
+              <img src="/img/cards/OP17/OP17-079.webp" alt="Monkey D. Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Monkey D. Luffy</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-purple" href="/decklists/op17/kaido.html">
+              <img src="/img/cards/OP17/OP17-058.webp" alt="Kaido leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Kaido</div>
+              <div class="meta">6 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-red-purple" href="/decklists/st10-luffy.html">
+              <img src="/img/cards/ST10/ST10-002.webp" alt="ST10 Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">ST10 Luffy</div>
+              <div class="meta">7 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-black" href="/decklists/marshall-d-teach-op09-081.html">
+              <img src="/img/cards/OP09/OP09-081.webp" alt="Marshall.D.Teach leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Marshall.D.Teach</div>
+              <div class="meta">4 recent top 8s</div>
+            </a>
+          </div>
+        </div>
+        <div class="tier-row tier-b">
+          <div class="tier-label">B</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-green" href="/decklists/op17/shanks.html">
+              <img src="/img/cards/OP17/OP17-020.webp" alt="Shanks leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Shanks</div>
+              <div class="meta">5 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-yellow" href="/decklists/op17/charlotte-linlin.html">
+              <img src="/img/cards/OP17/OP17-099.webp" alt="Charlotte Linlin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Charlotte Linlin</div>
+              <div class="meta">0 recent lists</div>
+            </a>
+            <a class="tier-leader color-blue-yellow" href="/decklists/boa-hancock.html">
+              <img src="/img/cards/OP14/OP14-041.webp" alt="Boa Hancock leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Boa Hancock</div>
+              <div class="meta">5 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-purple-yellow" href="/decklists/nico-robin.html">
+              <img src="/img/cards/OP09/OP09-062.webp" alt="Nico Robin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Nico Robin</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-blue-yellow" href="/decklists/nami.html">
+              <img src="/img/cards/OP11/OP11-041.webp" alt="Nami leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Nami</div>
+              <div class="meta">4 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-green-blue" href="/decklists/gb-luffy.html">
+              <img src="/img/cards/OP16/OP16-022.webp" alt="GB Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">GB Luffy</div>
+              <div class="meta">7 recent lists</div>
+            </a>
+            <a class="tier-leader color-red-green" href="/decklists/luffy-ace.html">
+              <img src="/img/cards/ST30/ST30-001.webp" alt="Luffy &amp; Ace leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Luffy &amp; Ace</div>
+              <div class="meta">2 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-black-yellow" href="/decklists/blackbeard.html">
+              <img src="/img/cards/OP16/OP16-080.webp" alt="Blackbeard leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Blackbeard</div>
+              <div class="meta">2 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-black-yellow" href="/decklists/gecko-moria.html">
+              <img src="/img/cards/OP14/OP14-080.webp" alt="Gecko Moria leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Gecko Moria</div>
+              <div class="meta">1 recent lists</div>
+            </a>
+            <a class="tier-leader color-black-yellow is-new-set" href="/decklists/spandam.html">
+              <img src="/img/cards/OP18/OP18-079.webp" alt="Spandam leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Spandam</div>
+              <div class="meta">3 recent top 8s</div>
+            </a>
+          </div>
+        </div>
+        <div class="tier-row tier-c">
+          <div class="tier-label">C</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-purple-yellow" href="/decklists/rosinante.html">
+              <img src="/img/cards/OP12/OP12-061.webp" alt="Rosinante leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Rosinante</div>
+              <div class="meta">5 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-purple" href="/decklists/charlotte-katakuri.html">
+              <img src="/img/cards/OP11/OP11-062.webp" alt="Charlotte Katakuri leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Charlotte Katakuri</div>
+              <div class="meta">0 recent lists</div>
+            </a>
+            <a class="tier-leader color-yellow" href="/decklists/op05-enel.html">
+              <img src="/img/cards/OP05/OP05-098.webp" alt="OP05 Enel leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">OP05 Enel</div>
+              <div class="meta">6 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-black" href="/decklists/yamato.html">
+              <img src="/img/cards/OP16/OP16-079.webp" alt="Yamato leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Yamato</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-red" href="/decklists/op17/edward-newgate.html">
+              <img src="/img/cards/OP17/OP17-001.webp" alt="Edward Newgate leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Edward Newgate</div>
+              <div class="meta">4 recent lists</div>
+            </a>
+            <a class="tier-leader color-purple-yellow" href="/decklists/charlotte-pudding.html">
+              <img src="/img/cards/OP08/OP08-058.webp" alt="Charlotte Pudding leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Charlotte Pudding</div>
+              <div class="meta">1 recent lists</div>
+            </a>
+            <a class="tier-leader color-blue" href="/decklists/kuzan.html">
+              <img src="/img/cards/OP12/OP12-040.webp" alt="Kuzan leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Kuzan</div>
+              <div class="meta">1 recent lists</div>
+            </a>
+            <a class="tier-leader color-black-yellow" href="/decklists/koala.html">
+              <img src="/img/cards/OP12/OP12-081.webp" alt="Koala leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Koala</div>
+              <div class="meta">2 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-red-green" href="/decklists/trafalgar-law-op01-002.html">
+              <img src="/img/cards/OP01/OP01-002.webp" alt="Trafalgar Law leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Trafalgar Law</div>
+              <div class="meta">2 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-green-purple is-new-set" href="/decklists/franky-op18.html">
+              <img src="/img/cards/OP18/OP18-021.webp" alt="Franky leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Franky</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-blue is-new-set" href="/decklists/ms-all-sunday.html">
+              <img src="/img/cards/OP18/OP18-041.webp" alt="Ms. All Sunday leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Ms. All Sunday</div>
+              <div class="meta">1 recent top 8s</div>
+            </a>
+            <a class="tier-leader color-green-purple" href="/decklists/eb02-luffy.html">
+              <img src="/img/cards/EB02/EB02-010.webp" alt="EB02 Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">EB02 Luffy</div>
+              <div class="meta">6 recent lists</div>
+            </a>
+            <a class="tier-leader color-red-blue is-new-set" href="/decklists/karoo.html">
+              <img src="/img/cards/OP18/OP18-001.webp" alt="Karoo leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Karoo</div>
+              <div class="meta">7 recent lists</div>
+            </a>
+            <a class="tier-leader color-blue" href="/decklists/nami-p-117.html">
+              <img src="/img/cards/P/P-117.webp" alt="Nami leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Nami</div>
+              <div class="meta">4 recent lists</div>
+            </a>
+            <a class="tier-leader color-green is-new-set" href="/decklists/op18-luffy.html">
+              <img src="/img/cards/OP18/OP18-022.webp" alt="OP18 Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">OP18 Luffy</div>
+              <div class="meta">11 recent lists</div>
+            </a>
+            <a class="tier-leader color-red-purple" href="/decklists/sugar-op10-003.html">
+              <img src="/img/cards/OP10/OP10-003.webp" alt="Sugar leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Sugar</div>
+              <div class="meta">7 recent lists</div>
+            </a>
+            <a class="tier-leader color-red" href="/decklists/trafalgar-law-op14-001.html">
+              <img src="/img/cards/OP14/OP14-001.webp" alt="Trafalgar Law leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Trafalgar Law</div>
+              <div class="meta">10 recent lists</div>
+            </a>
+          </div>
+        </div>
+        <div class="tier-row tier-unranked">
+          <div class="tier-label">Unr.</div>
+          <div class="tier-leaders">
+            <a class="tier-leader color-red-green" href="/decklists/rg-luffy.html">
+              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">RG Luffy</div>
+              <div class="meta">Banned</div>
+            </a>
+            <a class="tier-leader color-green" href="/decklists/mihawk.html">
+              <img src="/img/cards/OP14/OP14-020.webp" alt="Mihawk leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="name">Mihawk</div>
+              <div class="meta">Banned</div>
+            </a>
+          </div>
+        </div>
+          </div>
+        </section>
+
+        <section class="card home-panel home-featured" id="featured">
+          <p class="home-leaders-kicker">Top cuts</p>
+          <div class="section-title">
+            <h3>Featured results</h3>
+            <a href="/recent.html">All recent →</a>
+          </div>
+          <p class="muted home-recent-lede">First through fourth from hosted events. Regionals, championships, and finals sit ahead of online cups. One list per leader when we can.</p>
+          <div class="featured-grid">
+            <a class="featured-card color-red-green is-major" href="/decklists/rg-luffy/optcggg-1st-benny-play-tcg-s-oklahoma-city-regionals.html">
+              <span class="featured-place">1st</span>
+              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Benny - Play!TCG&#x27;s Oklahoma City Regionals</div>
+                <div class="muted"><span class="event-rank event-rank-major">Regional</span> Play!TCG&#x27;s Oklahoma City Regional · 2026-11-23</div>
+              </div>
+            </a>
+            <a class="featured-card color-black is-major" href="/decklists/marshall-d-teach-op09-081/optcggg-1st-aldo-baglio-peco-bordeaux-regionals.html">
+              <span class="featured-place">1st</span>
+              <img src="/img/cards/OP09/OP09-081.webp" alt="Marshall.D.Teach leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Aldo-Baglio - PECO Bordeaux Regionals</div>
+                <div class="muted"><span class="event-rank event-rank-major">Regional</span> PECO Bordeaux Regional · 2026-11-15</div>
+              </div>
+            </a>
+            <a class="featured-card color-purple is-major" href="/decklists/op17/kaido/optcggg-3rd-imran-peco-bordeaux-regionals.html">
+              <span class="featured-place">3rd</span>
+              <img src="/img/cards/OP17/OP17-058.webp" alt="Kaido leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Imran - PECO Bordeaux Regionals</div>
+                <div class="muted"><span class="event-rank event-rank-major">Regional</span> PECO Bordeaux Regional · 2026-11-15</div>
+              </div>
+            </a>
+            <a class="featured-card color-blue is-major" href="/decklists/op17/rocks-d-xebec/optcggg-4th-nobu-carta-magica-niagara-regionals.html">
+              <span class="featured-place">4th</span>
+              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Nobu - Carta Magica Niagara Regionals</div>
+                <div class="muted"><span class="event-rank event-rank-major">Regional</span> Carta Magica Niagara Regional · 2026-11-14</div>
+              </div>
+            </a>
+            <a class="featured-card color-yellow" href="/decklists/op05-enel/1st-gonzalo-alonso-liga-phoenix-2026-one-piece-mana-45.html">
+              <span class="featured-place">1st</span>
+              <img src="/img/cards/OP05/OP05-098.webp" alt="OP05 Enel leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Gonzalo Alonso - OP05 Enel</div>
+                <div class="muted"><span class="event-rank event-rank-league">League</span> Liga Phoenix 2026 · Mana 45 · 2026-11-17</div>
+              </div>
+            </a>
+            <a class="featured-card color-blue" href="/decklists/buggy-op09-042/2nd-jose-laaz-liga-phoenix-2026-one-piece-mana-45.html">
+              <span class="featured-place">2nd</span>
+              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Jose Laaz - Buggy</div>
+                <div class="muted"><span class="event-rank event-rank-league">League</span> Liga Phoenix 2026 · Mana 45 · 2026-11-17</div>
+              </div>
+            </a>
+            <a class="featured-card color-purple" href="/decklists/enel/2nd-lordrafa-versus-cup.html">
+              <span class="featured-place">2nd</span>
+              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">lordRafa - Enel</div>
+                <div class="muted">Versus Cup · 2026-11-26</div>
+              </div>
+            </a>
+            <a class="featured-card color-green-yellow" href="/decklists/eb05-nico-robin/3rd-lajofa-versus-cup.html">
+              <span class="featured-place">3rd</span>
+              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="featured-copy">
+                <div class="who">Lajofa - Nico Robin</div>
+                <div class="muted">Versus Cup · 2026-11-26</div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="card home-panel home-notes" id="meta-notes">
+          <p class="home-leaders-kicker">Original notes</p>
+          <div class="section-title">
+            <h3>This week in the meta</h3>
+            <a href="/guides/weekly-meta.html">Full write-up →</a>
+          </div>
+          <p class="home-notes-lede">Rocks D. Xebec shows up on 38 of the newest 200 hosted lists. RG Luffy (33) and Buggy (17) are the next names in that window. Saint Gunko has the best first-place rate in the same slice: 4 firsts from 42 placed lists (9.5%). That is a first-place rate, not a game win rate.</p>
+          <div class="home-notes-grid">
+            <a class="home-note" href="/guides/weekly-meta.html">
+              <span class="kicker">Weekly meta</span>
+              <strong>What the hosted lists are actually playing</strong>
+              <span>A short read on the tier list, the share chart, and which names are filling recent events.</span>
+            </a>
+            <a class="home-note" href="/guides/matchups.html">
+              <span class="kicker">Matchup notes</span>
+              <strong>How the top leaders attack each other</strong>
+              <span>Printed leader text, plus the Mihawk pairing counts already on this site. No copied tier graphic.</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="home-leaders-flow" id="leaders">
+          <div class="home-leaders-intro">
+            <p class="home-leaders-kicker">Popular now</p>
+            <div class="home-leaders-intro-row">
+              <h3>Leaders</h3>
+              <a href="/decklists/op17.html">All leader pages →</a>
+            </div>
+          </div>
+          <div class="card home-panel home-leaders-grid">
+            <div class="leader-cards home-cards" aria-label="Popular leader card pictures">
+            <a class="leader-card-link" href="/decklists/op17/rocks-d-xebec.html">
+              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Rocks D. Xebec</div>
+            </a>
+            <a class="leader-card-link" href="/decklists/rg-luffy.html">
+              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">RG Luffy</div>
+            </a>
+            <a class="leader-card-link" href="/decklists/buggy-op09-042.html">
+              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Buggy</div>
+            </a>
+            <a class="leader-card-link" href="/decklists/eb05-nico-robin.html">
+              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Nico Robin</div>
+            </a>
+            <a class="leader-card-link is-new-set" href="/decklists/saint-gunko.html">
+              <img src="/img/cards/OP18/OP18-060.webp" alt="Saint Gunko leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Saint Gunko</div>
+            </a>
+            <a class="leader-card-link" href="/decklists/enel.html">
+              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Enel</div>
+            </a>
+            <a class="leader-card-link" href="/decklists/st10-luffy.html">
+              <img src="/img/cards/ST10/ST10-002.webp" alt="ST10 Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">ST10 Luffy</div>
+            </a>
+            <a class="leader-card-link is-new-set" href="/decklists/spandam.html">
+              <img src="/img/cards/OP18/OP18-079.webp" alt="Spandam leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Spandam</div>
+            </a>
+            <a class="leader-card-link is-new-set" href="/decklists/franky-op18.html">
+              <img src="/img/cards/OP18/OP18-021.webp" alt="Franky leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">Franky</div>
+            </a>
+            <a class="leader-card-link is-new-set" href="/decklists/op18-luffy.html">
+              <img src="/img/cards/OP18/OP18-022.webp" alt="OP18 Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
+              <div class="caption">OP18 Luffy</div>
+            </a>
+            </div>
+          </div>
+        </section>
 
         <section class="card home-panel home-recent" id="recent">
           <p class="home-leaders-kicker">Results</p>
@@ -735,531 +1325,6 @@
           <div class="recent-more-row">
             <button type="button" class="recent-more-btn" data-recent-more="#home-recent-list">Show more lists</button>
             <a class="recent-all-link" href="/recent.html">All recent lists →</a>
-          </div>
-        </section>
-
-        <a class="events-banner" id="events" href="https://en.onepiece-cardgame.com/events/" target="_blank" rel="noopener">
-          <div>
-            <div class="kicker">Official calendar</div>
-            <div class="title">ONE PIECE CARD GAME events</div>
-            <div class="muted" style="margin-top:4px">Championships, regionals, Treasure Cups, and store tournaments</div>
-          </div>
-          <div class="go">Official events →</div>
-        </a>
-
-        <nav class="home-big3" aria-label="Main sections">
-          <a class="home-big home-big-tier" href="/tier-list.html">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2.1 13.85 5.2h-3.7L12 2.1Z"/>
-                <rect x="10.15" y="5.35" width="3.7" height="1.85" rx="0.4"/>
-                <path d="M9 20.6V8.9h6v11.7H9Z"/>
-                <path d="M3.6 20.6v-6.4H9v6.4H3.6Z" opacity=".88"/>
-                <path d="M15 20.6v-4.7h5.4v4.7H15Z" opacity=".72"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Tier List</span>
-            <span class="home-big-note">OP-18 S through D with leader pictures</span>
-          </a>
-          <a class="home-big home-big-egb" href="/extra-grand-battle.html">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="8"/>
-                <path d="M12 8v8M8 12h8"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Extra Grand Battle</span>
-            <span class="home-big-note">EXTRA cups with their own pie, tier, and recent lists</span>
-          </a>
-          <a class="home-big home-big-recent" href="#recent">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-                <path d="M8 7h11M8 12h11M8 17h11M4 7h.01M4 12h.01M4 17h.01"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Recent Lists</span>
-            <span class="home-big-note">Newest complete 50-card results</span>
-          </a>
-          <a class="home-big home-big-leaders" href="#leaders">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="5" width="12" height="16" rx="2"/>
-                <rect x="9" y="3" width="12" height="16" rx="2"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Leaders</span>
-            <span class="home-big-note">Top ten from the newest 200 lists</span>
-          </a>
-          <a class="home-big home-big-shop" href="/shop/">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 8h12l-1 12H7L6 8Z"/>
-                <path d="M9 8V7a3 3 0 0 1 6 0v1"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Shop</span>
-            <span class="home-big-note">Sleeves, dice, playmats, and deck boxes</span>
-          </a>
-          <a class="home-big home-big-discord" href="https://discord.gg/adZ2WUQ3D" target="_blank" rel="noopener">
-            <span class="home-big-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M19.3 5.2A17.4 17.4 0 0 0 14.9 4l-.2.4a15.2 15.2 0 0 1 3.6 1.1c-3.3-1.5-6.6-1.5-9.8 0 .4-.2.9-.4 1.3-.6l-.2-.4A17.3 17.3 0 0 0 4.7 5.2C1.9 9.4 1.1 13.5 1.5 17.5a17.7 17.7 0 0 0 5.4 2.7l.7-1.1a11.5 11.5 0 0 1-2.1-1l.2-.1c1.6.7 3.3 1.2 5.1 1.2s3.5-.4 5.1-1.2l.2.1a11.5 11.5 0 0 1-2.1 1l.7 1.1a17.7 17.7 0 0 0 5.4-2.7c.5-4.6-.7-8.7-3.8-12.3ZM8.8 14.8c-1 0-1.9-.9-1.9-2s.8-2 1.9-2 1.9.9 1.9 2-.8 2-1.9 2Zm6.4 0c-1 0-1.9-.9-1.9-2s.8-2 1.9-2 1.9.9 1.9 2-.8 2-1.9 2Z"/>
-              </svg>
-            </span>
-            <span class="home-big-title">Discord</span>
-            <span class="home-big-note">Share lists and talk the meta</span>
-          </a>
-        </nav>
-
-        <section class="card home-panel home-featured" id="featured">
-          <p class="home-leaders-kicker">Top cuts</p>
-          <div class="section-title">
-            <h3>Featured results</h3>
-            <a href="/recent.html">All recent →</a>
-          </div>
-          <p class="muted home-recent-lede">First through fourth from hosted events. Regionals, championships, and finals sit ahead of online cups. One list per leader when we can.</p>
-          <div class="featured-grid">
-            <a class="featured-card color-red-green is-major" href="/decklists/rg-luffy/optcggg-1st-benny-play-tcg-s-oklahoma-city-regionals.html">
-              <span class="featured-place">1st</span>
-              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Benny - Play!TCG&#x27;s Oklahoma City Regionals</div>
-                <div class="muted"><span class="event-rank event-rank-major">Regional</span> Play!TCG&#x27;s Oklahoma City Regional · 2026-11-23</div>
-              </div>
-            </a>
-            <a class="featured-card color-black is-major" href="/decklists/marshall-d-teach-op09-081/optcggg-1st-aldo-baglio-peco-bordeaux-regionals.html">
-              <span class="featured-place">1st</span>
-              <img src="/img/cards/OP09/OP09-081.webp" alt="Marshall.D.Teach leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Aldo-Baglio - PECO Bordeaux Regionals</div>
-                <div class="muted"><span class="event-rank event-rank-major">Regional</span> PECO Bordeaux Regional · 2026-11-15</div>
-              </div>
-            </a>
-            <a class="featured-card color-purple is-major" href="/decklists/op17/kaido/optcggg-3rd-imran-peco-bordeaux-regionals.html">
-              <span class="featured-place">3rd</span>
-              <img src="/img/cards/OP17/OP17-058.webp" alt="Kaido leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Imran - PECO Bordeaux Regionals</div>
-                <div class="muted"><span class="event-rank event-rank-major">Regional</span> PECO Bordeaux Regional · 2026-11-15</div>
-              </div>
-            </a>
-            <a class="featured-card color-blue is-major" href="/decklists/op17/rocks-d-xebec/optcggg-4th-nobu-carta-magica-niagara-regionals.html">
-              <span class="featured-place">4th</span>
-              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Nobu - Carta Magica Niagara Regionals</div>
-                <div class="muted"><span class="event-rank event-rank-major">Regional</span> Carta Magica Niagara Regional · 2026-11-14</div>
-              </div>
-            </a>
-            <a class="featured-card color-yellow" href="/decklists/op05-enel/1st-gonzalo-alonso-liga-phoenix-2026-one-piece-mana-45.html">
-              <span class="featured-place">1st</span>
-              <img src="/img/cards/OP05/OP05-098.webp" alt="OP05 Enel leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Gonzalo Alonso - OP05 Enel</div>
-                <div class="muted"><span class="event-rank event-rank-league">League</span> Liga Phoenix 2026 · Mana 45 · 2026-11-17</div>
-              </div>
-            </a>
-            <a class="featured-card color-blue" href="/decklists/buggy-op09-042/2nd-jose-laaz-liga-phoenix-2026-one-piece-mana-45.html">
-              <span class="featured-place">2nd</span>
-              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Jose Laaz - Buggy</div>
-                <div class="muted"><span class="event-rank event-rank-league">League</span> Liga Phoenix 2026 · Mana 45 · 2026-11-17</div>
-              </div>
-            </a>
-            <a class="featured-card color-purple" href="/decklists/enel/2nd-lordrafa-versus-cup.html">
-              <span class="featured-place">2nd</span>
-              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">lordRafa - Enel</div>
-                <div class="muted">Versus Cup · 2026-11-26</div>
-              </div>
-            </a>
-            <a class="featured-card color-green-yellow" href="/decklists/eb05-nico-robin/3rd-lajofa-versus-cup.html">
-              <span class="featured-place">3rd</span>
-              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="72" height="100" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="featured-copy">
-                <div class="who">Lajofa - Nico Robin</div>
-                <div class="muted">Versus Cup · 2026-11-26</div>
-              </div>
-            </a>
-          </div>
-        </section>
-
-        <section class="card home-panel home-notes" id="meta-notes">
-          <p class="home-leaders-kicker">Original notes</p>
-          <div class="section-title">
-            <h3>This week in the meta</h3>
-            <a href="/guides/weekly-meta.html">Full write-up →</a>
-          </div>
-          <p class="home-notes-lede">Rocks D. Xebec shows up on 38 of the newest 200 hosted lists. RG Luffy (33) and Buggy (17) are the next names in that window. Saint Gunko has the best first-place rate in the same slice: 4 firsts from 42 placed lists (9.5%). That is a first-place rate, not a game win rate.</p>
-          <div class="home-notes-grid">
-            <a class="home-note" href="/guides/weekly-meta.html">
-              <span class="kicker">Weekly meta</span>
-              <strong>What the hosted lists are actually playing</strong>
-              <span>A short read on the tier list, the share chart, and which names are filling recent events.</span>
-            </a>
-            <a class="home-note" href="/guides/matchups.html">
-              <span class="kicker">Matchup notes</span>
-              <strong>How the top leaders attack each other</strong>
-              <span>Printed leader text, plus the Mihawk pairing counts already on this site. No copied tier graphic.</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="card home-panel home-tier" id="tier">
-          <p class="home-leaders-kicker">Current format</p>
-          <div class="section-title">
-            <h3>Tier list</h3>
-            <a href="/tier-list.html">Full board →</a>
-          </div>
-          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through B on this page; banned leaders sit unranked. OP18 leaders have a red border. C and D on the full board.</p>
-          <div class="tier-board" aria-label="Current format tier list">
-        <div class="tier-row tier-splus">
-          <div class="tier-label">S+</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-purple-black is-new-set" href="/decklists/saint-gunko.html">
-              <img src="/img/cards/OP18/OP18-060.webp" alt="Saint Gunko leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Saint Gunko</div>
-              <div class="meta">12 recent top 8s</div>
-            </a>
-          </div>
-        </div>
-        <div class="tier-row tier-s">
-          <div class="tier-label">S</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-blue" href="/decklists/op17/rocks-d-xebec.html">
-              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Rocks D. Xebec</div>
-              <div class="meta">29 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-blue" href="/decklists/buggy-op09-042.html">
-              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Buggy</div>
-              <div class="meta">17 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-green-yellow" href="/decklists/eb05-nico-robin.html">
-              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Nico Robin</div>
-              <div class="meta">9 recent top 8s</div>
-            </a>
-          </div>
-        </div>
-        <div class="tier-row tier-a">
-          <div class="tier-label">A</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-red-black" href="/decklists/sabo.html">
-              <img src="/img/cards/OP13/OP13-004.webp" alt="Sabo leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Sabo</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-purple" href="/decklists/enel.html">
-              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Enel</div>
-              <div class="meta">7 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-red" href="/decklists/portgas-d-ace.html">
-              <img src="/img/cards/OP16/OP16-001.webp" alt="Portgas D. Ace leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Portgas D. Ace</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-black" href="/decklists/op17/monkey-d-luffy.html">
-              <img src="/img/cards/OP17/OP17-079.webp" alt="Monkey D. Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Monkey D. Luffy</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-purple" href="/decklists/op17/kaido.html">
-              <img src="/img/cards/OP17/OP17-058.webp" alt="Kaido leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Kaido</div>
-              <div class="meta">6 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-red-purple" href="/decklists/st10-luffy.html">
-              <img src="/img/cards/ST10/ST10-002.webp" alt="ST10 Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">ST10 Luffy</div>
-              <div class="meta">7 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-black" href="/decklists/marshall-d-teach-op09-081.html">
-              <img src="/img/cards/OP09/OP09-081.webp" alt="Marshall.D.Teach leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Marshall.D.Teach</div>
-              <div class="meta">4 recent top 8s</div>
-            </a>
-          </div>
-        </div>
-        <div class="tier-row tier-b">
-          <div class="tier-label">B</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-green" href="/decklists/op17/shanks.html">
-              <img src="/img/cards/OP17/OP17-020.webp" alt="Shanks leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Shanks</div>
-              <div class="meta">5 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-yellow" href="/decklists/op17/charlotte-linlin.html">
-              <img src="/img/cards/OP17/OP17-099.webp" alt="Charlotte Linlin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Charlotte Linlin</div>
-              <div class="meta">0 recent lists</div>
-            </a>
-            <a class="tier-leader color-blue-yellow" href="/decklists/boa-hancock.html">
-              <img src="/img/cards/OP14/OP14-041.webp" alt="Boa Hancock leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Boa Hancock</div>
-              <div class="meta">5 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-purple-yellow" href="/decklists/nico-robin.html">
-              <img src="/img/cards/OP09/OP09-062.webp" alt="Nico Robin leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Nico Robin</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-blue-yellow" href="/decklists/nami.html">
-              <img src="/img/cards/OP11/OP11-041.webp" alt="Nami leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Nami</div>
-              <div class="meta">4 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-green-blue" href="/decklists/gb-luffy.html">
-              <img src="/img/cards/OP16/OP16-022.webp" alt="GB Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">GB Luffy</div>
-              <div class="meta">7 recent lists</div>
-            </a>
-            <a class="tier-leader color-red-green" href="/decklists/luffy-ace.html">
-              <img src="/img/cards/ST30/ST30-001.webp" alt="Luffy &amp; Ace leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Luffy &amp; Ace</div>
-              <div class="meta">2 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-black-yellow" href="/decklists/blackbeard.html">
-              <img src="/img/cards/OP16/OP16-080.webp" alt="Blackbeard leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Blackbeard</div>
-              <div class="meta">2 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-black-yellow" href="/decklists/gecko-moria.html">
-              <img src="/img/cards/OP14/OP14-080.webp" alt="Gecko Moria leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Gecko Moria</div>
-              <div class="meta">1 recent lists</div>
-            </a>
-            <a class="tier-leader color-black-yellow is-new-set" href="/decklists/spandam.html">
-              <img src="/img/cards/OP18/OP18-079.webp" alt="Spandam leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Spandam</div>
-              <div class="meta">3 recent top 8s</div>
-            </a>
-          </div>
-        </div>
-        <div class="tier-row tier-unranked">
-          <div class="tier-label">Unr.</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-red-green" href="/decklists/rg-luffy.html">
-              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">RG Luffy</div>
-              <div class="meta">Banned</div>
-            </a>
-            <a class="tier-leader color-green" href="/decklists/mihawk.html">
-              <img src="/img/cards/OP14/OP14-020.webp" alt="Mihawk leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Mihawk</div>
-              <div class="meta">Banned</div>
-            </a>
-          </div>
-        </div>
-        <div class="tier-row tier-new">
-          <div class="tier-label">New</div>
-          <div class="tier-leaders">
-            <a class="tier-leader color-green-purple is-new-set" href="/decklists/franky-op18.html">
-              <img src="/img/cards/OP18/OP18-021.webp" alt="Franky leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Franky</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-blue is-new-set" href="/decklists/ms-all-sunday.html">
-              <img src="/img/cards/OP18/OP18-041.webp" alt="Ms. All Sunday leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Ms. All Sunday</div>
-              <div class="meta">1 recent top 8s</div>
-            </a>
-            <a class="tier-leader color-red-blue is-new-set" href="/decklists/karoo.html">
-              <img src="/img/cards/OP18/OP18-001.webp" alt="Karoo leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">Karoo</div>
-              <div class="meta">7 recent lists</div>
-            </a>
-            <a class="tier-leader color-green is-new-set" href="/decklists/op18-luffy.html">
-              <img src="/img/cards/OP18/OP18-022.webp" alt="OP18 Luffy leader card" width="86" height="120" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="name">OP18 Luffy</div>
-              <div class="meta">11 recent lists</div>
-            </a>
-          </div>
-        </div>
-          </div>
-        </section>
-
-        <section class="card home-panel home-meta-pie" id="meta-share">
-          <p class="home-leaders-kicker">Format share</p>
-          <div class="section-title">
-            <h3>OP-18 Meta</h3>
-            <a href="/tier-list.html">Tier list →</a>
-          </div>
-          <p class="muted home-recent-lede">Share of the newest hosted lists that play at least one OP18 card. The hole is the leader converting best among these lists. Names sit on every slice.</p>
-          <div class="meta-pie-board">
-            <div class="meta-pie-disk" style="background:conic-gradient(#6a1b9a 0.00% 23.68%, #1565c0 24.24% 34.62%, #212121 35.18% 42.43%, #b71c1c 42.99% 49.72%, #2e7d32 50.28% 55.97%, #71a774 56.53% 61.18%, #ce6565 61.74% 65.87%, #5d895f 66.43% 70.03%, #6096d4 70.59% 73.68%, #4f7bae 74.24% 77.32%, #8a8580 77.88% 100.00%)">
-              <a class="meta-pie-hole" href="/decklists/saint-gunko.html" aria-label="Saint Gunko"><img class="meta-pie-hole-face" src="/img/cards/OP18/OP18-060.webp" alt="" width="220" height="220" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" /></a>
-              <a class="meta-pie-on" href="/decklists/saint-gunko.html" style="left:78.71%;top:19.35%">Gunko</a>
-              <a class="meta-pie-on" href="/decklists/buggy-op09-042.html" style="left:90.39%;top:61.53%">Buggy</a>
-              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/spandam.html" style="left:79.44%;top:84.69%">Spandam</a>
-              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/rg-luffy.html" style="left:57.83%;top:83.60%">RG Luffy</a>
-              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/eb05-nico-robin.html" style="left:41.12%;top:94.63%">Robin</a>
-              <a class="meta-pie-on meta-pie-on-tight" href="/decklists/franky-op18.html" style="left:31.78%;top:79.30%">Franky</a>
-              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/sabo.html" style="left:15.31%;top:79.44%">Sabo</a>
-              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/op18-luffy.html" style="left:18.58%;top:64.24%">OP18 Luffy</a>
-              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/nami.html" style="left:5.24%;top:58.15%">Nami</a>
-              <a class="meta-pie-on meta-pie-on-tiny" href="/decklists/ms-all-sunday.html" style="left:15.54%;top:48.31%">Sunday</a>
-              <a class="meta-pie-on" href="/decklists/op17.html" style="left:22.83%;top:17.97%">Other</a>
-            </div>
-            <ul class="meta-pie-legend" aria-label="OP18 list share">
-            <li style="--slice:#6a1b9a">
-              <span class="meta-pie-swatch" style="background:#6a1b9a"></span>
-              <img class="meta-pie-face" src="/img/cards/OP18/OP18-060.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/saint-gunko.html">Saint Gunko</a>
-                <span class="meta-pie-legend-tier">S+ · 8</span>
-              </span>
-              <span class="meta-pie-legend-pct">24%</span>
-            </li>
-            <li style="--slice:#1565c0">
-              <span class="meta-pie-swatch" style="background:#1565c0"></span>
-              <img class="meta-pie-face" src="/img/cards/OP09/OP09-042.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/buggy-op09-042.html">Buggy</a>
-                <span class="meta-pie-legend-tier">S · 6</span>
-              </span>
-              <span class="meta-pie-legend-pct">11%</span>
-            </li>
-            <li style="--slice:#212121">
-              <span class="meta-pie-swatch" style="background:#212121"></span>
-              <img class="meta-pie-face" src="/img/cards/OP18/OP18-079.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/spandam.html">Spandam</a>
-                <span class="meta-pie-legend-tier">B · 2</span>
-              </span>
-              <span class="meta-pie-legend-pct">7.8%</span>
-            </li>
-            <li style="--slice:#b71c1c">
-              <span class="meta-pie-swatch" style="background:#b71c1c"></span>
-              <img class="meta-pie-face" src="/img/cards/OP13/OP13-001.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/rg-luffy.html">RG Luffy</a>
-                <span class="meta-pie-legend-tier">Banned</span>
-              </span>
-              <span class="meta-pie-legend-pct">7.3%</span>
-            </li>
-            <li style="--slice:#2e7d32">
-              <span class="meta-pie-swatch" style="background:#2e7d32"></span>
-              <img class="meta-pie-face" src="/img/cards/EB05/EB05-010.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/eb05-nico-robin.html">Nico Robin</a>
-                <span class="meta-pie-legend-tier">S · 6</span>
-              </span>
-              <span class="meta-pie-legend-pct">6.2%</span>
-            </li>
-            <li style="--slice:#71a774">
-              <span class="meta-pie-swatch" style="background:#71a774"></span>
-              <img class="meta-pie-face" src="/img/cards/OP18/OP18-021.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/franky-op18.html">Franky</a>
-                <span class="meta-pie-legend-tier">C · 1</span>
-              </span>
-              <span class="meta-pie-legend-pct">5.2%</span>
-            </li>
-            <li style="--slice:#ce6565">
-              <span class="meta-pie-swatch" style="background:#ce6565"></span>
-              <img class="meta-pie-face" src="/img/cards/OP13/OP13-004.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/sabo.html">Sabo</a>
-                <span class="meta-pie-legend-tier">A · 30</span>
-              </span>
-              <span class="meta-pie-legend-pct">4.7%</span>
-            </li>
-            <li style="--slice:#5d895f">
-              <span class="meta-pie-swatch" style="background:#5d895f"></span>
-              <img class="meta-pie-face" src="/img/cards/OP18/OP18-022.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/op18-luffy.html">OP18 Luffy</a>
-                <span class="meta-pie-legend-tier">C · 1</span>
-              </span>
-              <span class="meta-pie-legend-pct">4.2%</span>
-            </li>
-            <li style="--slice:#6096d4">
-              <span class="meta-pie-swatch" style="background:#6096d4"></span>
-              <img class="meta-pie-face" src="/img/cards/OP11/OP11-041.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/nami.html">Nami</a>
-                <span class="meta-pie-legend-tier">B · 12</span>
-              </span>
-              <span class="meta-pie-legend-pct">3.6%</span>
-            </li>
-            <li style="--slice:#4f7bae">
-              <span class="meta-pie-swatch" style="background:#4f7bae"></span>
-              <img class="meta-pie-face" src="/img/cards/OP18/OP18-041.webp" alt="" width="48" height="48" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/ms-all-sunday.html">Ms. All Sunday</a>
-                <span class="meta-pie-legend-tier">C · 1</span>
-              </span>
-              <span class="meta-pie-legend-pct">3.6%</span>
-            </li>
-            <li style="--slice:#8a8580">
-              <span class="meta-pie-swatch" style="background:#8a8580"></span>
-              <span class="meta-pie-face meta-pie-face-empty" aria-hidden="true"></span>
-              <span class="meta-pie-legend-copy">
-                <a href="/decklists/op17.html">Other</a>
-                <span class="meta-pie-legend-tier">Unranked</span>
-              </span>
-              <span class="meta-pie-legend-pct">22%</span>
-            </li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="home-leaders-flow" id="leaders">
-          <div class="home-leaders-intro">
-            <p class="home-leaders-kicker">Popular now</p>
-            <div class="home-leaders-intro-row">
-              <h3>Leaders</h3>
-              <a href="/decklists/op17.html">All leader pages →</a>
-            </div>
-          </div>
-          <div class="card home-panel home-leaders-grid">
-            <div class="leader-cards home-cards" aria-label="Popular leader card pictures">
-            <a class="leader-card-link" href="/decklists/op17/rocks-d-xebec.html">
-              <img src="/img/cards/OP17/OP17-039.webp" alt="Rocks D. Xebec leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Rocks D. Xebec</div>
-            </a>
-            <a class="leader-card-link" href="/decklists/rg-luffy.html">
-              <img src="/img/cards/OP13/OP13-001.webp" alt="RG Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">RG Luffy</div>
-            </a>
-            <a class="leader-card-link" href="/decklists/buggy-op09-042.html">
-              <img src="/img/cards/OP09/OP09-042.webp" alt="Buggy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Buggy</div>
-            </a>
-            <a class="leader-card-link" href="/decklists/eb05-nico-robin.html">
-              <img src="/img/cards/EB05/EB05-010.webp" alt="Nico Robin leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Nico Robin</div>
-            </a>
-            <a class="leader-card-link is-new-set" href="/decklists/saint-gunko.html">
-              <img src="/img/cards/OP18/OP18-060.webp" alt="Saint Gunko leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Saint Gunko</div>
-            </a>
-            <a class="leader-card-link" href="/decklists/enel.html">
-              <img src="/img/cards/OP15/OP15-058.webp" alt="Enel leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Enel</div>
-            </a>
-            <a class="leader-card-link" href="/decklists/st10-luffy.html">
-              <img src="/img/cards/ST10/ST10-002.webp" alt="ST10 Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">ST10 Luffy</div>
-            </a>
-            <a class="leader-card-link is-new-set" href="/decklists/spandam.html">
-              <img src="/img/cards/OP18/OP18-079.webp" alt="Spandam leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Spandam</div>
-            </a>
-            <a class="leader-card-link is-new-set" href="/decklists/franky-op18.html">
-              <img src="/img/cards/OP18/OP18-021.webp" alt="Franky leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">Franky</div>
-            </a>
-            <a class="leader-card-link is-new-set" href="/decklists/op18-luffy.html">
-              <img src="/img/cards/OP18/OP18-022.webp" alt="OP18 Luffy leader card" width="300" height="419" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/img/cards/placeholder.svg'" />
-              <div class="caption">OP18 Luffy</div>
-            </a>
-            </div>
           </div>
         </section>
         <!-- /HOME_BODY -->
