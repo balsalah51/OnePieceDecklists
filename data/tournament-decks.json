@@ -7999,6 +7999,28 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
       "format": ""
+    },
+    {
+      "slug": "6th-jos-cuevas-blare-tcg-phoenix-devoto-one-piece-open",
+      "href": "/decklists/op17/rocks-d-xebec/6th-jos-cuevas-blare-tcg-phoenix-devoto-one-piece-open.html",
+      "player": "José Cuevas [Blare.TCG]",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 6,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-facundo-gabarrot-phoenix-devoto-one-piece-open",
+      "href": "/decklists/op17/rocks-d-xebec/10th-facundo-gabarrot-phoenix-devoto-one-piece-open.html",
+      "player": "Facundo Gabarrot",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 10,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
     }
   ],
   "OP17-058": [
@@ -10871,6 +10893,39 @@
       "date": "2026-11-17",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6af58a2900d53a11f5b91e31/standings",
+      "format": ""
+    },
+    {
+      "slug": "4th-lauty-capece-phoenix-devoto-one-piece-open",
+      "href": "/decklists/op17/kaido/4th-lauty-capece-phoenix-devoto-one-piece-open.html",
+      "player": "Lauty Capece",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 4,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
+    },
+    {
+      "slug": "9th-pio-cattoni-bokogod-phoenix-devoto-one-piece-open",
+      "href": "/decklists/op17/kaido/9th-pio-cattoni-bokogod-phoenix-devoto-one-piece-open.html",
+      "player": "Pio Cattoni [Bokogod]",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 9,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
+    },
+    {
+      "slug": "13th-ignacio-agostini-phoenix-phoenix-devoto-one-piece-open",
+      "href": "/decklists/op17/kaido/13th-ignacio-agostini-phoenix-phoenix-devoto-one-piece-open.html",
+      "player": "Ignacio Agostini [PhoeniX]",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 13,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
       "format": ""
     }
   ],
@@ -39684,6 +39739,17 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
       "format": ""
+    },
+    {
+      "slug": "14th-juli-n-cassano-ghio-phoenix-devoto-one-piece-open",
+      "href": "/decklists/rosinante/14th-juli-n-cassano-ghio-phoenix-devoto-one-piece-open.html",
+      "player": "Julián Cassano ghio",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 14,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
     }
   ],
   "OP15-002": [
@@ -42108,6 +42174,17 @@
       "date": "2026-11-16",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6af5879bdcbca32da6c4f034/standings",
+      "format": ""
+    },
+    {
+      "slug": "12th-jorge-arraigada-phoenix-devoto-one-piece-open",
+      "href": "/decklists/yamato/12th-jorge-arraigada-phoenix-devoto-one-piece-open.html",
+      "player": "Jorge Arraigada",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 12,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
       "format": ""
     }
   ],
@@ -53144,6 +53221,17 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
       "format": ""
+    },
+    {
+      "slug": "8th-cristian-grossi-blare-tcg-phoenix-devoto-one-piece-open",
+      "href": "/decklists/boa-hancock/8th-cristian-grossi-blare-tcg-phoenix-devoto-one-piece-open.html",
+      "player": "Cristian Grossi [Blare.TCG]",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 8,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
     }
   ],
   "OP12-081": [
@@ -62642,6 +62730,17 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
       "format": ""
+    },
+    {
+      "slug": "2nd-imanol-calvo-phoenix-devoto-one-piece-open",
+      "href": "/decklists/eb05-nico-robin/2nd-imanol-calvo-phoenix-devoto-one-piece-open.html",
+      "player": "Imanol Calvo",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 2,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
     }
   ],
   "OP14-079": [
@@ -63559,6 +63658,39 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
       "format": ""
+    },
+    {
+      "slug": "1st-juan-alvarez-phoenix-devoto-one-piece-open",
+      "href": "/decklists/buggy-op09-042/1st-juan-alvarez-phoenix-devoto-one-piece-open.html",
+      "player": "Juan Alvarez",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 1,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
+    },
+    {
+      "slug": "5th-jose-laaz-phoenix-devoto-one-piece-open",
+      "href": "/decklists/buggy-op09-042/5th-jose-laaz-phoenix-devoto-one-piece-open.html",
+      "player": "Jose Laaz",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 5,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
+    },
+    {
+      "slug": "7th-gonzalo-alonso-phoenix-devoto-one-piece-open",
+      "href": "/decklists/buggy-op09-042/7th-gonzalo-alonso-phoenix-devoto-one-piece-open.html",
+      "player": "Gonzalo Alonso",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 7,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
+      "format": ""
     }
   ],
   "OP09-081": [
@@ -64017,6 +64149,17 @@
       "date": "2026-11-25",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
+      "format": ""
+    },
+    {
+      "slug": "3rd-alexis-moragues-bokogod-phoenix-devoto-one-piece-open",
+      "href": "/decklists/trafalgar-law-op14-001/3rd-alexis-moragues-bokogod-phoenix-devoto-one-piece-open.html",
+      "player": "Alexis Moragues[Bokogod]",
+      "tournament": "PHOENIX DEVOTO - ONE PIECE - OPEN",
+      "placing": 3,
+      "date": "2026-11-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6ad30a6b115c12b73a5a5e5b/standings",
       "format": ""
     }
   ],

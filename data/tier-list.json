@@ -1,8 +1,31 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
+    {
+      "id": "OP09-042",
+      "name": "Buggy",
+      "href": "/decklists/buggy-op09-042.html",
+      "image": "/img/cards/OP09/OP09-042.webp",
+      "color": "color-blue",
+      "color_label": "Blue",
+      "tier": "S+",
+      "score": 8.12,
+      "sources": 1,
+      "votes": {
+        "S+": 1
+      },
+      "lists": 75,
+      "wins": 2,
+      "top8": 20,
+      "top4": 11,
+      "recent_lists": 75,
+      "recent_wins": 2,
+      "recent_top8": 20,
+      "community": 28,
+      "best": 1
+    },
     {
       "id": "OP18-060",
       "name": "Saint Gunko",
@@ -23,7 +46,7 @@
       "recent_lists": 54,
       "recent_wins": 4,
       "recent_top8": 12,
-      "community": 1,
+      "community": 3,
       "best": 1
     },
     {
@@ -41,37 +64,14 @@
         "A": 3,
         "S+": 1
       },
-      "lists": 636,
+      "lists": 638,
       "wins": 19,
-      "top8": 132,
+      "top8": 133,
       "top4": 70,
-      "recent_lists": 144,
+      "recent_lists": 146,
       "recent_wins": 4,
-      "recent_top8": 29,
-      "community": 138,
-      "best": 1
-    },
-    {
-      "id": "OP09-042",
-      "name": "Buggy",
-      "href": "/decklists/buggy-op09-042.html",
-      "image": "/img/cards/OP09/OP09-042.webp",
-      "color": "color-blue",
-      "color_label": "Blue",
-      "tier": "S",
-      "score": 6.25,
-      "sources": 1,
-      "votes": {
-        "S": 1
-      },
-      "lists": 72,
-      "wins": 1,
-      "top8": 17,
-      "top4": 10,
-      "recent_lists": 72,
-      "recent_wins": 1,
-      "recent_top8": 17,
-      "community": 7,
+      "recent_top8": 30,
+      "community": 146,
       "best": 1
     },
     {
@@ -87,14 +87,14 @@
       "votes": {
         "S": 1
       },
-      "lists": 60,
+      "lists": 61,
       "wins": 3,
-      "top8": 12,
-      "top4": 9,
-      "recent_lists": 44,
+      "top8": 13,
+      "top4": 10,
+      "recent_lists": 45,
       "recent_wins": 3,
-      "recent_top8": 9,
-      "community": 14,
+      "recent_top8": 10,
+      "community": 15,
       "best": 1
     },
     {
@@ -145,7 +145,7 @@
       "recent_lists": 18,
       "recent_wins": 0,
       "recent_top8": 7,
-      "community": 166,
+      "community": 174,
       "best": 1
     },
     {
@@ -174,6 +174,31 @@
       "best": 1
     },
     {
+      "id": "OP17-058",
+      "name": "Kaido",
+      "href": "/decklists/op17/kaido.html",
+      "image": "/img/cards/OP17/OP17-058.webp",
+      "color": "color-purple",
+      "color_label": "Purple",
+      "tier": "A",
+      "score": 25.6,
+      "sources": 12,
+      "votes": {
+        "B": 4,
+        "C": 2,
+        "A": 6
+      },
+      "lists": 279,
+      "wins": 5,
+      "top8": 46,
+      "top4": 18,
+      "recent_lists": 32,
+      "recent_wins": 0,
+      "recent_top8": 7,
+      "community": 79,
+      "best": 1
+    },
+    {
       "id": "OP17-079",
       "name": "Monkey D. Luffy",
       "href": "/decklists/op17/monkey-d-luffy.html",
@@ -199,31 +224,6 @@
       "best": 1
     },
     {
-      "id": "OP17-058",
-      "name": "Kaido",
-      "href": "/decklists/op17/kaido.html",
-      "image": "/img/cards/OP17/OP17-058.webp",
-      "color": "color-purple",
-      "color_label": "Purple",
-      "tier": "A",
-      "score": 23.73,
-      "sources": 12,
-      "votes": {
-        "B": 5,
-        "C": 2,
-        "A": 5
-      },
-      "lists": 276,
-      "wins": 5,
-      "top8": 45,
-      "top4": 17,
-      "recent_lists": 29,
-      "recent_wins": 0,
-      "recent_top8": 6,
-      "community": 79,
-      "best": 1
-    },
-    {
       "id": "ST10-002",
       "name": "ST10 Luffy",
       "href": "/decklists/st10-luffy.html",
@@ -243,14 +243,14 @@
       "recent_lists": 30,
       "recent_wins": 0,
       "recent_top8": 7,
-      "community": 6,
+      "community": 12,
       "best": 2
     },
     {
       "id": "OP09-081",
       "name": "Marshall.D.Teach",
       "href": "/decklists/marshall-d-teach-op09-081.html",
-      "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-081_EN.webp",
+      "image": "/img/cards/OP09/OP09-081.webp",
       "color": "color-black",
       "color_label": "Black",
       "tier": "A",
@@ -334,13 +334,13 @@
         "B": 4,
         "A": 1
       },
-      "lists": 124,
+      "lists": 125,
       "wins": 5,
-      "top8": 42,
+      "top8": 43,
       "top4": 25,
-      "recent_lists": 19,
+      "recent_lists": 20,
       "recent_wins": 0,
-      "recent_top8": 5,
+      "recent_top8": 6,
       "community": 46,
       "best": 1
     },
@@ -515,7 +515,7 @@
       "recent_lists": 19,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 1,
+      "community": 3,
       "best": 2
     },
     {
@@ -532,14 +532,14 @@
         "B": 4,
         "S": 1
       },
-      "lists": 185,
+      "lists": 186,
       "wins": 17,
       "top8": 110,
       "top4": 67,
-      "recent_lists": 25,
+      "recent_lists": 26,
       "recent_wins": 0,
       "recent_top8": 5,
-      "community": 41,
+      "community": 42,
       "best": 1
     },
     {
@@ -606,11 +606,11 @@
         "B": 1,
         "A": 1
       },
-      "lists": 136,
+      "lists": 137,
       "wins": 9,
       "top8": 55,
       "top4": 26,
-      "recent_lists": 3,
+      "recent_lists": 4,
       "recent_wins": 0,
       "recent_top8": 1,
       "community": 22,
@@ -695,7 +695,7 @@
       "id": "OP01-002",
       "name": "Trafalgar Law",
       "href": "/decklists/trafalgar-law-op01-002.html",
-      "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-002_EN.webp",
+      "image": "/img/cards/OP01/OP01-002.webp",
       "color": "color-red-green",
       "color_label": "Red/Green",
       "tier": "C",
@@ -734,7 +734,7 @@
       "recent_lists": 5,
       "recent_wins": 0,
       "recent_top8": 2,
-      "community": 3,
+      "community": 4,
       "best": 1
     },
     {
@@ -780,8 +780,31 @@
       "recent_lists": 12,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 0,
+      "community": 6,
       "best": 2
+    },
+    {
+      "id": "OP14-001",
+      "name": "Trafalgar Law",
+      "href": "/decklists/trafalgar-law-op14-001.html",
+      "image": "/img/cards/OP14/OP14-001.webp",
+      "color": "color-red",
+      "color_label": "Red",
+      "tier": "C",
+      "score": 1.25,
+      "sources": 1,
+      "votes": {
+        "C": 1
+      },
+      "lists": 11,
+      "wins": 0,
+      "top8": 1,
+      "top4": 1,
+      "recent_lists": 11,
+      "recent_wins": 0,
+      "recent_top8": 1,
+      "community": 2,
+      "best": 3
     },
     {
       "id": "OP18-022",
@@ -805,29 +828,6 @@
       "recent_top8": 0,
       "community": 0,
       "best": 12
-    },
-    {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
-      "href": "/decklists/trafalgar-law-op14-001.html",
-      "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-001_EN.webp",
-      "color": "color-red",
-      "color_label": "Red",
-      "tier": "C",
-      "score": 1.25,
-      "sources": 1,
-      "votes": {
-        "C": 1
-      },
-      "lists": 10,
-      "wins": 0,
-      "top8": 0,
-      "top4": 0,
-      "recent_lists": 10,
-      "recent_wins": 0,
-      "recent_top8": 0,
-      "community": 2,
-      "best": 10
     },
     {
       "id": "OP18-001",
@@ -856,7 +856,7 @@
       "id": "OP10-003",
       "name": "Sugar",
       "href": "/decklists/sugar-op10-003.html",
-      "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-003_EN.webp",
+      "image": "/img/cards/OP10/OP10-003.webp",
       "color": "color-red-purple",
       "color_label": "Red/Purple",
       "tier": "C",
@@ -902,7 +902,7 @@
       "id": "P-117",
       "name": "Nami",
       "href": "/decklists/nami-p-117.html",
-      "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-117_EN.webp",
+      "image": "/img/cards/P/P-117.webp",
       "color": "color-blue",
       "color_label": "Blue",
       "tier": "C",
@@ -1082,7 +1082,7 @@
       "recent_lists": 103,
       "recent_wins": 4,
       "recent_top8": 32,
-      "community": 185,
+      "community": 186,
       "best": 1
     },
     {
@@ -1545,7 +1545,7 @@
         "OP17-001": "C",
         "OP17-020": "A",
         "OP17-039": "S+",
-        "OP17-058": "B",
+        "OP17-058": "A",
         "OP17-079": "C",
         "OP11-041": "A",
         "OP16-001": "C",
@@ -1578,7 +1578,7 @@
         "OP13-100": "C",
         "EB05-010": "S",
         "OP14-079": "D",
-        "OP09-042": "S",
+        "OP09-042": "S+",
         "OP09-081": "A",
         "OP01-002": "C",
         "OP10-003": "C",
