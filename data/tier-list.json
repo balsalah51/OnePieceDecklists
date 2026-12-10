@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
@@ -16,14 +16,14 @@
       "votes": {
         "S+": 1
       },
-      "lists": 75,
+      "lists": 76,
       "wins": 2,
-      "top8": 20,
+      "top8": 21,
       "top4": 11,
-      "recent_lists": 75,
+      "recent_lists": 76,
       "recent_wins": 2,
-      "recent_top8": 20,
-      "community": 28,
+      "recent_top8": 21,
+      "community": 55,
       "best": 1
     },
     {
@@ -39,14 +39,14 @@
       "votes": {
         "S+": 1
       },
-      "lists": 54,
+      "lists": 55,
       "wins": 4,
-      "top8": 12,
+      "top8": 13,
       "top4": 6,
-      "recent_lists": 54,
+      "recent_lists": 55,
       "recent_wins": 4,
-      "recent_top8": 12,
-      "community": 3,
+      "recent_top8": 13,
+      "community": 25,
       "best": 1
     },
     {
@@ -71,7 +71,7 @@
       "recent_lists": 146,
       "recent_wins": 4,
       "recent_top8": 30,
-      "community": 146,
+      "community": 170,
       "best": 1
     },
     {
@@ -94,7 +94,7 @@
       "recent_lists": 45,
       "recent_wins": 3,
       "recent_top8": 10,
-      "community": 15,
+      "community": 19,
       "best": 1
     },
     {
@@ -120,7 +120,7 @@
       "recent_lists": 18,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 104,
+      "community": 107,
       "best": 1
     },
     {
@@ -145,7 +145,7 @@
       "recent_lists": 18,
       "recent_wins": 0,
       "recent_top8": 7,
-      "community": 174,
+      "community": 183,
       "best": 1
     },
     {
@@ -236,14 +236,14 @@
       "votes": {
         "A": 1
       },
-      "lists": 59,
+      "lists": 64,
       "wins": 0,
-      "top8": 14,
-      "top4": 4,
-      "recent_lists": 30,
+      "top8": 17,
+      "top4": 7,
+      "recent_lists": 35,
       "recent_wins": 0,
-      "recent_top8": 7,
-      "community": 12,
+      "recent_top8": 10,
+      "community": 25,
       "best": 2
     },
     {
@@ -266,7 +266,7 @@
       "recent_lists": 15,
       "recent_wins": 1,
       "recent_top8": 4,
-      "community": 11,
+      "community": 12,
       "best": 1
     },
     {
@@ -385,13 +385,13 @@
         "B": 2,
         "A": 4
       },
-      "lists": 171,
+      "lists": 173,
       "wins": 22,
-      "top8": 138,
+      "top8": 139,
       "top4": 101,
-      "recent_lists": 8,
+      "recent_lists": 10,
       "recent_wins": 1,
-      "recent_top8": 4,
+      "recent_top8": 5,
       "community": 52,
       "best": 1
     },
@@ -436,14 +436,14 @@
         "S": 1,
         "A": 2
       },
-      "lists": 260,
-      "wins": 12,
-      "top8": 57,
-      "top4": 33,
-      "recent_lists": 15,
-      "recent_wins": 2,
-      "recent_top8": 2,
-      "community": 66,
+      "lists": 261,
+      "wins": 13,
+      "top8": 58,
+      "top4": 34,
+      "recent_lists": 16,
+      "recent_wins": 3,
+      "recent_top8": 3,
+      "community": 69,
       "best": 1
     },
     {
@@ -515,7 +515,7 @@
       "recent_lists": 19,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 3,
+      "community": 8,
       "best": 2
     },
     {
@@ -539,7 +539,7 @@
       "recent_lists": 26,
       "recent_wins": 0,
       "recent_top8": 5,
-      "community": 42,
+      "community": 43,
       "best": 1
     },
     {
@@ -588,7 +588,7 @@
       "recent_lists": 25,
       "recent_wins": 1,
       "recent_top8": 6,
-      "community": 23,
+      "community": 25,
       "best": 1
     },
     {
@@ -757,7 +757,7 @@
       "recent_lists": 13,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 1,
+      "community": 2,
       "best": 4
     },
     {
@@ -780,7 +780,7 @@
       "recent_lists": 12,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 6,
+      "community": 24,
       "best": 2
     },
     {
@@ -803,7 +803,7 @@
       "recent_lists": 11,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 2,
+      "community": 13,
       "best": 3
     },
     {
@@ -1075,14 +1075,14 @@
       "score": 0.0,
       "sources": 0,
       "votes": {},
-      "lists": 391,
+      "lists": 392,
       "wins": 26,
       "top8": 174,
       "top4": 98,
-      "recent_lists": 103,
+      "recent_lists": 104,
       "recent_wins": 4,
       "recent_top8": 32,
-      "community": 186,
+      "community": 189,
       "best": 1
     },
     {

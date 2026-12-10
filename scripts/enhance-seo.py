@@ -540,6 +540,7 @@ def ensure_head(text: str, rel: str, title: str, desc: str, by_href: dict) -> st
     text = THEME_RE.sub("", text)
     text = ADSENSE_RE.sub("", text)
     text = ADSENSE_META_RE.sub("", text)
+    text = seo.IMPACT_RE.sub("\n", text)
     text = re.sub(r'(<link rel="stylesheet"[^>]*>)(?=<)', r"\1\n", text)
     if TITLE_RE.search(text):
         text = TITLE_RE.sub(f"<title>{html.escape(title)}</title>", text, count=1)

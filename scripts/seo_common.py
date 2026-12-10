@@ -16,8 +16,8 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-6"
-JS_VER = "op18-3"
+CSS_VER = "op18-7"
+JS_VER = "op18-4"
 # Red border on the newest English set's leaders. When OP-19 releases, set
 # this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
 NEW_SET = "OP18"
@@ -85,6 +85,9 @@ ADSENSE_SCRIPT = (
     'crossorigin="anonymous"></script>\n'
 )
 ADSENSE_HEAD = ADSENSE_META + ADSENSE_SCRIPT
+IMPACT_TOKEN = "d894e1ad-2e6f-4cbf-8534-a2e09fbbf50d"
+IMPACT_META = f"  <meta name='impact-site-verification' value='{IMPACT_TOKEN}'>\n"
+IMPACT_RE = re.compile(r"\s*<meta\s+name=['\"]impact-site-verification['\"][^>]*>\s*", re.I)
 ADS_TXT = "google.com, pub-1074015774205047, DIRECT, f08c47fec0942fa0\n"
 
 # Leader id -> nearby constructed pages (same color family, same set, or same character).
@@ -288,6 +291,7 @@ def google_head_tags(url: str, *, indexable: bool = True) -> str:
         f'  <link rel="alternate" hreflang="en" href="{u}" />\n'
         f'  <link rel="alternate" hreflang="x-default" href="{u}" />\n'
         f"{ADSENSE_HEAD}"
+        f"{IMPACT_META}"
     )
 
 
@@ -536,6 +540,9 @@ def apply_theme_chrome(text: str) -> str:
     """Add the theme boot script and header toggle. Safe to re-run."""
     text = re.sub(r'href="/css/site\.css(?:\?[^"]*)?"', f'href="/css/site.css?v={CSS_VER}"', text)
     text = re.sub(r'src="/js/site\.js(?:\?[^"]*)?"', f'src="/js/site.js?v={JS_VER}"', text)
+    text = IMPACT_RE.sub("\n", text)
+    if IMPACT_TOKEN not in text:
+        text = text.replace("<head>\n", "<head>\n" + IMPACT_META, 1)
     if 'id="opdl-theme-boot"' not in text:
         text = re.sub(
             r'(<link rel="stylesheet" href="/css/site\.css[^"]*"\s*/>)',
