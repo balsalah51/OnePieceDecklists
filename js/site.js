@@ -537,6 +537,7 @@
     var timer = null;
     var faces = [
       {name:"Saint Gunko",href:"/decklists/saint-gunko.html",img:"/img/cards/OP18/OP18-060.webp"},
+      {name:"Saint Gunko",href:"/decklists/saint-gunko/gunko.html",img:"/img/cards/OP18/OP18-060.webp"},
       {name:"OP18 Luffy",href:"/decklists/op18-luffy.html",img:"/img/cards/OP18/OP18-022.webp"},
       {name:"Rocks D. Xebec",href:"/decklists/op17/rocks-d-xebec.html",img:"/img/cards/OP17/OP17-039.webp"},
       {name:"Enel",href:"/decklists/enel.html",img:"/img/cards/OP15/OP15-058.webp"},

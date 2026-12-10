@@ -510,12 +510,13 @@ def render_home_body(data: dict | None = None) -> str:
         <section class="home-splash" id="home-splash" aria-label="One Piece Decklists banners" style="--splash-i:0">
           <div class="home-splash-viewport">
             <div class="home-splash-track">
-              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=nov29b" alt="One Piece Decklists with Saint Gunko, Rocks D. Xebec, Enel, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=nov29b" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=nov29b" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=nov29b" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=nov29b" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=nov29b" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=dec10g" alt="One Piece Decklists with Saint Gunko, Saint Shamrock, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-gunko.jpg?v=dec10h" alt="One Piece Decklists with Saint Gunko and Saint Shamrock" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=dec10g" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=dec10g" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=dec10g" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=dec10g" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=dec10g" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
             </div>
             <div class="home-splash-copy">
               <p class="home-splash-kicker">OP-18 Meta</p>
@@ -539,6 +540,7 @@ def render_home_body(data: dict | None = None) -> str:
             <button type="button" data-splash-dot="3" aria-label="Banner 4"></button>
             <button type="button" data-splash-dot="4" aria-label="Banner 5"></button>
             <button type="button" data-splash-dot="5" aria-label="Banner 6"></button>
+            <button type="button" data-splash-dot="6" aria-label="Banner 7"></button>
           </div>
         </section>
         <script>
@@ -547,13 +549,14 @@ def render_home_body(data: dict | None = None) -> str:
           if(!root) return;
           var faces=[
             {{name:"Saint Gunko",href:"/decklists/saint-gunko.html",img:"{gunko}"}},
+            {{name:"Saint Gunko",href:"/decklists/saint-gunko/gunko.html",img:"{gunko}"}},
             {{name:"OP18 Luffy",href:"/decklists/op18-luffy.html",img:"{luffy18}"}},
             {{name:"Rocks D. Xebec",href:"/decklists/op17/rocks-d-xebec.html",img:"{rocks}"}},
             {{name:"Enel",href:"/decklists/enel.html",img:"{enel}"}},
             {{name:"Franky",href:"/decklists/franky-op18.html",img:"{franky}"}},
             {{name:"Spandam",href:"/decklists/spandam.html",img:"{spandam}"}}
           ];
-          var i=Math.floor(Math.random()*6);
+          var i=Math.floor(Math.random()*7);
           var f=faces[i%faces.length];
           root.style.setProperty("--splash-i", String(i));
           root.setAttribute("data-splash-i", String(i));

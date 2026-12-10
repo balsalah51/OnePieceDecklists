@@ -1324,6 +1324,7 @@ def page_chrome(
   <link rel="stylesheet" href="/css/site.css?v=home-pro23" />
   <meta name="google-adsense-account" content="ca-pub-1074015774205047" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1074015774205047" crossorigin="anonymous"></script>
+  <meta name='impact-site-verification' value='d894e1ad-2e6f-4cbf-8534-a2e09fbbf50d'>
 </head>
 <body class="{html.escape(color)}">
   <div class="wrap">

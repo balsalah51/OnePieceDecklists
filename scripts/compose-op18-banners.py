@@ -13,6 +13,7 @@ UA = "OnePieceDecklists/1.0 (+https://onepiecedecklists.com)"
 W, H = 1920, 1080
 OUT = {
     "meta": ROOT / "img/home-banner-meta.jpg",
+    "gunko": ROOT / "img/home-banner-gunko.jpg",
     "luffy": ROOT / "img/home-banner-luffy.jpg",
     "rocks": ROOT / "img/home-banner-rocks.jpg",
     "enel": ROOT / "img/home-banner-enel.jpg",
@@ -53,6 +54,7 @@ def load_card(cid: str) -> Image.Image:
 
 FACE_BOX = {
     "OP18-060": (0.38, 0.03, 0.98, 0.30),
+    "OP18-119": (0.10, 0.04, 0.92, 0.40),
     "OP18-022": (0.22, 0.10, 0.98, 0.40),
     "OP18-021": (0.08, 0.04, 0.92, 0.38),
     "OP18-079": (0.18, 0.04, 0.90, 0.36),
@@ -146,8 +148,8 @@ def meta_banner(dest: Path) -> None:
     img = canvas()
     faces = [
         ("OP18-060", (720, 40, 560, 780)),
-        ("OP17-039", (1180, 80, 420, 600)),
-        ("OP15-058", (1480, 420, 380, 540)),
+        ("OP18-119", (1180, 80, 420, 600)),
+        ("OP17-039", (1480, 420, 380, 540)),
         ("OP18-021", (80, 280, 340, 500)),
         ("EB05-010", (360, 520, 300, 440)),
         ("OP09-042", (90, 720, 240, 320)),
@@ -164,8 +166,21 @@ def meta_banner(dest: Path) -> None:
     save(img, dest)
 
 
+def gunko_banner(dest: Path) -> None:
+    img = canvas()
+    paste_face(img, face_crop(load_card("OP18-060"), "OP18-060"), (900, 20, 680, 980))
+    paste_face(img, face_crop(load_card("OP18-119"), "OP18-119"), (430, 220, 500, 740))
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(overlay)
+    od.rectangle((0, 0, 420, H), fill=(16, 8, 14, 90))
+    img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+    label(ImageDraw.Draw(img), "OP-18 META", "Saint Gunko")
+    save(img, dest)
+
+
 def main() -> None:
     meta_banner(OUT["meta"])
+    gunko_banner(OUT["gunko"])
     portrait_banner("OP18-022", "OP-18 LUFFY", "Green Straw Hat", OUT["luffy"])
     portrait_banner("OP17-039", "S TIER", "Rocks D. Xebec", OUT["rocks"])
     portrait_banner("OP15-058", "P ENEL", "Sky Island God", OUT["enel"])

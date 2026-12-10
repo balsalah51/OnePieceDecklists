@@ -161,13 +161,13 @@ main.single{grid-template-columns:1fr}
   .home-splash-lede{font-size:clamp(.82rem,1.35vw,1.05rem);max-width:28rem}
 }
 .home-splash-track{
-  display:flex;width:600%;height:100%;
-  transform:translateX(calc(var(--splash-i,0) * -16.6667%));
+  display:flex;width:700%;height:100%;
+  transform:translateX(calc(var(--splash-i,0) * -14.285714%));
   transition:transform .55s ease
 }
 .home-splash-bg{
-  display:block;width:16.6667%;height:100%;
-  object-fit:cover;object-position:center 42%;flex:0 0 16.6667%
+  display:block;width:14.285714%;height:100%;
+  object-fit:cover;object-position:center 42%;flex:0 0 14.285714%
 }
 .home-splash-six{object-position:center 28%}
 .home-splash-rocks{object-position:center 32%}

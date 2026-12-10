@@ -24031,5 +24031,21 @@
     "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP18/OP18-057_EN.webp",
     "source": "https://onepiece.limitlesstcg.com/cards/OP18-057",
     "tcgplayer_id": 732981
+  },
+  "OP15-008": {
+    "id": "OP15-008",
+    "name": "Krieg",
+    "category": "Character",
+    "color": "Red",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": null,
+    "attribute": "Slash",
+    "types": "East Blue/Krieg Pirates",
+    "effect": "[On Play] Give up to 3 of your opponent's rested DON!! cards to 1 of your opponent's Characters. Then, this Character gains [Rush] during this turn.\n[Activate: Main] [Once Per Turn] If this Character was played on this turn, give all of your opponent's Characters −1000 power during this turn for every DON!! card given to that Character.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP15/OP15-008_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP15-008",
+    "tcgplayer_id": 685347
   }
 }
