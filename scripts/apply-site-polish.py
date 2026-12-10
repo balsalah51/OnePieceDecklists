@@ -90,6 +90,7 @@ def current_for(path: Path) -> tuple[str | None, bool]:
         "op18-lists.html": "op18-lists",
         "guides/weekly-meta.html": "weekly",
         "guides/matchups.html": "matchups",
+        "newsletter.html": "newsletter",
         "guides/index.html": "guides",
         "search.html": "search",
         "decklists/op17.html": "leaders",
@@ -98,6 +99,8 @@ def current_for(path: Path) -> tuple[str | None, bool]:
         return exact[rel], False
     if rel.startswith("guides/"):
         return "guides", False
+    if rel.startswith("newsletter/"):
+        return "newsletter", False
     return None, False
 
 
@@ -182,6 +185,7 @@ def polish_sitemap() -> None:
     for loc in (
         "https://onepiecedecklists.com/guides/weekly-meta.html",
         "https://onepiecedecklists.com/guides/matchups.html",
+        "https://onepiecedecklists.com/newsletter.html",
     ):
         if loc not in text:
             text = text.replace(

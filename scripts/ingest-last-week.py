@@ -264,6 +264,8 @@ def main() -> None:
     (ROOT / "data/last-week-summary.json").write_text(
         json.dumps(summary, indent=2, ensure_ascii=False) + "\n"
     )
+    print("=== Sunday newsletter ===", flush=True)
+    load("newsletter", str(ROOT / "scripts/write-newsletter.py")).main()
     print("last-week ingest", json.dumps({"hosted": len(rels), "limitless": lim_new, "community": len(found)}), flush=True)
 
 

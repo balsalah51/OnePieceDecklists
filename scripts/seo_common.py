@@ -16,7 +16,7 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-7"
+CSS_VER = "op18-8"
 JS_VER = "op18-4"
 # Red border on the newest English set's leaders. When OP-19 releases, set
 # this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
@@ -523,6 +523,7 @@ def parse_crumbs(text: str) -> list[tuple[str, str]]:
 FOOTER_LINKS = (
     '      <a href="/tier-list.html" data-google-vignette="false">Tier List</a> · '
     '<a href="/extra-grand-battle.html" data-google-vignette="false">Extra Grand Battle</a> · '
+    '<a href="/newsletter.html" data-google-vignette="false">Newsletter</a> · '
     '<a href="/guides/" data-google-vignette="false">Guides</a> · '
     '<a href="/decklists/op17.html" data-google-vignette="false">Leaders</a> · '
     '<a href="/eb05-lists.html" data-google-vignette="false">EB05 lists</a> · '
@@ -575,6 +576,7 @@ def primary_nav_html(*, current: str | None = None, home: bool = False) -> str:
                 (recent, "Recent lists", "recent"),
                 (leaders, "Leaders", "leaders"),
                 ("/guides/weekly-meta.html", "Weekly meta", "weekly"),
+                ("/newsletter.html", "Newsletter", "newsletter"),
                 ("/guides/matchups.html", "Matchups", "matchups"),
             ],
         ),

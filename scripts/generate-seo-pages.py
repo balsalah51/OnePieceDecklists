@@ -781,6 +781,9 @@ def character_body(name: str, blurb: str, related: list[int]) -> str:
 
 
 INDEX_STRATEGY = [
+    ("Sunday newsletter", "/newsletter.html", "Weekly hosted-list brief, every Sunday"),
+    ("Weekly meta", "/guides/weekly-meta.html", "What the newest hosted lists are playing"),
+    ("Matchup notes", "/guides/matchups.html", "How the top leaders attack each other"),
     ("Nico Robin strategy", "/guides/nico-robin-strategy.html", "Ramp into yellow Big Mom"),
     ("Sabo strategy", "/guides/sabo-strategy.html", "Elbaph Straw Hats plus Loki"),
     ("Rocks D. Xebec strategy", "/guides/rocks-d-xebec-strategy.html", "Blue Rocks Pirates curve"),

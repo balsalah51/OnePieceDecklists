@@ -458,7 +458,7 @@ def home_notes_html(data: dict) -> str:
     if hole.get("name") and hole.get("lists"):
         hole_bit = (
             f" {html.escape(hole['name'])} has the best first-place rate in the same slice: "
-            f"{hole.get('wins', 0)} firsts from {hole.get('lists')} placed lists "
+            f"{hole.get('wins', 0)} {'first' if hole.get('wins', 0) == 1 else 'firsts'} from {hole.get('lists')} placed lists "
             f"({hole.get('win_pct', 0):.1f}%). That is a first-place rate, not a game win rate."
         )
     return f"""        <section class="card home-panel home-notes" id="meta-notes">
@@ -469,6 +469,11 @@ def home_notes_html(data: dict) -> str:
           </div>
           <p class="home-notes-lede">{top_name} shows up on {top_n} of the newest {window} hosted lists{share_bit}.{follow}{hole_bit}</p>
           <div class="home-notes-grid">
+            <a class="home-note" href="/newsletter.html">
+              <span class="kicker">Sunday newsletter</span>
+              <strong>The weekly brief of lists this site hosted</strong>
+              <span>Pie, tiers, new 50-card lists, and specials such as GUNKO. A new issue posts every Sunday.</span>
+            </a>
             <a class="home-note" href="/guides/weekly-meta.html">
               <span class="kicker">Weekly meta</span>
               <strong>What the hosted lists are actually playing</strong>

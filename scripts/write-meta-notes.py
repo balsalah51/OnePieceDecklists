@@ -80,7 +80,7 @@ def shell(title: str, desc: str, path: str, crumb: str, body: str, current: str)
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Fan site, not affiliated with Bandai.
-      <a href="/tier-list.html">Tier List</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/guides/matchups.html">Matchups</a> · <a href="/guides/">Guides</a> · <a href="/privacy.html">Privacy</a>
+      <a href="/tier-list.html">Tier List</a> · <a href="/newsletter.html">Newsletter</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/guides/matchups.html">Matchups</a> · <a href="/guides/">Guides</a> · <a href="/privacy.html">Privacy</a>
     </footer>
   </div>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
@@ -143,6 +143,7 @@ def weekly_body(meta: dict, tier: dict) -> str:
           <div class="section-title"><h3>What to bring</h3><div class="muted">From the counts above</div></div>
           <ul class="guide-list">
             <li>If the room looks like the newest {window} lists, pack a plan for the three names at the top of that window before you tech for a leader who is quiet this week.</li>
+            <li>The <a href="/newsletter.html">Sunday newsletter</a> is the same counts as a weekly brief. A new issue posts every Sunday.</li>
             <li>If you want the season's consensus instead of this week's cups, start with the S tier and the <a href="/guides/matchups.html">matchup notes</a>.</li>
             <li>Pairing counts we have actually totaled live on the <a href="/guides/op17-mihawk-matchups.html">Mihawk matchup page</a>. This note does not invent a new win-rate table.</li>
           </ul>
@@ -186,6 +187,7 @@ def matchup_body() -> str:
         <section style="margin-top:22px">
           <div class="section-title"><h3>Read next</h3></div>
           <ul class="guide-list">
+            <li><a href="/newsletter.html">Sunday newsletter</a></li>
             <li><a href="/guides/weekly-meta.html">This week's meta note</a></li>
             <li><a href="/guides/op17-mihawk-matchups.html">Counted Mihawk pairings</a></li>
             <li><a href="/guides/portgas-d-ace-strategy.html">Portgas D. Ace strategy</a></li>
