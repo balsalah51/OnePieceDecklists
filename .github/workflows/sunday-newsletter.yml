@@ -1,0 +1,34 @@
+name: sunday-newsletter
+
+on:
+  schedule:
+    # Sunday 09:00 UTC — publish that week's Sunday Brief.
+    - cron: "0 9 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point /workspace at this checkout
+        run: sudo ln -sfn "$GITHUB_WORKSPACE" /workspace
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write this Sunday's newsletter
+        run: python scripts/write-newsletter.py
+      - name: Commit if the issue changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add newsletter.html newsletter/ newsletter.xml data/newsletter-index.json sitemap-core.xml
+          if git diff --cached --quiet; then
+            echo "No newsletter changes"
+            exit 0
+          fi
+          git commit -m "Publish Sunday newsletter $(date -u +%Y-%m-%d)"
+          git push

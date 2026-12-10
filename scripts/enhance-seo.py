@@ -65,6 +65,7 @@ CORE_RELS = {
     "recent.html",
     "tier-list.html",
     "decklists/op17.html",
+    "newsletter.html",
 }
 
 
@@ -805,7 +806,7 @@ def urlset_xml(entries: list[tuple[str, str]]) -> str:
 def is_core(rel: str) -> bool:
     if rel in CORE_RELS:
         return True
-    if rel.startswith("guides/") or rel.startswith("shop/"):
+    if rel.startswith("guides/") or rel.startswith("shop/") or rel.startswith("newsletter/"):
         return True
     if rel in BY_PAGE:
         return True
@@ -968,6 +969,7 @@ def search_catalog(index: dict) -> tuple[list[dict], list[dict]]:
     pages.append({"kind": "page", "title": "Format and banlist", "note": "Standard OPTCG rules", "href": "/format.html", "q": "format banlist rotation pudding"})
     pages.append({"kind": "page", "title": "All leader pages", "note": "Every constructed hub", "href": "/decklists/op17.html", "q": "leaders op17 decklists"})
     pages.append({"kind": "page", "title": "Guides", "note": "Topics and characters", "href": "/guides/", "q": "guides one piece tcg optcg"})
+    pages.append({"kind": "page", "title": "Sunday newsletter", "note": "Weekly hosted-list brief", "href": "/newsletter.html", "q": "newsletter sunday brief gunko pie tier hosted lists optcg"})
     pages.append({"kind": "page", "title": "Shop", "note": "Sleeves, dice, playmats, deck boxes", "href": "/shop/", "q": "shop sleeves dice playmat deck box"})
     for href, label in seo.SHOP_PAGES:
         if href == "/shop/":
