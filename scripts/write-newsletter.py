@@ -59,6 +59,10 @@ HUB_PAGES = (
     "format.html",
     "search.html",
     "privacy.html",
+    "about.html",
+    "contact.html",
+    "disclosure.html",
+    "terms.html",
     "op18-lists.html",
     "eb05-lists.html",
     "extra-grand-battle.html",
@@ -368,7 +372,7 @@ def shell(
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Fan site, not affiliated with Bandai.
-      <a href="/newsletter.html">Newsletter</a> · <a href="/newsletter.xml">RSS</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/tier-list.html">Tier list</a> · <a href="/privacy.html">Privacy</a>
+      <a href="/newsletter.html">Newsletter</a> · <a href="/newsletter.xml">RSS</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/tier-list.html">Tier list</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
     </footer>
   </div>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>

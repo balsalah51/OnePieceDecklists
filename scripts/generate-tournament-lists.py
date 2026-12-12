@@ -1350,7 +1350,7 @@ def page_chrome(
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Built with community in mind.
-      <a href="/tier-list.html">Tier List</a> · <a href="/extra-grand-battle.html">Extra Grand Battle</a> · <a href="/guides/">Guides</a> · <a href="/decklists/op17.html">Leaders</a> · <a href="/eb05-lists.html">EB05 lists</a> · <a href="/eb05-spoilers.html">EB05</a> · <a href="/op18-lists.html">OP18 lists</a> · <a href="/op18-spoilers.html">OP18</a> · <a href="/format.html">Format</a> · <a href="/search.html">Search</a> · <a href="/shop/">Shop</a> · <a href="/privacy.html">Privacy</a>
+      <a href="/tier-list.html">Tier List</a> · <a href="/extra-grand-battle.html">Extra Grand Battle</a> · <a href="/guides/">Guides</a> · <a href="/decklists/op17.html">Leaders</a> · <a href="/eb05-lists.html">EB05 lists</a> · <a href="/eb05-spoilers.html">EB05</a> · <a href="/op18-lists.html">OP18 lists</a> · <a href="/op18-spoilers.html">OP18</a> · <a href="/format.html">Format</a> · <a href="/search.html">Search</a> · <a href="/shop/">Shop</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
     </footer>
   </div>
   <script>

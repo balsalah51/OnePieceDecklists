@@ -847,6 +847,37 @@
     });
   }
 
+  function ensureLegalFooter() {
+    var footer = document.querySelector("footer");
+    if (!footer || footer.querySelector('a[href="/about.html"]')) return;
+    var extra = document.createElement("span");
+    extra.className = "legal-footer";
+    extra.innerHTML =
+      '<a href="/about.html" data-google-vignette="false">About</a>' +
+      ' · <a href="/contact.html" data-google-vignette="false">Contact</a>' +
+      ' · <a href="/disclosure.html" data-google-vignette="false">Affiliate disclosure</a>' +
+      ' · <a href="/terms.html" data-google-vignette="false">Terms</a> · ';
+    var privacy = footer.querySelector('a[href="/privacy.html"]');
+    if (privacy && privacy.parentNode === footer) {
+      footer.insertBefore(extra, privacy);
+    } else {
+      footer.appendChild(extra);
+    }
+  }
+
+  function ensureAboutNav() {
+    document.querySelectorAll(".nav-menu").forEach(function (menu) {
+      if (menu.querySelector('a[href="/about.html"]')) return;
+      var shop = menu.querySelector('a[href="/shop/"]');
+      if (!shop) return;
+      var a = document.createElement("a");
+      a.href = "/about.html";
+      a.setAttribute("data-google-vignette", "false");
+      a.textContent = "About";
+      shop.parentNode.insertBefore(a, shop.nextSibling);
+    });
+  }
+
   function ready() {
     watchVignetteLinks();
     ensureSkipLink();
@@ -869,6 +900,8 @@
     initHomeSplash();
     initCardHover();
     bindCardImageFallback();
+    ensureLegalFooter();
+    ensureAboutNav();
     markVignetteLinks(document);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ready);

@@ -237,7 +237,7 @@ def chrome(title: str, desc: str, canonical: str, body: str, *, indexable: bool,
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Fan site, not affiliated with Bandai or Shueisha.
-{amazon_line}      <a href="/tier-list.html" data-google-vignette="false">Tier List</a> · <a href="/guides/" data-google-vignette="false">Guides</a> · <a href="/decklists/op17.html" data-google-vignette="false">Leaders</a> · <a href="/format.html" data-google-vignette="false">Format</a> · <a href="/search.html" data-google-vignette="false">Search</a> · <a href="/shop/" data-google-vignette="false">Shop</a> · <a href="/privacy.html" data-google-vignette="false">Privacy</a> · <a href="{DISCORD}" target="_blank" rel="noopener" data-google-vignette="false">Discord</a>
+{amazon_line}      <a href="/tier-list.html" data-google-vignette="false">Tier List</a> · <a href="/guides/" data-google-vignette="false">Guides</a> · <a href="/decklists/op17.html" data-google-vignette="false">Leaders</a> · <a href="/format.html" data-google-vignette="false">Format</a> · <a href="/search.html" data-google-vignette="false">Search</a> · <a href="/shop/" data-google-vignette="false">Shop</a> · <a href="/about.html" data-google-vignette="false">About</a> · <a href="/contact.html" data-google-vignette="false">Contact</a> · <a href="/disclosure.html" data-google-vignette="false">Affiliate disclosure</a> · <a href="/terms.html" data-google-vignette="false">Terms</a> · <a href="/privacy.html" data-google-vignette="false">Privacy</a> · <a href="{DISCORD}" target="_blank" rel="noopener" data-google-vignette="false">Discord</a>
     </footer>
   </div>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
@@ -257,6 +257,7 @@ def write(rel: str, title: str, desc: str, canonical: str, body: str, *, indexab
 index_body = f"""        <div class="crumb"><a href="/">Home</a> / Shop</div>
         <h2>Shop</h2>
         <p>Sleeves, dice, playmats, deck boxes, and a table extra. Open Amazon for live price and stock.</p>
+        <p class="shop-not-seller">This shop is Amazon accessories only. We do not sell One Piece cards and we are not a TCGplayer marketplace seller. To buy the singles on a decklist, open any list and use Buy list on TCGplayer. <a href="/disclosure.html">Affiliate disclosure</a>.</p>
 {section("Sleeves", "/shop/sleeves.html", "Standard 63×88 mm Dragon Shield packs plus hard toploaders for singles.", SLEEVES)}
 {section("Dice", "/shop/dice.html", "Power counters, the official Luffy tin, and a cheap acrylic D6 set.", DICE)}
 {section("Playmats", "/shop/playmats.html", "A custom mat with bag and a One Piece skeleton playmat set.", PLAYMATS)}
