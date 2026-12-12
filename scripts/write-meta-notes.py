@@ -80,7 +80,7 @@ def shell(title: str, desc: str, path: str, crumb: str, body: str, current: str)
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Fan site, not affiliated with Bandai.
-      <a href="/tier-list.html">Tier List</a> · <a href="/newsletter.html">Newsletter</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/guides/matchups.html">Matchups</a> · <a href="/guides/">Guides</a> · <a href="/privacy.html">Privacy</a>
+      <a href="/tier-list.html">Tier List</a> · <a href="/newsletter.html">Newsletter</a> · <a href="/guides/weekly-meta.html">Weekly meta</a> · <a href="/guides/matchups.html">Matchups</a> · <a href="/guides/">Guides</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
     </footer>
   </div>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>

@@ -16,8 +16,10 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-8"
-JS_VER = "op18-4"
+CSS_VER = "op18-9"
+JS_VER = "op18-5"
+DISCORD = "https://discord.gg/adZ2WUQ3D"
+GITHUB = "https://github.com/balsalah51/OnePieceDecklists"
 # Red border on the newest English set's leaders. When OP-19 releases, set
 # this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
 NEW_SET = "OP18"
@@ -309,7 +311,20 @@ def organization_node() -> dict:
             "height": 512,
         },
         "image": AVATAR,
-        "sameAs": ["https://discord.gg/adZ2WUQ3D"],
+        "description": "Independent fan site for the Bandai ONE PIECE CARD GAME (OPTCG): tournament decklists, meta, and TCGplayer buy links.",
+        "knowsAbout": [
+            "ONE PIECE CARD GAME",
+            "OPTCG",
+            "One Piece TCG",
+            "TCGplayer",
+        ],
+        "publishingPrinciples": SITE + "/disclosure.html",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "url": SITE + "/contact.html",
+        },
+        "sameAs": [DISCORD, GITHUB],
     }
 
 
@@ -520,6 +535,13 @@ def parse_crumbs(text: str) -> list[tuple[str, str]]:
     return crumbs
 
 
+LEGAL_FOOTER_LINKS = (
+    '<a href="/about.html" data-google-vignette="false">About</a> · '
+    '<a href="/contact.html" data-google-vignette="false">Contact</a> · '
+    '<a href="/disclosure.html" data-google-vignette="false">Affiliate disclosure</a> · '
+    '<a href="/terms.html" data-google-vignette="false">Terms</a> · '
+    '<a href="/privacy.html" data-google-vignette="false">Privacy</a>'
+)
 FOOTER_LINKS = (
     '      <a href="/tier-list.html" data-google-vignette="false">Tier List</a> · '
     '<a href="/extra-grand-battle.html" data-google-vignette="false">Extra Grand Battle</a> · '
@@ -533,7 +555,7 @@ FOOTER_LINKS = (
     '<a href="/format.html" data-google-vignette="false">Format</a> · '
     '<a href="/search.html" data-google-vignette="false">Search</a> · '
     '<a href="/shop/" data-google-vignette="false">Shop</a> · '
-    '<a href="/privacy.html" data-google-vignette="false">Privacy</a>'
+    + LEGAL_FOOTER_LINKS
 )
 
 
@@ -598,6 +620,7 @@ def primary_nav_html(*, current: str | None = None, home: bool = False) -> str:
                 ("https://en.onepiece-cardgame.com/events/", "Events", "events"),
                 ("/guides/", "Guides", "guides"),
                 ("/shop/", "Shop", "shop"),
+                ("/about.html", "About", "about"),
                 ("/search.html", "Search", "search"),
                 ("https://discord.gg/adZ2WUQ3D", "Discord", "discord"),
             ],
@@ -653,3 +676,68 @@ FORMAT_FAQ = [
         "Tournament tables come from Limitless Play events. Community rows are public YouTube, web, and social lists with a full 50-card ID list.",
     ),
 ]
+
+
+def policy_page_html(
+    *,
+    rel: str,
+    title: str,
+    description: str,
+    crumb: str,
+    body: str,
+    schema_type: str = "WebPage",
+    nav_current: str = "about",
+) -> str:
+    """Standalone About / Contact / Terms / Privacy / Disclosure page."""
+    url = canonical_url(rel)
+    crumbs = [("Home", "/"), (crumb, "/" + rel)]
+    schema = {
+        "@context": "https://schema.org",
+        "@type": schema_type,
+        "name": title,
+        "description": description,
+        "url": url,
+        "inLanguage": "en",
+        "isPartOf": {"@id": SITE + "/#website"},
+        "publisher": {"@id": SITE + "/#organization"},
+    }
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{html.escape(title)}</title>
+  <meta name="description" content="{html.escape(description)}" />
+{THEME_BOOT_SCRIPT}<link rel="stylesheet" href="/css/site.css?v={CSS_VER}" />
+  <link rel="canonical" href="{html.escape(url, quote=True)}" />
+{google_head_tags(url)}{social_tags(title, description, url, DEFAULT_OG)}{breadcrumb_jsonld(crumbs)}{jsonld_script(schema)}</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/" data-google-vignette="false">
+        {BRAND_LOGO_HTML}
+        <div>
+          <h1>One Piece Decklists</h1>
+          <div class="subtitle">OP-18 Meta</div>
+        </div>
+      </a>
+{THEME_TOGGLE_HTML}{primary_nav_html(current=nav_current)}
+    </header>
+    <main class="single">
+      <div class="card hero policy">
+        <div class="crumb"><a href="/" data-google-vignette="false">Home</a> / {html.escape(crumb)}</div>
+{body}
+      </div>
+    </main>
+    <footer>
+      © <span id="year"></span> One Piece Decklists - Fan site for the Bandai ONE PIECE CARD GAME (OPTCG). Not affiliated with Bandai or Shueisha.
+      {FOOTER_LINKS.strip()}
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="/js/site.js?v={JS_VER}"></script>
+</body>
+</html>
+"""

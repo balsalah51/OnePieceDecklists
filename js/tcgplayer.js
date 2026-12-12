@@ -224,9 +224,19 @@
     a.target = "_blank";
     a.rel = REL;
     a.textContent = label;
+    a.title = "Affiliate link";
+    a.setAttribute("data-affiliate", "tcgplayer");
     a.setAttribute("data-google-vignette", "false");
     a.addEventListener("click", function (e) { e.stopPropagation(); });
     return a;
+  }
+
+  function addAffiliateNote(root) {
+    if (!root || root.querySelector(".tcg-affiliate-note")) return;
+    var note = document.createElement("p");
+    note.className = "muted tcg-affiliate-note";
+    note.innerHTML = 'TCGplayer links are <a href="/disclosure.html">affiliate links</a>. We may earn a commission.';
+    root.appendChild(note);
   }
 
   function listBuyLink(cards, label, className) {
@@ -248,6 +258,7 @@
       var cards = cardsFromTextDeck(root);
       if (!cards.length) return;
       title.appendChild(listBuyLink(cards, "Buy list on TCGplayer", "buy-tcg"));
+      addAffiliateNote(root);
     });
   }
 
@@ -292,6 +303,10 @@
     addListButtons();
     addHubButtons();
     addCardButtons();
+    var firstBuy = document.querySelector(".buy-tcg, .buy-tcg-inline");
+    if (firstBuy) {
+      addAffiliateNote(firstBuy.closest(".text-deck, .card, main") || document.body);
+    }
     if (typeof window.OPDL_onTcgReady === "function") window.OPDL_onTcgReady();
   }
 

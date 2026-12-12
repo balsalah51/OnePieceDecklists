@@ -225,6 +225,8 @@ class TcgplayerPlacementTest(unittest.TestCase):
         self.assertIn("execCommand", src)
         self.assertIn("tcgSetCode", src)
         self.assertIn("affiliate", src)
+        self.assertIn("tcg-affiliate-note", src)
+        self.assertIn("Affiliate link", src)
         self.assertIn("text-deck-leader", src)
         self.assertNotIn("Buy list opens TCGplayer", src)
         self.assertNotIn("Hover or tap a card name", Path("/workspace/scripts/generate-tournament-lists.py").read_text())

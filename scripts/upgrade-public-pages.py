@@ -526,7 +526,7 @@ def render_home_body(data: dict | None = None) -> str:
             <div class="home-splash-copy">
               <p class="home-splash-kicker">OP-18 Meta</p>
               <p class="home-splash-title">One Piece Decklists</p>
-              <p class="home-splash-lede">Tournament lists, tier list, and meta chart for The Dominance of God.</p>
+              <p class="home-splash-lede">Independent OPTCG fan site. Tournament lists, tier list, and TCGplayer buy links for The Dominance of God.</p>
             </div>
           </div>
           <div class="home-splash-fade" aria-hidden="true"></div>
@@ -584,6 +584,13 @@ def render_home_body(data: dict | None = None) -> str:
             <button type="submit">Search</button>
           </div>
         </form>
+
+        <section class="card home-panel home-about" id="about">
+          <p class="home-leaders-kicker">This site</p>
+          <h3>One Piece TCG lists for players who buy singles</h3>
+          <p>One Piece Decklists is an independent fan site for the Bandai ONE PIECE CARD GAME. We host tournament 50-card lists, a weekly meta snapshot, and a tier list. <strong>Buy list on TCGplayer</strong> on any list opens Mass Entry for that deck. We do not sell singles and we are not a TCGplayer marketplace seller.</p>
+          <p><a href="/about.html">About</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/contact.html">Contact</a></p>
+        </section>
 
         <nav class="home-big3" aria-label="Main sections">
           <a class="home-big home-big-tier" href="/tier-list.html">
