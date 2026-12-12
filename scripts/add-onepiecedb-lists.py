@@ -29,6 +29,7 @@ LISTING = [
     f"{SITE}/deck-search?from=2026-08-01",
     f"{SITE}/format/op17",
     f"{SITE}/category/tournament-decks?tournament",
+    f"{SITE}/category/leader/saint-gunko-op18-060",
 ]
 
 

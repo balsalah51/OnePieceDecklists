@@ -319,6 +319,24 @@
       "source_url": "https://onepiecedb.io/deck/shanks-3039",
       "kind": "web",
       "date": "2026-10-24"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-joilai",
+      "href": "/decklists/op17/shanks/tcgportal-2026-12-06-joilai.html",
+      "title": "緑シャンクス フラッグシップバトル winner - 宝島 高蔵寺店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh53qpo0040l808u9joilai",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-tsutaya-5eh06a",
+      "href": "/decklists/op17/shanks/tcgportal-2026-12-05-tsutaya-5eh06a.html",
+      "title": "緑シャンクス スタンダードバトル winner - TSUTAYA いまじん白揚春日井店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh2n6za001oib08g95eh06a",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ],
   "OP17-039": [
@@ -1846,6 +1864,105 @@
       "source_url": "https://www.optcg.gg/deck-lists/eb09a252-22f8-465f-9d9d-389efacfeee1",
       "kind": "web",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-10-8lbftj",
+      "href": "/decklists/op17/rocks-d-xebec/tcgportal-2026-12-10-8lbftj.html",
+      "title": "青ロックス エクストラグランドバトル winner - コーギーアール本店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-10",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxilxuwp0038l507gm8lbftj",
+      "kind": "web",
+      "date": "2026-12-10"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-bookoff-super-bazaar-thgrwd",
+      "href": "/decklists/op17/rocks-d-xebec/tcgportal-2026-12-09-bookoff-super-bazaar-thgrwd.html",
+      "title": "青ロックス エクストラグランドバトル winner - BOOKOFF SUPER BAZAAR 町田中央通り店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxie2bhc0046jv08ddthgrwd",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-08-l3vug1",
+      "href": "/decklists/op17/rocks-d-xebec/tcgportal-2026-12-08-l3vug1.html",
+      "title": "青ロックス エクストラグランドバトル winner - トップカード名古屋大須店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-08",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhozdxi0029l2071el3vug1",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-starch-fp1wht",
+      "href": "/decklists/op17/rocks-d-xebec/tcgportal-2026-12-06-starch-fp1wht.html",
+      "title": "青ロックス フラッグシップバトル winner - カードショップ 海賊船-Starch-",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh5vl70001rl8084gfp1wht",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-bookoff-dwzayj",
+      "href": "/decklists/op17/rocks-d-xebec/tcgportal-2026-12-06-bookoff-dwzayj.html",
+      "title": "青ロックス エクストラグランドバトル winner - BOOKOFF チャチャタウン小倉店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh47w1m002dl60880dwzayj",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-1st-ng-zheng-wei-gerrard-nuewbii-bandai-card-games-fest-26-27-",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-1st-ng-zheng-wei-gerrard-nuewbii-bandai-card-games-fest-26-27-.html",
+      "title": "Ng Zheng Wei Gerrard (nuewbii) - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/485b3bfe-9ba1-4a4e-839d-37294aa2acb0",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-5th-eugene-bandai-card-games-fest-26-27-in-singapore-champions",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-eugene-bandai-card-games-fest-26-27-in-singapore-champions.html",
+      "title": "Eugene - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/3564df34-60cb-410f-b91f-d63ea744b7bd",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-5th-clumsi-chinoizecup-147",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-clumsi-chinoizecup-147.html",
+      "title": "clumsi - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/1fe224d2-9b88-4fee-8eb3-7815b0b4ce9f",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-2nd-saritemboy-chinoizecup-146",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-2nd-saritemboy-chinoizecup-146.html",
+      "title": "saritemboy - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/09d245d1-3bb9-4b8a-86f5-6b3a9ca09c04",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-8th-gefen-h-chinoizecup-146",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-8th-gefen-h-chinoizecup-146.html",
+      "title": "Gefen H - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/33cb9820-5660-4d6d-be24-7328cdc7b6e7",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-5th-sebaba-chinoizecup-145",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-sebaba-chinoizecup-145.html",
+      "title": "sebaba - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/2731124c-b77b-430e-a67b-cc2b4c9bc214",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP17-058": [
@@ -3247,6 +3364,15 @@
       "source_url": "https://onepiecedb.io/deck/big-mom-3038",
       "kind": "web",
       "date": "2026-10-24"
+    },
+    {
+      "slug": "optcggg-5th-ethan-bandai-card-games-fest-26-27-in-singapore-championsh",
+      "href": "/decklists/op17/charlotte-linlin/optcggg-5th-ethan-bandai-card-games-fest-26-27-in-singapore-championsh.html",
+      "title": "ethan - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/3b923bbe-d11c-40ca-becd-cb60698db866",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ],
   "OP13-001": [
@@ -4948,6 +5074,33 @@
       "source_url": "https://www.optcg.gg/deck-lists/b7ed70cd-f83f-4eb4-9021-855d2f0af15c",
       "kind": "web",
       "date": "2026-12-05"
+    },
+    {
+      "slug": "tcgportal-2026-12-07-p15bg9",
+      "href": "/decklists/rg-luffy/tcgportal-2026-12-07-p15bg9.html",
+      "title": "赤緑ルフィ（OP13） スタンダードバトル winner - カードシークレット",
+      "subtitle": "Public TCG PORTAL list · 2026-12-07",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhoe6fk003sjx08bxp15bg9",
+      "kind": "web",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-d126be",
+      "href": "/decklists/rg-luffy/tcgportal-2026-12-06-d126be.html",
+      "title": "赤緑ルフィ（OP13） フラッグシップバトル winner - カメレオンクラブ福久店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh46bp0004xla07syd126be",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-5th-tadomari-chinoizecup-146",
+      "href": "/decklists/rg-luffy/optcggg-5th-tadomari-chinoizecup-146.html",
+      "title": "Tadomari - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/f4437ab5-a4bd-4da5-a0e6-f5f7ade6944a",
+      "kind": "web",
+      "date": "2026-12-08"
     }
   ],
   "OP11-041": [
@@ -9601,6 +9754,15 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmwvovews0026kz08phk6bu6w",
       "kind": "web",
       "date": "2026-11-21"
+    },
+    {
+      "slug": "optcggg-7th-kevyzhou-chinoizecup-145",
+      "href": "/decklists/imu/optcggg-7th-kevyzhou-chinoizecup-145.html",
+      "title": "kevyzhou - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/d60e6cc4-303a-4612-bef7-147dedcf65f6",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP13-002": [
@@ -9819,6 +9981,15 @@
       "subtitle": "YouTube deck profile · also on X @BenSchumi7",
       "source_url": "https://www.youtube.com/watch?v=rlffBOdE4qs",
       "kind": "youtube"
+    },
+    {
+      "slug": "optcggg-4th-lilykei-chinoizecup-145",
+      "href": "/decklists/up-luffy/optcggg-4th-lilykei-chinoizecup-145.html",
+      "title": "LilyKei - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/925a8b5e-bbc8-4e3c-8346-8a01172a76d0",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP14-060": [
@@ -11706,6 +11877,33 @@
       "source_url": "https://www.optcg.gg/deck-lists/16582f6e-8c76-4322-bb21-9fee2af0accb",
       "kind": "web",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-10-uma4fi",
+      "href": "/decklists/enel/tcgportal-2026-12-10-uma4fi.html",
+      "title": "紫エネル フラッグシップバトル winner - トレカの森",
+      "subtitle": "Public TCG PORTAL list · 2026-12-10",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxim3ypn0001l508zruma4fi",
+      "kind": "web",
+      "date": "2026-12-10"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-girafull-pgehm4",
+      "href": "/decklists/enel/tcgportal-2026-12-05-girafull-pgehm4.html",
+      "title": "紫エネル フラッグシップバトル winner - GIRAFULL なんば店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh3ux5y0025l70818pgehm4",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-6th-dude-neo-chinoizecup-146",
+      "href": "/decklists/enel/optcggg-6th-dude-neo-chinoizecup-146.html",
+      "title": "Dude Neo - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/e6f7e962-31f4-4592-b1f9-00240e29eeec",
+      "kind": "web",
+      "date": "2026-12-08"
     }
   ],
   "OP16-060": [
@@ -12187,6 +12385,24 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmvuh8dhu001jle07vjbo5rpd",
       "kind": "web",
       "date": "2026-10-27"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-tsutaya-5zsmp0",
+      "href": "/decklists/boa-hancock/tcgportal-2026-12-06-tsutaya-5zsmp0.html",
+      "title": "青黄ハンコック フラッグシップバトル winner - TSUTAYA 神明店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh5c6950020jq07kz5zsmp0",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-7th-lilykei-chinoizecup-147",
+      "href": "/decklists/boa-hancock/optcggg-7th-lilykei-chinoizecup-147.html",
+      "title": "LilyKei - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/8a61cdb7-7108-4cbf-a7c9-137b2705fa8f",
+      "kind": "web",
+      "date": "2026-12-09"
     }
   ],
   "ST13-001": [
@@ -15151,6 +15367,15 @@
       "source_url": "https://www.optcg.gg/deck-lists/ad215358-9622-42cb-991b-b7e7416b2255",
       "kind": "web",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-tsutaya-av-ghuu8o",
+      "href": "/decklists/sabo/tcgportal-2026-12-06-tsutaya-av-ghuu8o.html",
+      "title": "赤黒サボ（OP13） フラッグシップバトル winner - TSUTAYA AVクラブ 岡富店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh60sha003bjh08dkghuu8o",
+      "kind": "web",
+      "date": "2026-12-06"
     }
   ],
   "OP16-022": [
@@ -16428,6 +16653,15 @@
       "source_url": "https://opdeckguide.com/tournaments-decklists/op17-west/teach-west-oct21-ohn-piece-tcg/",
       "kind": "web",
       "date": "2026-10-21"
+    },
+    {
+      "slug": "tcgportal-2026-12-07-7dkzwq",
+      "href": "/decklists/blackbeard/tcgportal-2026-12-07-7dkzwq.html",
+      "title": "黒黄ティーチ スタンダードバトル winner - トレカビッグホーン",
+      "subtitle": "Public TCG PORTAL list · 2026-12-07",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxho4i4b001nlc08x57dkzwq",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP05-002": [
@@ -16895,6 +17129,15 @@
       "source_url": "https://www.optcg.gg/deck-lists/8c2e5745-f29d-4b7b-bc6e-ffc966261dd8",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-7th-asce712-chinoizecup-146",
+      "href": "/decklists/rosinante/optcggg-7th-asce712-chinoizecup-146.html",
+      "title": "asce712 - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/28fcb23e-9793-4ebf-bff0-49bd7f726fb9",
+      "kind": "web",
+      "date": "2026-12-08"
     }
   ],
   "OP11-062": [
@@ -17928,6 +18171,24 @@
       "source_url": "https://www.optcg.gg/deck-lists/62cde107-eea0-483f-96a6-59407411313c",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-iuhx4v",
+      "href": "/decklists/st10-luffy/tcgportal-2026-12-06-iuhx4v.html",
+      "title": "赤紫ルフィ フラッグシップバトル winner - 蔦屋書店 熊本三年坂",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh57i3f004ll7089siuhx4v",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-2nd-gl-bandai-card-games-fest-26-27-in-singapore-championship2",
+      "href": "/decklists/st10-luffy/optcggg-2nd-gl-bandai-card-games-fest-26-27-in-singapore-championship2.html",
+      "title": "GL - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/3bfbd681-97cf-4b05-91de-4c87a9603425",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ],
   "OP13-100": [
@@ -18365,6 +18626,24 @@
       "source_url": "https://www.optcg.gg/deck-lists/dec50dde-22ae-485f-8b93-389469101a25",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-10-fbhr1s",
+      "href": "/decklists/op05-enel/tcgportal-2026-12-10-fbhr1s.html",
+      "title": "黄エネル フラッグシップバトル winner - カードラボ 静岡店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-10",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxim0xmm0052lg07umfbhr1s",
+      "kind": "web",
+      "date": "2026-12-10"
+    },
+    {
+      "slug": "optcggg-2nd-kyohe-26-27-season-2-day2",
+      "href": "/decklists/op05-enel/optcggg-2nd-kyohe-26-27-season-2-day2.html",
+      "title": "Kyohe - チャンピオンシップ26-27 Season 2 エリア大会 東京会場 Day2",
+      "subtitle": "Public OPTCG.GG list · チャンピオンシップ26-27 Season 2 エリア大会 東京会場 Day2 · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/938cbc66-25c9-44b8-8a74-eed87cc555c6",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ],
   "EB05-010": [
@@ -18538,6 +18817,42 @@
       "source_url": "https://www.optcg.gg/deck-lists/322ea6d3-ced0-4e16-86c1-0d498d812935",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-bp7ts8",
+      "href": "/decklists/eb05-nico-robin/tcgportal-2026-12-09-bp7ts8.html",
+      "title": "緑黄ロビン フラッグシップバトル winner - フルコンプ札幌駅前店（サテライトショップ札幌）",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxidvbiu001kic08zjbp7ts8",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-3rd-j999-bandai-card-games-fest-26-27-in-singapore-championshi",
+      "href": "/decklists/eb05-nico-robin/optcggg-3rd-j999-bandai-card-games-fest-26-27-in-singapore-championshi.html",
+      "title": "J999 - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/ab3c742f-f84a-431a-adf8-7421d7ed437a",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-2nd-ttp-voly-chinoizecup-147",
+      "href": "/decklists/eb05-nico-robin/optcggg-2nd-ttp-voly-chinoizecup-147.html",
+      "title": "TTP Voly - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/d68b6b8c-82e3-4e28-b035-385800e3b9d9",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-1st-ignacio-h-chinoizecup-145",
+      "href": "/decklists/eb05-nico-robin/optcggg-1st-ignacio-h-chinoizecup-145.html",
+      "title": "Ignacio H - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/c6b0494c-cbff-4468-8577-e841e7ec8e2a",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP14-079": [
@@ -19077,6 +19392,87 @@
       "source_url": "https://www.optcg.gg/deck-lists/c52602dc-6095-4a75-9404-6516531d4111",
       "kind": "web",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-86sgl2",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-09-86sgl2.html",
+      "title": "青バギー フラッグシップバトル winner - コーギーアール大宮駅前店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxidzx1z002kjv08vp86sgl2",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-girafull-k9ilrt",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-09-girafull-k9ilrt.html",
+      "title": "青バギー エクストラグランドバトル winner - GIRAFULL オタロード店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxidhskl001kjt0856k9ilrt",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-10-tcg-shop-first-6m7n9t",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-10-tcg-shop-first-6m7n9t.html",
+      "title": "青バギー フラッグシップバトル winner - TCG SHOP FiRST",
+      "subtitle": "Public TCG PORTAL list · 2026-12-10",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxig269i0026jt07hb6m7n9t",
+      "kind": "web",
+      "date": "2026-12-10"
+    },
+    {
+      "slug": "tcgportal-2026-12-08-t4do1d",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-08-t4do1d.html",
+      "title": "青バギー フラッグシップバトル winner - シーガル 大河原店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-08",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhp0xs2001rl607ont4do1d",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-55-qhuo6v",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-06-55-qhuo6v.html",
+      "title": "青バギー フラッグシップバトル winner - トレカプラザ55 西尾店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh5rb6x001kjh08bdqhuo6v",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-tsutaya-av-5656ki",
+      "href": "/decklists/buggy-op09-042/tcgportal-2026-12-05-tsutaya-av-5656ki.html",
+      "title": "青バギー フラッグシップバトル winner - TSUTAYA AVクラブ 大塚台店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh2s6xv001wjm08sg5656ki",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-8th-electroblazex-chinoizecup-147",
+      "href": "/decklists/buggy-op09-042/optcggg-8th-electroblazex-chinoizecup-147.html",
+      "title": "ElectroBlazeX - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/fc3928c4-fd08-477e-9cea-a886cf5eca13",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-3rd-gringoloco-chinoizecup-146",
+      "href": "/decklists/buggy-op09-042/optcggg-3rd-gringoloco-chinoizecup-146.html",
+      "title": "Gringoloco - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/c23b5f49-08fe-425d-8f81-ecd89e2e627f",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-6th-gringoloco-chinoizecup-145",
+      "href": "/decklists/buggy-op09-042/optcggg-6th-gringoloco-chinoizecup-145.html",
+      "title": "Gringoloco - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/93c517c9-c1e6-46b0-b396-9b1884448075",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP09-081": [
@@ -19306,6 +19702,60 @@
       "source_url": "https://www.optcg.gg/deck-lists/9019cfc4-d770-440e-b0b5-6d3d418a03bd",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-07-vapry7",
+      "href": "/decklists/trafalgar-law-op14-001/tcgportal-2026-12-07-vapry7.html",
+      "title": "赤ロー フラッグシップバトル winner - フルコンプ 渋谷東口店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-07",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhoafgq001zjx08fevapry7",
+      "kind": "web",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-hri4aq",
+      "href": "/decklists/trafalgar-law-op14-001/tcgportal-2026-12-06-hri4aq.html",
+      "title": "赤ロー フラッグシップバトル winner - カードボックス広島店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh4oqht003zjj08vchri4aq",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-1jzutz",
+      "href": "/decklists/trafalgar-law-op14-001/tcgportal-2026-12-05-1jzutz.html",
+      "title": "赤ロー エクストラグランドバトル winner - トレカビッグホーン",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh373ve001kkz08ei1jzutz",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-1st-rukyy-chinoizecup-147",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-1st-rukyy-chinoizecup-147.html",
+      "title": "Rukyy - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/d105c17b-5be7-4495-b64e-0571222ff606",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-4th-rukyy-chinoizecup-146",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-4th-rukyy-chinoizecup-146.html",
+      "title": "Rukyy - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/b0d5f3db-cd0b-4ec6-9700-93e33c5702dd",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-3rd-cakey-tcg-chinoizecup-145",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-3rd-cakey-tcg-chinoizecup-145.html",
+      "title": "Cakey_TCG - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/79fe4d02-0de3-4b4a-abf7-a228c7d62ee7",
+      "kind": "web",
+      "date": "2026-12-07"
     }
   ],
   "OP01-002": [
@@ -19346,6 +19796,15 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmwk618vn001kjq07pauqm59i",
       "kind": "web",
       "date": "2026-11-15"
+    },
+    {
+      "slug": "optcggg-1st-mage-chinoizecup-146",
+      "href": "/decklists/sugar-op10-003/optcggg-1st-mage-chinoizecup-146.html",
+      "title": "MaGe - ChinoizeCup #146",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #146 · 2026-12-08",
+      "source_url": "https://www.optcg.gg/deck-lists/f28dd104-371c-42d8-9775-2a7f77c27318",
+      "kind": "web",
+      "date": "2026-12-08"
     }
   ],
   "OP18-079": [
@@ -19420,6 +19879,33 @@
       "source_url": "https://www.optcg.gg/deck-lists/b96f1aae-3296-434e-9284-54d80c058b86",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-tsutaya-axnbjp",
+      "href": "/decklists/spandam/tcgportal-2026-12-06-tsutaya-axnbjp.html",
+      "title": "黒黄スパンダム フラッグシップバトル winner - TSUTAYA いまじん白揚鈴鹿中央通店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh598d30041kz08okaxnbjp",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-5h0yi4",
+      "href": "/decklists/spandam/tcgportal-2026-12-05-5h0yi4.html",
+      "title": "黒黄スパンダム スタンダードバトル winner - ふるいちららぽーと富士見店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh2u886001wi4078o5h0yi4",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-1st-26-27-season-2-day2",
+      "href": "/decklists/spandam/optcggg-1st-26-27-season-2-day2.html",
+      "title": "さかのこ - チャンピオンシップ26-27 Season 2 エリア大会 東京会場 Day2",
+      "subtitle": "Public OPTCG.GG list · チャンピオンシップ26-27 Season 2 エリア大会 東京会場 Day2 · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/32a754e0-3e4f-4c5e-9649-ed8ef9dfb940",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ],
   "OP18-060": [
@@ -19647,6 +20133,60 @@
       "source_url": "https://onepiecedecklists.com/decklists/saint-gunko.html",
       "kind": "web",
       "date": "2026-12-10"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-girafull-srpncv",
+      "href": "/decklists/saint-gunko/tcgportal-2026-12-09-girafull-srpncv.html",
+      "title": "紫黒軍子 エクストラグランドバトル winner - GIRAFULL オタロード店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxidk4id001okz07lbsrpncv",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-08-qkbycd",
+      "href": "/decklists/saint-gunko/tcgportal-2026-12-08-qkbycd.html",
+      "title": "紫黒軍子 フラッグシップバトル winner - ドラゴンスター泉佐野店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-08",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhoqx1t0063jx082kqkbycd",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-4th-r4phin-chinoizecup-147",
+      "href": "/decklists/saint-gunko/optcggg-4th-r4phin-chinoizecup-147.html",
+      "title": "r4phin - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/860d87e0-82e6-48f5-8284-d4c45c2e13f8",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-3rd-xredleg3ndx-chinoizecup-147",
+      "href": "/decklists/saint-gunko/optcggg-3rd-xredleg3ndx-chinoizecup-147.html",
+      "title": "xReDLeG3nDx - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/54ed4261-4fbf-4a45-a3bb-43801e9abf02",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-04-tsutaya-trading-card-9z7gdo",
+      "href": "/decklists/saint-gunko/tcgportal-2026-12-04-tsutaya-trading-card-9z7gdo.html",
+      "title": "紫黒軍子 スタンダードバトル winner - TSUTAYA Trading Card 戸塚",
+      "subtitle": "Public TCG PORTAL list · 2026-12-04",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxj2wjv50008kw08bb9z7gdo",
+      "kind": "web",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-03-nhx9tf",
+      "href": "/decklists/saint-gunko/tcgportal-2026-12-03-nhx9tf.html",
+      "title": "紫黒軍子 スタンダードバトル winner - ワンハッピー",
+      "subtitle": "Public TCG PORTAL list · 2026-12-03",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxj3je9r001nkw08sbnhx9tf",
+      "kind": "web",
+      "date": "2026-12-03"
     }
   ],
   "OP18-041": [
@@ -19885,6 +20425,114 @@
       "source_url": "https://www.optcg.gg/deck-lists/3ac0cf7c-7dc3-4dbc-bf69-14cb690144ab",
       "kind": "web",
       "date": "2026-12-04"
+    },
+    {
+      "slug": "tcgportal-2026-12-10-1w8w89",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-10-1w8w89.html",
+      "title": "緑紫フランキー エクストラグランドバトル winner - トーナメントセンターバトロコ川越駅前",
+      "subtitle": "Public TCG PORTAL list · 2026-12-10",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxig3pou001zl207ir1w8w89",
+      "kind": "web",
+      "date": "2026-12-10"
+    },
+    {
+      "slug": "tcgportal-2026-12-09-card-domino-p7ytfu",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-09-card-domino-p7ytfu.html",
+      "title": "緑紫フランキー スタンダードバトル winner - Card DOMINO",
+      "subtitle": "Public TCG PORTAL list · 2026-12-09",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxibhfan0008jp08nip7ytfu",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "tcgportal-2026-12-08-t9x7xg",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-08-t9x7xg.html",
+      "title": "緑紫フランキー フラッグシップバトル winner - コーギーアール本店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-08",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxhovivb001zih08sut9x7xg",
+      "kind": "web",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-2-cdgiqb",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-06-2-cdgiqb.html",
+      "title": "緑紫フランキー フラッグシップバトル winner - フルアヘッド大須2号店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh5hqe4001kl4083mcdgiqb",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-06-1s32jn",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-06-1s32jn.html",
+      "title": "緑紫フランキー フラッグシップバトル winner - バトロコミニ横浜鶴ヶ峰店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-06",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh510110060jj088v1s32jn",
+      "kind": "web",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-76fed0",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-05-76fed0.html",
+      "title": "緑紫フランキー フラッグシップバトル winner - バトロコミニ苫小牧バイパス店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh3nqee003bjv08wn76fed0",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "tcgportal-2026-12-05-mana-uv2yn2",
+      "href": "/decklists/franky-op18/tcgportal-2026-12-05-mana-uv2yn2.html",
+      "title": "緑紫フランキー フラッグシップバトル winner - カードショップMana 北見店",
+      "subtitle": "Public TCG PORTAL list · 2026-12-05",
+      "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxh3at90001mid087kuv2yn2",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-3rd-alfred-goh-yung-hee-bandai-card-games-fest-26-27-in-singap",
+      "href": "/decklists/franky-op18/optcggg-3rd-alfred-goh-yung-hee-bandai-card-games-fest-26-27-in-singap.html",
+      "title": "吴杨喜 Alfred Goh Yung Hee - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/34b7aeed-c391-40eb-a78f-8dc8f05cada7",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-5th-julien-bandai-card-games-fest-26-27-in-singapore-champions",
+      "href": "/decklists/franky-op18/optcggg-5th-julien-bandai-card-games-fest-26-27-in-singapore-champions.html",
+      "title": "Julien - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/774b213b-d124-44f6-9275-6015a73a9d07",
+      "kind": "web",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "optcggg-6th-brandon1448-chinoizecup-147",
+      "href": "/decklists/franky-op18/optcggg-6th-brandon1448-chinoizecup-147.html",
+      "title": "brandon1448 - ChinoizeCup #147",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #147 · 2026-12-09",
+      "source_url": "https://www.optcg.gg/deck-lists/1a94d7d9-f4c1-478a-9ad3-2bf9c68652ae",
+      "kind": "web",
+      "date": "2026-12-09"
+    },
+    {
+      "slug": "optcggg-2nd-petesaad4-chinoizecup-145",
+      "href": "/decklists/franky-op18/optcggg-2nd-petesaad4-chinoizecup-145.html",
+      "title": "petesaad4 - ChinoizeCup #145",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #145 · 2026-12-07",
+      "source_url": "https://www.optcg.gg/deck-lists/06e0171a-2771-4e5b-84f8-d602325793b2",
+      "kind": "web",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "optcggg-5th-benjamin-isa-roberts-bandai-card-games-fest-26-27-in-singa",
+      "href": "/decklists/franky-op18/optcggg-5th-benjamin-isa-roberts-bandai-card-games-fest-26-27-in-singa.html",
+      "title": "安哲明Benjamin Isa Roberts - BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Singapore Championship2026 -1on1  · 2026-12-05",
+      "source_url": "https://www.optcg.gg/deck-lists/bfc10646-79e1-436c-b528-ddca771cbc96",
+      "kind": "web",
+      "date": "2026-12-05"
     }
   ]
 }

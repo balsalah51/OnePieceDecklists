@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Host complete 50-card lists from public OPTCG.GG tournament pages.
 
-Skips ChinoizeCup rows (those already come from Limitless). Only writes a page
-when the public JSON is 1 hosted leader + 50 cards with no bans. Does not invent
-cards. Does not wipe existing pages.
+Skips Versus Cup rows. ChinoizeCup lists are kept because Limitless standings
+only name the leader and do not expose card IDs. Duplicate player+day and
+source URL rows are still skipped. Only writes a page when the public JSON is
+1 hosted leader + 50 cards with no bans. Does not invent cards. Does not wipe
+existing pages.
 """
 
 from __future__ import annotations
@@ -19,7 +21,7 @@ ROOT = Path("/workspace")
 UA = "OnePieceDecklists/1.0 (+https://onepiecedecklists.com; public OPTCG list scrape)"
 API = "https://www.optcg.gg/api/deck-lists"
 SITE = "https://www.optcg.gg/deck-lists"
-SKIP_EVENT_RE = re.compile(r"chinoize|versus cup", re.I)
+SKIP_EVENT_RE = re.compile(r"versus cup", re.I)
 LEADER_RE = re.compile(r"\[((?:OP|ST|EB|PRB)\d{2}-\d{3})\]")
 CARD_RE = re.compile(r"^((?:OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})$")
 SINCE = "2026-08-01"
@@ -104,7 +106,7 @@ def collect_lists(gen, commsrc) -> list[dict]:
     seen: set[str] = set()
     per_event: dict[str, int] = {}
     fetched = 0
-    print("=== OPTCG.GG since", SINCE, "skip ChinoizeCup ===", flush=True)
+    print("=== OPTCG.GG since", SINCE, "skip Versus Cup ===", flush=True)
     for page in range(1, MAX_PAGES + 1):
         if len(found) >= TARGET or fetched >= DETAIL_CAP:
             break

@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path("/workspace")
 LID = "OP18-060"
 NEED = 20
-SINCE = "2026-11-20"
+SINCE = "2026-11-01"
 UNTIL = date.today().isoformat()
 TODAY = UNTIL
 SITE = "https://onepiecedecklists.com"
@@ -184,8 +184,8 @@ def collect_optcg_gunko(gen, commsrc, optcggg) -> list[dict]:
     found: list[dict] = []
     seen: set[str] = set()
     print("=== OPTCG.GG Gunko search OP18-060", SINCE, "to", UNTIL, "===", flush=True)
-    for page in range(1, 8):
-        if len(found) >= 40:
+    for page in range(1, 16):
+        if len(found) >= 80:
             break
         data = optcggg.get_json(
             f"{optcggg.API}/paginated?page={page}&page_size=20&search={LID}"
@@ -252,6 +252,80 @@ def collect_optcg_gunko(gen, commsrc, optcggg) -> list[dict]:
             time.sleep(0.12)
         time.sleep(0.08)
     print("optcg.gg gunko candidates", len(found), flush=True)
+    return found
+
+
+def collect_portal_gunko(gen, commsrc, portal) -> list[dict]:
+    """Shop recipes whose guide is 紫黒軍子 / グンコ. Skips X-only rows with no recipe."""
+    hosted = {L["id"] for L in gen.LEADERS}
+    known = portal.existing_urls()
+    found: list[dict] = []
+    seen: set[str] = set()
+    print("=== TCG PORTAL Gunko (軍子) since", SINCE, "===", flush=True)
+    rows = []
+    page = 1
+    while page <= 22:
+        data = portal.get_json(f"{portal.API}?page={page}&limit=50")
+        batch = data.get("tournamentDecks") or []
+        if not batch:
+            break
+        stop = False
+        for row in batch:
+            day = (row.get("date") or "")[:10]
+            guide = (row.get("deckGuide") or {}).get("name") or ""
+            if "軍子" in guide or "グンコ" in guide or "Gunko" in guide:
+                rows.append(row)
+            if day and day < SINCE:
+                stop = True
+                break
+        print("portal gunko page", page, "kept", len(rows), "stop", stop, flush=True)
+        if stop:
+            break
+        page += 1
+        time.sleep(0.1)
+    for row in rows:
+        if not row.get("deckId") and not row.get("deckData"):
+            continue
+        pid = row["id"]
+        url = f"https://tcg-portal.jp/onepiece/tournament-results/{pid}"
+        if url.rstrip("/") in known:
+            continue
+        try:
+            html = portal.fetch(url)
+        except Exception as exc:  # noqa: BLE001
+            print("fail", pid, exc, flush=True)
+            continue
+        counts = portal.counts_from_html(html)
+        lids = [cid for cid, n in counts.items() if cid in hosted and n == 1]
+        lid = lids[0] if len(lids) == 1 else None
+        main_n = sum(n for cid, n in counts.items() if cid != lid) if lid else 0
+        banned = [cid for cid in counts if cid in gen.BANNED_CARDS]
+        print("portal gunko", pid, (row.get("date") or "")[:10], lid, "cards", main_n, flush=True)
+        if lid != LID or counts.get(lid) != 1 or main_n != 50 or banned:
+            time.sleep(0.1)
+            continue
+        if not gen.counts_are_legal(counts, lid):
+            time.sleep(0.1)
+            continue
+        shop = (row.get("shop") or {}).get("name") or row.get("location") or "TCG PORTAL"
+        event = row.get("tournamentName") or "Shop battle"
+        day = (row.get("date") or "")[:10]
+        item = {
+            "leader": lid,
+            "kind": "web",
+            "player": shop,
+            "title": f"聖グンコ {event} winner - {shop}",
+            "subtitle": f"Public TCG PORTAL list · {day}",
+            "source_url": url,
+            "slug": gen.slugify(f"tcgportal-{day}-{shop}-{pid[-6:]}")[:70],
+            "raw": " ".join(f"{n}x{cid}" for cid, n in counts.items()),
+            "cards": main_n,
+            "date": day,
+        }
+        commsrc.record(found, item, seen)
+        known.add(url.rstrip("/"))
+        time.sleep(0.12)
+    print("portal gunko candidates", len(found), flush=True)
     return found
 
 
@@ -356,9 +430,7 @@ def main() -> None:
         print("gunko after limitless", new_count(), flush=True)
 
     if new_count() < NEED:
-        print("=== TCG PORTAL Gunko ===", flush=True)
-        portal.SINCE = SINCE
-        found = [item for item in portal.collect_lists(gen, commsrc) if item.get("leader") == LID]
+        found = collect_portal_gunko(gen, commsrc, portal)
         if found:
             commsrc.write_lists(found)
         print("gunko after portal", new_count(), flush=True)
@@ -388,9 +460,18 @@ def main() -> None:
 
     fresh = new_gunko_paths(before)
     fresh.sort(key=lambda p: (page_date(p), p.stat().st_mtime), reverse=True)
-    if len(fresh) < NEED:
-        raise SystemExit(f"only {len(fresh)} new Gunko lists, need {NEED}")
-    sources = fresh[:NEED]
+    if len(fresh) >= NEED:
+        sources = fresh[: max(NEED, min(len(fresh), 30))]
+    else:
+        rest = sorted(
+            (p for p in gunko_html() if p not in fresh),
+            key=lambda p: (page_date(p), p.stat().st_mtime),
+            reverse=True,
+        )
+        sources = fresh + rest[: max(0, NEED - len(fresh))]
+        print("gunko fill from existing", NEED - len(fresh), "new", len(fresh), flush=True)
+    if len(sources) < NEED:
+        raise SystemExit(f"only {len(sources)} Gunko lists to average, need {NEED}")
     decks = []
     used = []
     for path in sources:
@@ -400,8 +481,10 @@ def main() -> None:
             continue
         decks.append(deck)
         used.append(path)
-    if len(decks) < NEED:
-        raise SystemExit(f"parsed {len(decks)} of {NEED} Gunko lists")
+    if len(decks) < min(NEED, len(sources)):
+        raise SystemExit(f"parsed {len(decks)} of {len(sources)} Gunko lists")
+    if len(decks) < 10:
+        raise SystemExit(f"parsed {len(decks)} Gunko lists, need a real sample")
     picks = average_gunko(decks, gen.UNLIMITED_CARDS)
     print("aggregate cards", sum(n for _c, n, _r in picks), "from", len(used), flush=True)
     host_gunko_page(gen, comm, leader, picks, used)
