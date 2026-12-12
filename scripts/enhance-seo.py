@@ -61,6 +61,10 @@ CORE_RELS = {
     "index.html",
     "format.html",
     "privacy.html",
+    "about.html",
+    "contact.html",
+    "disclosure.html",
+    "terms.html",
     "search.html",
     "recent.html",
     "tier-list.html",
@@ -499,6 +503,26 @@ def extra_jsonld(rel: str, title: str, desc: str, url: str, image: str, text: st
                     author=author,
                     about=leader["name"],
                 )
+            )
+        )
+        return "".join(chunks)
+    if rel in ("about.html", "contact.html", "disclosure.html", "terms.html", "privacy.html"):
+        types = {
+            "about.html": "AboutPage",
+            "contact.html": "ContactPage",
+        }
+        chunks.append(
+            seo.jsonld_script(
+                {
+                    "@context": "https://schema.org",
+                    "@type": types.get(rel, "WebPage"),
+                    "name": title,
+                    "description": desc,
+                    "url": url,
+                    "inLanguage": "en",
+                    "isPartOf": {"@id": SITE + "/#website"},
+                    "publisher": {"@id": SITE + "/#organization"},
+                }
             )
         )
         return "".join(chunks)

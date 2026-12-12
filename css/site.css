@@ -842,6 +842,15 @@ a.shop-card:hover{border-color:rgba(183,28,28,0.28);box-shadow:var(--shadow)}
 .policy li{margin:6px 0}
 .policy a{color:var(--accent);font-weight:700;text-decoration:none}
 .policy code{font-size:.92em;background:rgba(183,28,28,0.08);padding:1px 5px;border-radius:4px}
+.tcg-affiliate-note{margin:10px 0 0;font-size:13px;line-height:1.5}
+.tcg-affiliate-note a{color:var(--accent);font-weight:700;text-decoration:none}
+.home-about{margin:18px 0 8px;padding:18px 20px}
+.home-about h3{margin:4px 0 8px;font-size:22px;letter-spacing:-.03em}
+.home-about p{margin:0 0 10px;line-height:1.6}
+.home-about p:last-child{margin-bottom:0}
+.home-about a{color:var(--accent);font-weight:700;text-decoration:none}
+.shop-not-seller{margin:0 0 18px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--accent-bleed);line-height:1.55}
+.shop-not-seller a{color:var(--accent);font-weight:700;text-decoration:none}
 .site-search{margin:18px 0 8px}
 .site-search-label{display:block;font-weight:800;margin-bottom:8px}
 .site-search-row{display:flex;gap:8px;flex-wrap:wrap}
