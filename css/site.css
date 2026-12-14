@@ -547,6 +547,27 @@ footer a{color:var(--accent);font-weight:700;text-decoration:none}
 .card-entry .id{color:var(--accent);font-weight:700;font-size:12px}
 .card-entry .stats{color:var(--muted);font-size:12px;margin:4px 0}
 .card-entry .text{font-size:13px;line-height:1.45;color:#333}
+.gunko-options{margin-top:28px}
+.gunko-options-group{margin-top:18px}
+.gunko-options-group h4{margin:0 0 4px;font-size:16px}
+.gunko-options-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(118px,1fr));
+  gap:12px;
+  margin-top:12px
+}
+.gunko-options-card{
+  margin:0;padding:8px;border-radius:12px;border:1px solid var(--line);
+  background:var(--surface);text-align:center
+}
+.gunko-options-card img{
+  display:block;width:100%;height:auto;aspect-ratio:63/88;object-fit:cover;
+  border-radius:8px;background:#eee
+}
+.gunko-options-card figcaption{
+  margin-top:8px;font-size:12px;line-height:1.35;font-weight:700
+}
+.gunko-options-card .id{color:var(--muted);font-weight:600;font-size:11px;margin-top:3px}
 .qty{
   display:inline-flex;align-items:center;justify-content:center;
   min-width:28px;height:22px;padding:0 6px;border-radius:6px;margin-right:6px;

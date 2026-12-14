@@ -10,6 +10,7 @@ from __future__ import annotations
 import html
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -61,6 +62,18 @@ COLLECTION_LD_RE = re.compile(
     r'\s*<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"CollectionPage".*?</script>\n?',
     re.S,
 )
+GUNKO_LEADER_ID = "OP18-060"
+GUNKO_OPTIONS_RE = re.compile(
+    r"\s*<!-- GUNKO_OPTIONS -->.*?<!-- /GUNKO_OPTIONS -->\n?",
+    re.S,
+)
+GUNKO_CARD_RE = re.compile(
+    r'<span class="qty">(\d+)x</span>\s*'
+    r'<span class="card-title">.*?</span>\s*'
+    r'<span class="muted card-id">([^<]+)</span>',
+    re.S,
+)
+GUNKO_SKIP_FILES = {"gunko.html", "index.html"}
 
 HOST_LABELS = (
     ("play.limitlesstcg.com", "Limitless"),
@@ -385,6 +398,105 @@ def lazy_images(markup: str) -> str:
     return re.sub(r"<img src=\"", "<img data-src=\"", markup)
 
 
+def collect_gunko_option_cards() -> tuple[int, dict[str, int], dict[str, int]]:
+    """Unique cards from every hosted Saint Gunko list (not the GUNKO average)."""
+    folder = ROOT / "decklists" / "saint-gunko"
+    lists_played: dict[str, int] = defaultdict(int)
+    copies: dict[str, int] = defaultdict(int)
+    n_lists = 0
+    if not folder.exists():
+        return 0, lists_played, copies
+    for path in sorted(folder.glob("*.html")):
+        if path.name in GUNKO_SKIP_FILES:
+            continue
+        text = path.read_text()
+        hits = GUNKO_CARD_RE.findall(text)
+        if not hits:
+            continue
+        n_lists += 1
+        seen: set[str] = set()
+        for qty, cid in hits:
+            cid = cid.strip()
+            if not cid:
+                continue
+            copies[cid] += int(qty)
+            if cid not in seen:
+                lists_played[cid] += 1
+                seen.add(cid)
+    return n_lists, lists_played, copies
+
+
+def render_gunko_options(
+    cache: dict,
+    n_lists: int,
+    lists_played: dict[str, int],
+    copies: dict[str, int],
+) -> str:
+    if not lists_played:
+        return ""
+    cat_label = {
+        "Leader": "Leader",
+        "Character": "Characters",
+        "Event": "Events",
+        "Stage": "Stages",
+    }
+    buckets: dict[str, list[str]] = {"Leader": [], "Character": [], "Event": [], "Stage": []}
+    for cid in lists_played:
+        meta = cache.get(cid) or {}
+        cat = (meta.get("category") or "Character").title()
+        if cat not in buckets:
+            cat = "Character"
+        buckets[cat].append(cid)
+    sections = []
+    for cat in ("Leader", "Character", "Event", "Stage"):
+        cids = buckets[cat]
+        if not cids:
+            continue
+        cids.sort(
+            key=lambda cid: (
+                -lists_played[cid],
+                (cache.get(cid) or {}).get("name") or cid,
+                cid,
+            )
+        )
+        figures = []
+        for cid in cids:
+            meta = cache.get(cid) or {}
+            name = meta.get("name") or cid
+            img = gen.card_image_url(cid)
+            n_play = lists_played[cid]
+            play_label = "1 list" if n_play == 1 else f"{n_play} lists"
+            figures.append(
+                f"""            <figure class="gunko-options-card">
+              <img src="{html.escape(img)}" alt="{html.escape(name)} {html.escape(cid)}" loading="lazy" onerror="{gen.IMG_ONERROR}" />
+              <figcaption>
+                {html.escape(name)}
+                <div class="id">{html.escape(cid)} · {html.escape(play_label)}</div>
+              </figcaption>
+            </figure>"""
+            )
+        sections.append(
+            f"""          <div class="gunko-options-group">
+            <h4>{html.escape(cat_label[cat])}</h4>
+            <div class="muted">{len(cids)} {'card' if len(cids) == 1 else 'cards'}</div>
+            <div class="gunko-options-grid">
+{chr(10).join(figures)}
+            </div>
+          </div>"""
+        )
+    unique_n = len(lists_played)
+    return f"""        <!-- GUNKO_OPTIONS -->
+        <section class="gunko-options" id="gunko-options">
+          <div class="section-title">
+            <h3>Gunko options</h3>
+            <div class="muted">{unique_n} unique cards from {n_lists} hosted Gunko lists</div>
+          </div>
+          <p class="muted">Every card played in any hosted Saint Gunko list on this site, including one-ofs. Sorted by how many lists play the card.</p>
+{chr(10).join(sections)}
+        </section>
+        <!-- /GUNKO_OPTIONS -->"""
+
+
 def render_pictures(leader: dict, picks: list, cache: dict, label: str) -> str:
     grouped, _totals = ana.grouped_from_picks(leader, picks, cache)
     sections = []
@@ -624,6 +736,7 @@ def strip_old_blocks(page: str) -> str:
         count=1,
         flags=re.S,
     )
+    page = GUNKO_OPTIONS_RE.sub("\n", page)
     page = re.sub(
         r"\s*<div class=\"leader-actions\"[^>]*>.*?</div>\n?",
         "\n",
@@ -668,7 +781,13 @@ def rebuild_one(
             count=1,
         )
     lists_html = render_hub_lists(leader, payloads, bool(pictures))
-    block = "\n".join(x for x in (analysis, lists_html, pictures) if x)
+    options = ""
+    if leader["id"] == GUNKO_LEADER_ID:
+        n_lists, lists_played, copies = collect_gunko_option_cards()
+        if lists_played:
+            cache.update(gen.ensure_cards(set(lists_played), cache))
+            options = render_gunko_options(cache, n_lists, lists_played, copies)
+    block = "\n".join(x for x in (analysis, lists_html, options, pictures) if x)
 
     page = strip_old_blocks(page_path.read_text())
     if "<!-- RELATED_LINKS -->" in page:

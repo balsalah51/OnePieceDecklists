@@ -24047,5 +24047,21 @@
     "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP15/OP15-008_EN.webp",
     "source": "https://onepiece.limitlesstcg.com/cards/OP15-008",
     "tcgplayer_id": 685347
+  },
+  "OP02-090": {
+    "id": "OP02-090",
+    "name": "Hydra",
+    "category": "Event",
+    "color": "Purple",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "attribute": null,
+    "types": "Impel Down",
+    "effect": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Give up to 1 of your opponent's Characters −3000 power during this turn. [Trigger] If your opponent has 6 or more DON!! cards on their field, your opponent returns 1 DON!! card from their field to their DON!! deck.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP02/OP02-090_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP02-090",
+    "tcgplayer_id": 486457
   }
 }

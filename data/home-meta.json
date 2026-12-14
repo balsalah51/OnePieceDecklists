@@ -2,131 +2,131 @@
   "window": 200,
   "home_leaders": [
     {
-      "id": "OP17-039",
-      "name": "Rocks D. Xebec",
-      "count": 35
-    },
-    {
       "id": "OP09-042",
       "name": "Buggy",
-      "count": 34
+      "count": 44
     },
     {
-      "id": "OP18-021",
-      "name": "Franky",
-      "count": 29
-    },
-    {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
-      "count": 16
-    },
-    {
-      "id": "OP18-060",
-      "name": "Saint Gunko",
-      "count": 15
+      "id": "OP17-039",
+      "name": "Rocks D. Xebec",
+      "count": 36
     },
     {
       "id": "ST10-002",
       "name": "ST10 Luffy",
-      "count": 15
+      "count": 25
+    },
+    {
+      "id": "OP18-021",
+      "name": "Franky",
+      "count": 17
     },
     {
       "id": "OP15-058",
       "name": "Enel",
+      "count": 12
+    },
+    {
+      "id": "OP18-060",
+      "name": "Saint Gunko",
       "count": 11
     },
     {
       "id": "EB05-010",
       "name": "Nico Robin",
-      "count": 8
+      "count": 9
     },
     {
-      "id": "OP18-079",
-      "name": "Spandam",
+      "id": "OP14-001",
+      "name": "Trafalgar Law",
       "count": 8
     },
     {
       "id": "OP13-001",
       "name": "RG Luffy",
-      "count": 6
+      "count": 7
+    },
+    {
+      "id": "OP12-061",
+      "name": "Rosinante",
+      "count": 5
     }
   ],
   "set": "OP18",
-  "pie_lists": 226,
+  "pie_lists": 227,
   "pie": [
     {
       "id": "OP09-042",
       "name": "Buggy",
-      "count": 61,
-      "pct": 27.0
+      "count": 70,
+      "pct": 30.8
     },
     {
       "id": "OP18-021",
       "name": "Franky",
-      "count": 41,
-      "pct": 18.1
+      "count": 50,
+      "pct": 22.0
     },
     {
       "id": "OP18-060",
       "name": "Saint Gunko",
       "count": 35,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "id": "EB05-010",
       "name": "Nico Robin",
-      "count": 14,
-      "pct": 6.2
+      "count": 13,
+      "pct": 5.7
     },
     {
       "id": "OP18-079",
       "name": "Spandam",
-      "count": 14,
-      "pct": 6.2
+      "count": 13,
+      "pct": 5.7
     },
     {
       "id": "OP13-001",
       "name": "RG Luffy",
-      "count": 12,
-      "pct": 5.3
-    },
-    {
-      "id": "OP15-058",
-      "name": "Enel",
-      "count": 9,
-      "pct": 4.0
+      "count": 11,
+      "pct": 4.8
     },
     {
       "id": "OP14-001",
       "name": "Trafalgar Law",
-      "count": 7,
-      "pct": 3.1
+      "count": 8,
+      "pct": 3.5
     },
     {
-      "id": "OP13-004",
-      "name": "Sabo",
-      "count": 7,
-      "pct": 3.1
+      "id": "OP15-058",
+      "name": "Enel",
+      "count": 6,
+      "pct": 2.6
     },
     {
       "id": "ST30-001",
       "name": "Luffy & Ace",
       "count": 6,
-      "pct": 2.7
+      "pct": 2.6
+    },
+    {
+      "id": "OP13-004",
+      "name": "Sabo",
+      "count": 5,
+      "pct": 2.2
     },
     {
       "id": "",
       "name": "Other",
-      "count": 20,
-      "pct": 8.8
+      "count": 10,
+      "pct": 4.4
     }
   ],
   "hole": {
     "id": "OP09-042",
     "name": "Buggy",
     "wins": 1,
-    "lists": 9,
-    "win_pct": 11.1
+    "lists": 5,
+    "win_pct": 20.0
   }
 }
