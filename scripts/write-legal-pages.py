@@ -16,11 +16,12 @@ spec = importlib.util.spec_from_file_location("seocommon", ROOT / "scripts" / "s
 seo = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(seo)
 
-UPDATED = "12 December 2026"
+UPDATED = "14 December 2026"
 
 
 def write(rel: str, html: str) -> None:
     path = ROOT / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html)
     print("wrote", rel)
 
@@ -60,7 +61,7 @@ about_body = f"""        <h2>About One Piece Decklists</h2>
 
         <section>
           <h3>Contact</h3>
-          <p>Questions, corrections, and partnership review: <a href="/contact.html">Contact</a>. Privacy: <a href="/privacy.html">Privacy Policy</a>. Use of the site: <a href="/terms.html">Terms</a>.</p>
+          <p>Questions, corrections, and partnership review: <a href="/contact.html">Contact</a> and <a href="/partnerships.html">Partnerships</a>. Privacy: <a href="/privacy.html">Privacy Policy</a>. Use of the site: <a href="/terms.html">Terms</a>.</p>
         </section>
 """
 
@@ -77,7 +78,7 @@ contact_body = f"""        <h2>Contact</h2>
 
         <section>
           <h3>Partnerships (TCGplayer, Impact, and similar)</h3>
-          <p>If you are reviewing this site for the TCGplayer affiliate program, start here:</p>
+          <p>If you are reviewing this site for the TCGplayer affiliate program, start at the <a href="/partnerships.html">Partnerships</a> page, then:</p>
           <ul>
             <li><a href="/about.html">About</a> — who we are, OPTCG-only audience, and how buy links work</li>
             <li><a href="/disclosure.html">Affiliate disclosure</a> — FTC wording on TCGplayer and Amazon links</li>
@@ -120,7 +121,7 @@ disclosure_body = f"""        <h2>Affiliate disclosure</h2>
 
         <section>
           <h3>Questions</h3>
-          <p>See <a href="/privacy.html">Privacy</a> for cookies and ads, and <a href="/contact.html">Contact</a> if you need to reach us.</p>
+          <p>See <a href="/privacy.html">Privacy</a> and <a href="/cookies.html">Cookies</a> for cookies and ads, <a href="/partnerships.html">Partnerships</a> for how we promote TCGplayer, and <a href="/contact.html">Contact</a> if you need to reach us.</p>
         </section>
 """
 
@@ -178,7 +179,7 @@ privacy_body = f"""        <h2>Privacy Policy</h2>
             <li>Remember your light or dark theme in a first-party cookie named opdl-theme</li>
             <li>Support advertising, if and when ads are enabled on the site (see below)</li>
           </ul>
-          <p>You can disable cookies through your browser settings. Doing so may affect some site functionality.</p>
+          <p>You can disable cookies through your browser settings. Doing so may affect some site functionality. A short standalone copy of this section lives on the <a href="/cookies.html">Cookie policy</a> page.</p>
         </section>
 
         <section>
@@ -217,6 +218,94 @@ privacy_body = f"""        <h2>Privacy Policy</h2>
           <h3>Contact Us</h3>
           <p>If you have questions about this Privacy Policy, use the channels on our <a href="/contact.html">Contact</a> page, including our <a href="{seo.DISCORD}" target="_blank" rel="noopener">Discord</a>.</p>
           <p>One Piece Decklists is a fan site and is not affiliated with Bandai or Shueisha.</p>
+        </section>
+"""
+
+partnerships_body = f"""        <h2>Partnerships</h2>
+        <p class="muted">Media property for TCGplayer / Impact review · Last updated: {UPDATED}</p>
+        <p>This page is the public media kit for <strong>onepiecedecklists.com</strong>. It is an independent content site for the Bandai ONE PIECE CARD GAME (OPTCG). We publish tournament 50-card lists, a weekly meta snapshot, a tier list, set spoilers, and a Sunday newsletter. Readers come here to copy a legal constructed list, then buy the singles.</p>
+
+        <section>
+          <h3>Property</h3>
+          <ul>
+            <li>URL: <a href="https://onepiecedecklists.com/">https://onepiecedecklists.com/</a></li>
+            <li>Category: Trading card games / One Piece Card Game content</li>
+            <li>Promotional channel: Website (decklist pages, leader hubs, newsletter) plus <a href="{seo.DISCORD}" target="_blank" rel="noopener">Discord</a></li>
+            <li>We are <strong>not</strong> a TCGplayer marketplace seller and we do not list our own inventory</li>
+            <li>Publisher notes: <a href="/humans.txt">/humans.txt</a> · Impact verification meta is in the HTML <code>&lt;head&gt;</code> of every public page</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>How we promote TCGplayer</h3>
+          <p>Every hosted 50-card list can open <strong>TCGplayer Mass Entry</strong> with that deck. Every card line has a Buy link to that TCGplayer product. Those links are shared with the audience on this site. They are not for personal use and not for promoting a storefront we own. Walkthrough: <a href="/guides/buy-on-tcgplayer.html">How to buy a list on TCGplayer</a>.</p>
+          <p>The <a href="/shop/">Shop</a> is Amazon accessories only (sleeves, dice, playmats, deck boxes). It does not sell cards.</p>
+        </section>
+
+        <section>
+          <h3>Sample URLs for reviewers</h3>
+          <ul>
+            <li><a href="/">Homepage</a> — live meta, tier list, recent tournament lists</li>
+            <li><a href="/decklists/saint-gunko.html">Saint Gunko lists</a> — Buy list on TCGplayer</li>
+            <li><a href="/tier-list.html">Tier list</a></li>
+            <li><a href="/newsletter.html">Sunday newsletter</a></li>
+            <li><a href="/disclosure.html">Affiliate disclosure</a> (also printed at the top of every public page)</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>FTC / TCGplayer Partner Guidelines</h3>
+          <p>Affiliate wording sits in the HTML of each public page, next to the content, not only on a linked legal page. Buy buttons use <code>rel="sponsored"</code>. We do not claim we purchased a product unless we did. Full text: <a href="/disclosure.html">Affiliate disclosure</a>.</p>
+        </section>
+
+        <section>
+          <h3>Contact</h3>
+          <p>Partnership review: <a href="/contact.html">Contact</a> (Discord is the public channel). Source: <a href="{seo.GITHUB}" target="_blank" rel="noopener">{seo.GITHUB}</a>.</p>
+        </section>
+"""
+
+cookies_body = f"""        <h2>Cookie policy</h2>
+        <p class="muted">Last updated: {UPDATED}</p>
+        <p>This page describes cookies on onepiecedecklists.com. See also the <a href="/privacy.html">Privacy Policy</a>.</p>
+
+        <section>
+          <h3>What we use</h3>
+          <ul>
+            <li><strong>opdl-theme</strong> — a first-party cookie that remembers light or dark theme. It is not used for advertising.</li>
+            <li><strong>Analytics</strong> — if enabled, third-party analytics may set cookies to understand traffic in aggregate.</li>
+            <li><strong>Advertising</strong> — Google AdSense and its partners may set cookies to serve ads, including based on other sites you have visited.</li>
+            <li><strong>Affiliate click tracking</strong> — if you follow a TCGplayer or Amazon link, that retailer may set its own cookies so a later purchase can be attributed. That happens on their site, not on ours.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Your choices</h3>
+          <p>You can block or delete cookies in your browser. The theme cookie is optional; the site still works without it. Ad and analytics cookies follow those vendors' own opt-outs, including <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google Ads Settings</a>.</p>
+        </section>
+"""
+
+buy_body = f"""        <h2>How to buy a list on TCGplayer</h2>
+        <p class="muted">OPTCG singles from a 50-card list · Last updated: {UPDATED}</p>
+        <p>One Piece Decklists is an independent OPTCG fan site. We do not sell cards. When you want the singles on a tournament list, we send you to TCGplayer's public marketplace.</p>
+
+        <section>
+          <h3>Buy a whole list</h3>
+          <ol>
+            <li>Open a leader page or a single tournament list (for example <a href="/decklists/saint-gunko.html">Saint Gunko</a>).</li>
+            <li>Use <strong>Buy list on TCGplayer</strong>. That opens TCGplayer Mass Entry with the cards from that 50-card list.</li>
+            <li>Check printings and seller condition on TCGplayer, then check out there. Payment and shipping are between you and TCGplayer.</li>
+          </ol>
+          <p>The helper at <a href="/shop/buy-list.html">Mass Entry list</a> shows the same quantity / name / set / number lines TCGplayer expects.</p>
+        </section>
+
+        <section>
+          <h3>Buy one card</h3>
+          <p>Each card line can also open that product on TCGplayer. Use that when you only need a missing 4-of, not the whole deck.</p>
+        </section>
+
+        <section>
+          <h3>What we are not</h3>
+          <p>We are not a TCGplayer marketplace seller. We do not list, stock, or ship One Piece cards. The <a href="/shop/">Shop</a> is Amazon accessories (sleeves, dice, playmats, deck boxes) only.</p>
         </section>
 """
 
@@ -263,6 +352,33 @@ PAGES = [
         "description": "Privacy Policy for One Piece Decklists: cookies, analytics, advertising, and affiliate links on onepiecedecklists.com.",
         "crumb": "Privacy Policy",
         "body": privacy_body,
+        "schema_type": "WebPage",
+        "nav": "about",
+    },
+    {
+        "rel": "partnerships.html",
+        "title": "Partnerships | One Piece Decklists",
+        "description": "Media kit for onepiecedecklists.com: OPTCG content site, TCGplayer Mass Entry buy links, FTC disclosure, and contact for Impact / TCGplayer review.",
+        "crumb": "Partnerships",
+        "body": partnerships_body,
+        "schema_type": "WebPage",
+        "nav": "partnerships",
+    },
+    {
+        "rel": "cookies.html",
+        "title": "Cookie policy | One Piece Decklists",
+        "description": "Cookie policy for onepiecedecklists.com: theme, analytics, ads, and retailer affiliate cookies.",
+        "crumb": "Cookie policy",
+        "body": cookies_body,
+        "schema_type": "WebPage",
+        "nav": "about",
+    },
+    {
+        "rel": "guides/buy-on-tcgplayer.html",
+        "title": "How to buy a list on TCGplayer | One Piece Decklists",
+        "description": "How to buy an OPTCG 50-card list from One Piece Decklists on TCGplayer Mass Entry. Affiliate disclosure: we may earn a commission.",
+        "crumb": "Buy on TCGplayer",
+        "body": buy_body,
         "schema_type": "WebPage",
         "nav": "about",
     },

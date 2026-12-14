@@ -181,11 +181,14 @@
   function openMassEntry(cards, ev) {
     var url = massBoxUrl(cards);
     copyText(massText(cards));
-    var win = window.open(url, "_blank", "noopener");
-    if (win && ev) {
-      ev.preventDefault();
+    if (ev) {
+      // Do not window.open here. window.open(..., "noopener") returns null, so
+      // a preventDefault guard never ran and the <a target="_blank"> opened a
+      // second tab. Copy the Mass Entry text, then let the link navigate once.
       ev.stopPropagation();
+      return url;
     }
+    window.open(url, "_blank", "noopener,noreferrer");
     return url;
   }
 

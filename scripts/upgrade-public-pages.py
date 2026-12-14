@@ -29,7 +29,7 @@ ROOT = gen.ROOT
 LINE_RE = ana.LINE_RE
 CSS_NEW = f"/css/site.css?v={home_meta.seo.CSS_VER}"
 JS_NEW = f"/js/site.js?v={home_meta.seo.JS_VER}"
-TCG_VER = "tcg-quiet"
+TCG_VER = "tcg-aff1"
 TCG_SCRIPTS = (
     f'  <script src="/js/tcgplayer-config.js?v={TCG_VER}"></script>\n'
     f'  <script src="/js/tcgplayer-ids.js?v={TCG_VER}"></script>\n'
@@ -589,7 +589,7 @@ def render_home_body(data: dict | None = None) -> str:
           <p class="home-leaders-kicker">This site</p>
           <h3>One Piece TCG lists for players who buy singles</h3>
           <p>One Piece Decklists is an independent fan site for the Bandai ONE PIECE CARD GAME. We host tournament 50-card lists, a weekly meta snapshot, and a tier list. <strong>Buy list on TCGplayer</strong> on any list opens Mass Entry for that deck. We do not sell singles and we are not a TCGplayer marketplace seller.</p>
-          <p><a href="/about.html">About</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/contact.html">Contact</a></p>
+          <p><a href="/about.html">About</a> · <a href="/partnerships.html">Partnerships</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/contact.html">Contact</a> · <a href="/guides/buy-on-tcgplayer.html">Buy on TCGplayer</a></p>
         </section>
 
         <nav class="home-big3" aria-label="Main sections">
