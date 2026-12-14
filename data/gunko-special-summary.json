@@ -1,8 +1,14 @@
 {
-  "before": 57,
-  "now": 79,
-  "new": 22,
+  "before": 79,
+  "now": 85,
+  "new": 6,
   "used": [
+    "optcggg-3rd-xredleg3ndx-chinoizecup-147.html",
+    "optcggg-4th-r4phin-chinoizecup-147.html",
+    "tcgportal-2026-12-09-girafull-srpncv.html",
+    "tcgportal-2026-12-08-qkbycd.html",
+    "tcgportal-2026-12-04-tsutaya-trading-card-9z7gdo.html",
+    "tcgportal-2026-12-03-nhx9tf.html",
     "optcggg-8th-kyodaija-chinoizecup-145.html",
     "optcggg-22nd-rd-munchykins-top-cut-event-s-peoria-regionals.html",
     "optcggg-20th-yoann-olli-baba-s-utrecht-treasure-cup.html",
@@ -16,13 +22,7 @@
     "optcggg-3rd-yoshi-26-27-season-2-day1.html",
     "5th-sotkas-op18-win-a-box-aegean-pirate-cup-8.html",
     "optcggg-12th-loremassa-chinoizecup-142.html",
-    "optcggg-8th-slodea-chinoizecup-142.html",
-    "optcggg-7th-domenico1997-chinoizecup-143.html",
-    "optcggg-5th-mblawluffy-chinoizecup-142.html",
-    "optcggg-3rd-achi-bandai-card-games-fest-26-27-in-hong-kong-s-a-r-champ.html",
-    "optcggg-6th-cheng-chi-yuen-flagship-battle-ex-in-bandai-card-games-fes.html",
-    "optcggg-5th-brm-flame-flame-fruit-coliseum-final-in-hong-kong-s-a-r-da.html",
-    "optcggg-4th-brm-flame-flame-fruit-coliseum-in-hong-kong-s-a-r.html"
+    "optcggg-8th-slodea-chinoizecup-142.html"
   ],
   "gunko_page": "/decklists/saint-gunko/gunko.html",
   "picks": [
@@ -77,24 +77,24 @@
       "rate": 0.95
     },
     {
-      "id": "OP18-065",
-      "count": 2,
-      "rate": 0.9
-    },
-    {
       "id": "OP05-077",
       "count": 3,
-      "rate": 0.75
+      "rate": 0.85
+    },
+    {
+      "id": "OP18-065",
+      "count": 2,
+      "rate": 0.85
     },
     {
       "id": "OP15-078",
       "count": 4,
-      "rate": 0.65
+      "rate": 0.75
     },
     {
       "id": "EB05-034",
       "count": 1,
-      "rate": 0.45
+      "rate": 0.55
     }
   ]
 }

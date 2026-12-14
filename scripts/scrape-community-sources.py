@@ -60,6 +60,7 @@ OPDL_SLUGS = {
     "OP08-058": "charlotte-pudding-op08-058",
     "OP13-100": "jewelry-bonney-op13-100",
     "EB04-001": "jewelry-bonney-eb04-001",
+    "OP18-060": "saint-gunko-op18-060",
 }
 YOUTUBE_ID_RE = re.compile(r"(?:youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{8,})", re.I)
 DECK_HREF_RE = re.compile(r'href="(https?://onepiecedb\.io/[^"]+)"')

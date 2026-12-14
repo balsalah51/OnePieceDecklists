@@ -229,8 +229,8 @@ def main() -> None:
     before = {lid: len(index.get(lid) or []) for lid in {L["id"] for L in gen.LEADERS}}
     index = more.fetch_more(
         index,
-        pages=12,
-        extra_limit=2000,
+        pages=20,
+        extra_limit=3000,
         per_event=999,
         since=SINCE,
         until=UNTIL,
