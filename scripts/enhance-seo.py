@@ -64,6 +64,9 @@ CORE_RELS = {
     "about.html",
     "contact.html",
     "disclosure.html",
+    "partnerships.html",
+    "cookies.html",
+    "guides/buy-on-tcgplayer.html",
     "terms.html",
     "search.html",
     "recent.html",
@@ -506,7 +509,7 @@ def extra_jsonld(rel: str, title: str, desc: str, url: str, image: str, text: st
             )
         )
         return "".join(chunks)
-    if rel in ("about.html", "contact.html", "disclosure.html", "terms.html", "privacy.html"):
+    if rel in ("about.html", "contact.html", "disclosure.html", "terms.html", "privacy.html", "partnerships.html", "cookies.html", "guides/buy-on-tcgplayer.html"):
         types = {
             "about.html": "AboutPage",
             "contact.html": "ContactPage",

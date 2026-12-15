@@ -1299,10 +1299,10 @@ def page_chrome(
     tcg_scripts = ""
     if include_tcgplayer:
         tcg_scripts = (
-            '  <script src="/js/tcgplayer-config.js?v=tcg-quiet"></script>\n'
-            '  <script src="/js/tcgplayer-ids.js?v=tcg-quiet"></script>\n'
-            '  <script src="/js/tcgplayer-names.js?v=tcg-quiet"></script>\n'
-            '  <script src="/js/tcgplayer.js?v=tcg-quiet"></script>\n'
+            '  <script src="/js/tcgplayer-config.js?v=tcg-aff1"></script>\n'
+            '  <script src="/js/tcgplayer-ids.js?v=tcg-aff1"></script>\n'
+            '  <script src="/js/tcgplayer-names.js?v=tcg-aff1"></script>\n'
+            '  <script src="/js/tcgplayer.js?v=tcg-aff1"></script>\n'
         )
     canon = ""
     if path:
@@ -1342,6 +1342,7 @@ def page_chrome(
       </div>
 {site_nav_html(current="leaders" if nav_op17 else None)}
     </header>
+    <p class="affiliate-banner" role="note">Some links on this page are <strong>affiliate links</strong>. If you buy through them, we may earn a commission. That does not change the price you pay. Shop <a href="https://partner.tcgplayer.com/c/7670706/1780961/21018?u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fone-piece-card-game%2Fproduct%3FproductLineName%3Done-piece-card-game" target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>. <a href="/disclosure.html">Affiliate disclosure</a>.</p>
 
     <main class="single">
       <div class="card hero">
@@ -1350,7 +1351,7 @@ def page_chrome(
     </main>
     <footer>
       © <span id="year"></span> One Piece Decklists - Built with community in mind.
-      <a href="/tier-list.html">Tier List</a> · <a href="/extra-grand-battle.html">Extra Grand Battle</a> · <a href="/guides/">Guides</a> · <a href="/decklists/op17.html">Leaders</a> · <a href="/eb05-lists.html">EB05 lists</a> · <a href="/eb05-spoilers.html">EB05</a> · <a href="/op18-lists.html">OP18 lists</a> · <a href="/op18-spoilers.html">OP18</a> · <a href="/format.html">Format</a> · <a href="/search.html">Search</a> · <a href="/shop/">Shop</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+      <a href="/tier-list.html">Tier List</a> · <a href="/extra-grand-battle.html">Extra Grand Battle</a> · <a href="/guides/">Guides</a> · <a href="/decklists/op17.html">Leaders</a> · <a href="/eb05-lists.html">EB05 lists</a> · <a href="/eb05-spoilers.html">EB05</a> · <a href="/op18-lists.html">OP18 lists</a> · <a href="/op18-spoilers.html">OP18</a> · <a href="/format.html">Format</a> · <a href="/search.html">Search</a> · <a href="/shop/">Shop</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/disclosure.html">Affiliate disclosure</a> · <a href="/partnerships.html">Partnerships</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/cookies.html">Cookies</a>
     </footer>
   </div>
   <script>

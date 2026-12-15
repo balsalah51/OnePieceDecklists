@@ -7,6 +7,7 @@ import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path("/workspace")
 SITE = "https://onepiecedecklists.com"
@@ -17,7 +18,8 @@ LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
 CSS_VER = "op18-9"
-JS_VER = "op18-5"
+JS_VER = "op18-6"
+TCG_JS_VER = "tcg-aff1"
 DISCORD = "https://discord.gg/adZ2WUQ3D"
 GITHUB = "https://github.com/balsalah51/OnePieceDecklists"
 # Red border on the newest English set's leaders. When OP-19 releases, set
@@ -90,6 +92,12 @@ ADSENSE_HEAD = ADSENSE_META + ADSENSE_SCRIPT
 IMPACT_TOKEN = "d894e1ad-2e6f-4cbf-8534-a2e09fbbf50d"
 IMPACT_META = f"  <meta name='impact-site-verification' value='{IMPACT_TOKEN}'>\n"
 IMPACT_RE = re.compile(r"\s*<meta\s+name=['\"]impact-site-verification['\"][^>]*>\s*", re.I)
+TCGPLAYER_PARTNER = "https://partner.tcgplayer.com/c/7670706/1780961/21018"
+TCGPLAYER_SEARCH = (
+    "https://www.tcgplayer.com/search/one-piece-card-game/product"
+    "?productLineName=one-piece-card-game"
+)
+TCGPLAYER_SEARCH_AFFILIATE = f"{TCGPLAYER_PARTNER}?u={quote(TCGPLAYER_SEARCH, safe='')}"
 ADS_TXT = "google.com, pub-1074015774205047, DIRECT, f08c47fec0942fa0\n"
 
 # Leader id -> nearby constructed pages (same color family, same set, or same character).
@@ -539,8 +547,40 @@ LEGAL_FOOTER_LINKS = (
     '<a href="/about.html" data-google-vignette="false">About</a> · '
     '<a href="/contact.html" data-google-vignette="false">Contact</a> · '
     '<a href="/disclosure.html" data-google-vignette="false">Affiliate disclosure</a> · '
+    '<a href="/partnerships.html" data-google-vignette="false">Partnerships</a> · '
     '<a href="/terms.html" data-google-vignette="false">Terms</a> · '
-    '<a href="/privacy.html" data-google-vignette="false">Privacy</a>'
+    '<a href="/privacy.html" data-google-vignette="false">Privacy</a> · '
+    '<a href="/cookies.html" data-google-vignette="false">Cookies</a>'
+)
+# Impact's partner agreement: disclosures must sit on the page itself, not
+# only behind About / Terms / Legal links. Keep this in the HTML source so
+# crawlers that skip JavaScript still see it — including a sponsored TCGplayer
+# URL, because buy buttons are otherwise injected only by tcgplayer.js.
+AFFILIATE_BANNER_HTML = (
+    '    <p class="affiliate-banner" role="note">'
+    "Some links on this page are <strong>affiliate links</strong>. "
+    "If you buy through them, we may earn a commission. That does not change the price you pay. "
+    f'Shop <a href="{html.escape(TCGPLAYER_SEARCH_AFFILIATE, quote=True)}" '
+    'target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>. '
+    '<a href="/disclosure.html">Affiliate disclosure</a>.'
+    "</p>\n"
+)
+AFFILIATE_BANNER_RE = re.compile(
+    r'[ \t]*<p class="affiliate-banner"[^>]*>.*?</p>\n?',
+    re.S | re.I,
+)
+LEGAL_ITEM_RE = re.compile(
+    r'(?:\s*·\s*)?<a href="/(?:about|contact|disclosure|partnerships|cookies|terms|privacy)\.html"[^>]*>[^<]+</a>',
+    re.I,
+)
+NAV_SHOP_RE = re.compile(r'(<a href="/shop/"[^>]*>Shop</a>)', re.I)
+NAV_ABOUT_RE = re.compile(r'(<a href="/about\.html"[^>]*>About</a>)', re.I)
+NAV_PARTNER_HTML = (
+    '\n            <a href="/partnerships.html" data-google-vignette="false">Partnerships</a>'
+)
+NAV_ABOUT_HTML = (
+    '\n            <a href="/about.html" data-google-vignette="false">About</a>'
+    + NAV_PARTNER_HTML
 )
 FOOTER_LINKS = (
     '      <a href="/tier-list.html" data-google-vignette="false">Tier List</a> · '
@@ -583,6 +623,82 @@ def apply_theme_chrome(text: str) -> str:
     return text
 
 
+def stamp_impact_meta(text: str) -> str:
+    if IMPACT_TOKEN in text:
+        return text
+    if re.search(r"<head[^>]*>", text, re.I):
+        return re.sub(r"<head[^>]*>", lambda m: m.group(0) + "\n" + IMPACT_META.rstrip() + "\n", text, count=1, flags=re.I)
+    return text
+
+
+def stamp_affiliate_banner(text: str) -> str:
+    matches = list(AFFILIATE_BANNER_RE.finditer(text))
+    if matches:
+        first = matches[0]
+        text = text[: first.start()] + AFFILIATE_BANNER_HTML + text[first.end() :]
+        extras = list(AFFILIATE_BANNER_RE.finditer(text))
+        for extra in reversed(extras[1:]):
+            text = text[: extra.start()] + text[extra.end() :]
+        return text
+    if "</header>" not in text:
+        return text
+    return text.replace("</header>", "</header>\n" + AFFILIATE_BANNER_HTML.rstrip() + "\n", 1)
+
+
+def stamp_legal_footer(text: str) -> str:
+    m = re.search(r"(<footer>)(.*?)(</footer>)", text, re.S | re.I)
+    if not m:
+        return text
+    inner = LEGAL_ITEM_RE.sub("", m.group(2))
+    inner = re.sub(r"·\s*·", "·", inner)
+    inner = re.sub(r"(?:\s*·\s*)+$", "", inner.rstrip())
+    disc = re.search(
+        r'(\s*(?:·\s*)?<a href="https://discord\.gg[^"]*"[^>]*>[^<]+</a>)',
+        inner,
+        re.I,
+    )
+    if disc:
+        prefix = inner[: disc.start()].rstrip()
+        discord_html = re.sub(r"^[\s·]+", "", disc.group(1))
+        inner = prefix + " · " + LEGAL_FOOTER_LINKS + " · " + discord_html
+    else:
+        inner = inner.rstrip() + " · " + LEGAL_FOOTER_LINKS + "\n    "
+    return text[: m.start()] + m.group(1) + inner + m.group(3) + text[m.end() :]
+
+
+def stamp_about_nav(text: str) -> str:
+    m = re.search(r'(<nav aria-label="Primary">)(.*?)(</nav>)', text, re.S)
+    if not m:
+        return text
+    nav = m.group(2)
+    if "/about.html" in nav and "/partnerships.html" in nav:
+        return text
+    if "/about.html" in nav and "/partnerships.html" not in nav:
+        nav2, n = NAV_ABOUT_RE.subn(r"\1" + NAV_PARTNER_HTML, nav, count=1)
+        if n:
+            nav = nav2
+    elif NAV_SHOP_RE.search(nav):
+        nav = NAV_SHOP_RE.sub(r"\1" + NAV_ABOUT_HTML, nav, count=1)
+    else:
+        return text
+    return text[: m.start()] + m.group(1) + nav + m.group(3) + text[m.end() :]
+
+
+def stamp_affiliate_chrome(text: str) -> str:
+    """Idempotent HTML-source stamps for Impact crawlers that skip JS."""
+    text = stamp_impact_meta(text)
+    text = stamp_affiliate_banner(text)
+    text = stamp_legal_footer(text)
+    text = stamp_about_nav(text)
+    text = re.sub(r'src="/js/site\.js(?:\?[^"]*)?"', f'src="/js/site.js?v={JS_VER}"', text)
+    text = re.sub(
+        r'(src="/js/tcgplayer(?:-config|-ids|-names)?\.js)\?v=[^"]+"',
+        rf'\1?v={TCG_JS_VER}"',
+        text,
+    )
+    return text
+
+
 def primary_nav_html(*, current: str | None = None, home: bool = False) -> str:
     """Three menus so the bar stays Meta, Sets, and Resources."""
     recent = "#recent" if home else "/recent.html"
@@ -621,6 +737,7 @@ def primary_nav_html(*, current: str | None = None, home: bool = False) -> str:
                 ("/guides/", "Guides", "guides"),
                 ("/shop/", "Shop", "shop"),
                 ("/about.html", "About", "about"),
+                ("/partnerships.html", "Partnerships", "partnerships"),
                 ("/search.html", "Search", "search"),
                 ("https://discord.gg/adZ2WUQ3D", "Discord", "discord"),
             ],
@@ -723,7 +840,7 @@ def policy_page_html(
       </a>
 {THEME_TOGGLE_HTML}{primary_nav_html(current=nav_current)}
     </header>
-    <main class="single">
+{AFFILIATE_BANNER_HTML}    <main class="single">
       <div class="card hero policy">
         <div class="crumb"><a href="/" data-google-vignette="false">Home</a> / {html.escape(crumb)}</div>
 {body}
