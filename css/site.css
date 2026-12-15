@@ -872,6 +872,13 @@ a.shop-card:hover{border-color:rgba(183,28,28,0.28);box-shadow:var(--shadow)}
 .home-about a{color:var(--accent);font-weight:700;text-decoration:none}
 .shop-not-seller{margin:0 0 18px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--accent-bleed);line-height:1.55}
 .shop-not-seller a{color:var(--accent);font-weight:700;text-decoration:none}
+.affiliate-banner{
+  margin:10px 0 16px;padding:10px 14px;border-radius:12px;
+  border:1px solid var(--line);background:var(--accent-bleed);
+  font-size:13px;line-height:1.5;color:var(--text)
+}
+.affiliate-banner a{color:var(--accent);font-weight:700;text-decoration:none}
+.wrap-home > .affiliate-banner{margin:8px 0 12px}
 .site-search{margin:18px 0 8px}
 .site-search-label{display:block;font-weight:800;margin-bottom:8px}
 .site-search-row{display:flex;gap:8px;flex-wrap:wrap}

@@ -1,0 +1,15 @@
+/* TEAM */
+Site: One Piece Decklists
+URL: https://onepiecedecklists.com/
+Contact: https://onepiecedecklists.com/contact.html
+Discord: https://discord.gg/adZ2WUQ3D
+Source: https://github.com/balsalah51/OnePieceDecklists
+
+/* SITE */
+Standards: HTML, CSS, JS
+Language: English
+Doctype: HTML5
+Content: Independent fan site for the Bandai ONE PIECE CARD GAME (OPTCG)
+Not a TCGplayer marketplace seller
+Legal: /about.html /contact.html /disclosure.html /partnerships.html /cookies.html /terms.html /privacy.html
+Affiliate: TCGplayer Mass Entry + Amazon Associates (not a TCGplayer marketplace seller)

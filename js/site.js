@@ -847,6 +847,21 @@
     });
   }
 
+  function ensureAffiliateBanner() {
+    if (document.querySelector(".affiliate-banner")) return;
+    var header = document.querySelector("header");
+    if (!header || !header.parentNode) return;
+    var note = document.createElement("p");
+    note.className = "affiliate-banner";
+    note.setAttribute("role", "note");
+    note.innerHTML =
+      "Some links on this page are <strong>affiliate links</strong>. " +
+      "If you buy through them, we may earn a commission. That does not change the price you pay. " +
+      'Shop <a href="https://partner.tcgplayer.com/c/7670706/1780961/21018?u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fone-piece-card-game%2Fproduct%3FproductLineName%3Done-piece-card-game" target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>. ' +
+      '<a href="/disclosure.html">Affiliate disclosure</a>.';
+    header.parentNode.insertBefore(note, header.nextSibling);
+  }
+
   function ensureLegalFooter() {
     var footer = document.querySelector("footer");
     if (!footer || footer.querySelector('a[href="/about.html"]')) return;
@@ -856,6 +871,7 @@
       '<a href="/about.html" data-google-vignette="false">About</a>' +
       ' · <a href="/contact.html" data-google-vignette="false">Contact</a>' +
       ' · <a href="/disclosure.html" data-google-vignette="false">Affiliate disclosure</a>' +
+      ' · <a href="/partnerships.html" data-google-vignette="false">Partnerships</a>' +
       ' · <a href="/terms.html" data-google-vignette="false">Terms</a> · ';
     var privacy = footer.querySelector('a[href="/privacy.html"]');
     if (privacy && privacy.parentNode === footer) {
@@ -867,14 +883,23 @@
 
   function ensureAboutNav() {
     document.querySelectorAll(".nav-menu").forEach(function (menu) {
-      if (menu.querySelector('a[href="/about.html"]')) return;
       var shop = menu.querySelector('a[href="/shop/"]');
       if (!shop) return;
-      var a = document.createElement("a");
-      a.href = "/about.html";
-      a.setAttribute("data-google-vignette", "false");
-      a.textContent = "About";
-      shop.parentNode.insertBefore(a, shop.nextSibling);
+      if (!menu.querySelector('a[href="/about.html"]')) {
+        var a = document.createElement("a");
+        a.href = "/about.html";
+        a.setAttribute("data-google-vignette", "false");
+        a.textContent = "About";
+        shop.parentNode.insertBefore(a, shop.nextSibling);
+      }
+      if (!menu.querySelector('a[href="/partnerships.html"]')) {
+        var about = menu.querySelector('a[href="/about.html"]') || shop;
+        var p = document.createElement("a");
+        p.href = "/partnerships.html";
+        p.setAttribute("data-google-vignette", "false");
+        p.textContent = "Partnerships";
+        about.parentNode.insertBefore(p, about.nextSibling);
+      }
     });
   }
 
@@ -900,6 +925,7 @@
     initHomeSplash();
     initCardHover();
     bindCardImageFallback();
+    ensureAffiliateBanner();
     ensureLegalFooter();
     ensureAboutNav();
     markVignetteLinks(document);
