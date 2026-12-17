@@ -17,8 +17,8 @@ LOGO_SVG = f"{SITE}/img/opdl-logo.svg"
 LOGO_48 = f"{SITE}/img/opdl-logo-48.png"
 LOGO_192 = f"{SITE}/img/opdl-logo-192.png"
 LOGO_512 = f"{SITE}/img/opdl-logo-512.png"
-CSS_VER = "op18-10"
-JS_VER = "op18-6"
+CSS_VER = "op18-11"
+JS_VER = "op18-7"
 TCG_JS_VER = "tcg-aff1"
 DISCORD = "https://discord.gg/adZ2WUQ3D"
 GITHUB = "https://github.com/balsalah51/OnePieceDecklists"
@@ -559,10 +559,10 @@ LEGAL_FOOTER_LINKS = (
 AFFILIATE_BANNER_HTML = (
     '    <p class="affiliate-banner" role="note">'
     "Some links on this page are <strong>affiliate links</strong>. "
-    "If you buy through them, we may earn a commission. That does not change the price you pay. "
+    "If you buy through them, we may earn a commission, and that does not change the price you pay. "
     f'Shop <a href="{html.escape(TCGPLAYER_SEARCH_AFFILIATE, quote=True)}" '
-    'target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>. '
-    '<a href="/disclosure.html">Affiliate disclosure</a>.'
+    'target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>, '
+    'or read the <a href="/disclosure.html">affiliate disclosure</a>.'
     "</p>\n"
 )
 AFFILIATE_BANNER_RE = re.compile(
@@ -632,17 +632,20 @@ def stamp_impact_meta(text: str) -> str:
 
 
 def stamp_affiliate_banner(text: str) -> str:
-    matches = list(AFFILIATE_BANNER_RE.finditer(text))
-    if matches:
-        first = matches[0]
-        text = text[: first.start()] + AFFILIATE_BANNER_HTML + text[first.end() :]
-        extras = list(AFFILIATE_BANNER_RE.finditer(text))
-        for extra in reversed(extras[1:]):
-            text = text[: extra.start()] + text[extra.end() :]
-        return text
-    if "</header>" not in text:
-        return text
-    return text.replace("</header>", "</header>\n" + AFFILIATE_BANNER_HTML.rstrip() + "\n", 1)
+    text = AFFILIATE_BANNER_RE.sub("", text)
+    text = re.sub(r"(</header>)\n{2,}", r"\1\n", text, count=1, flags=re.I)
+    m = re.search(r"\n[ \t]*<footer\b", text, re.I)
+    if m:
+        return text[: m.start()] + "\n" + AFFILIATE_BANNER_HTML.rstrip() + text[m.start() :]
+    if re.search(r"</main>", text, re.I):
+        return re.sub(
+            r"</main>",
+            lambda mm: mm.group(0) + "\n" + AFFILIATE_BANNER_HTML.rstrip() + "\n",
+            text,
+            count=1,
+            flags=re.I,
+        )
+    return text
 
 
 def stamp_legal_footer(text: str) -> str:
@@ -690,6 +693,7 @@ def stamp_affiliate_chrome(text: str) -> str:
     text = stamp_affiliate_banner(text)
     text = stamp_legal_footer(text)
     text = stamp_about_nav(text)
+    text = re.sub(r'href="/css/site\.css(?:\?[^"]*)?"', f'href="/css/site.css?v={CSS_VER}"', text)
     text = re.sub(r'src="/js/site\.js(?:\?[^"]*)?"', f'src="/js/site.js?v={JS_VER}"', text)
     text = re.sub(
         r'(src="/js/tcgplayer(?:-config|-ids|-names)?\.js)\?v=[^"]+"',
@@ -840,13 +844,13 @@ def policy_page_html(
       </a>
 {THEME_TOGGLE_HTML}{primary_nav_html(current=nav_current)}
     </header>
-{AFFILIATE_BANNER_HTML}    <main class="single">
+    <main class="single">
       <div class="card hero policy">
         <div class="crumb"><a href="/" data-google-vignette="false">Home</a> / {html.escape(crumb)}</div>
 {body}
       </div>
     </main>
-    <footer>
+{AFFILIATE_BANNER_HTML}    <footer>
       © <span id="year"></span> One Piece Decklists - Fan site for the Bandai ONE PIECE CARD GAME (OPTCG). Not affiliated with Bandai or Shueisha.
       {FOOTER_LINKS.strip()}
     </footer>
