@@ -249,7 +249,7 @@ partnerships_body = f"""        <h2>Partnerships</h2>
             <li><a href="/decklists/saint-gunko.html">Saint Gunko lists</a> — Buy list on TCGplayer</li>
             <li><a href="/tier-list.html">Tier list</a></li>
             <li><a href="/newsletter.html">Sunday newsletter</a></li>
-            <li><a href="/disclosure.html">Affiliate disclosure</a> (also printed at the top of every public page)</li>
+            <li><a href="/disclosure.html">Affiliate disclosure</a> (also printed above the footer on every public page)</li>
           </ul>
         </section>
 

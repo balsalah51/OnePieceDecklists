@@ -856,9 +856,14 @@
     note.setAttribute("role", "note");
     note.innerHTML =
       "Some links on this page are <strong>affiliate links</strong>. " +
-      "If you buy through them, we may earn a commission. That does not change the price you pay. " +
-      'Shop <a href="https://partner.tcgplayer.com/c/7670706/1780961/21018?u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fone-piece-card-game%2Fproduct%3FproductLineName%3Done-piece-card-game" target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>. ' +
-      '<a href="/disclosure.html">Affiliate disclosure</a>.';
+      "If you buy through them, we may earn a commission, and that does not change the price you pay. " +
+      'Shop <a href="https://partner.tcgplayer.com/c/7670706/1780961/21018?u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fone-piece-card-game%2Fproduct%3FproductLineName%3Done-piece-card-game" target="_blank" rel="sponsored noopener">One Piece Card Game singles on TCGplayer</a>, ' +
+      'or read the <a href="/disclosure.html">affiliate disclosure</a>.';
+    var footer = document.querySelector("footer");
+    if (footer && footer.parentNode) {
+      footer.parentNode.insertBefore(note, footer);
+      return;
+    }
     header.parentNode.insertBefore(note, header.nextSibling);
   }
 

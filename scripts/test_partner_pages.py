@@ -104,8 +104,12 @@ class PartnerPagesTest(unittest.TestCase):
         self.assertIn("impact-site-verification", once)
         self.assertIn("partner.tcgplayer.com/c/7670706/1780961/21018", once)
         self.assertIn('rel="sponsored noopener"', once)
+        self.assertIn("or read the", once)
         self.assertGreaterEqual(once.count('href="/about.html"'), 2)
         self.assertNotIn("We are a TCGplayer affiliate.", once)
+        self.assertLess(once.lower().find("</header>"), once.find("affiliate-banner"))
+        self.assertLess(once.find("affiliate-banner"), once.lower().find("<footer"))
+        self.assertGreater(once.find("affiliate-banner"), once.lower().find("</main>"))
 
     def test_public_pages_have_source_disclosure(self):
         samples = [
@@ -124,7 +128,10 @@ class PartnerPagesTest(unittest.TestCase):
             self.assertIn("impact-site-verification", text, path.name)
             self.assertIn("partner.tcgplayer.com/c/7670706/1780961/21018", text, path.name)
             self.assertIn('rel="sponsored noopener"', text, path.name)
+            self.assertIn("or read the", text, path.name)
             self.assertNotIn("We are a TCGplayer affiliate.", text)
+            self.assertLess(text.lower().find("</header>"), text.find("affiliate-banner"), path.name)
+            self.assertLess(text.find("affiliate-banner"), text.lower().find("<footer"), path.name)
 
     def test_public_html_source_is_crawler_visible(self):
         skip = {".git", "scripts", "node_modules", "discord-bot", "ballkeep"}
