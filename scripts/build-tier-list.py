@@ -785,8 +785,8 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
                 "Both leaders are banned in constructed, so they sit in an unranked section instead of S through D.",
             ),
             (
-                f"Why do {seo.NEW_SET} leaders have a red border?",
-                f"The red border marks the newest English set. When the next set releases, the highlight moves off {seo.NEW_SET}.",
+                "Why do OP-18 and ST-37/ST-38 leaders have a red border?",
+                "The red border marks the newest English product: OP-18 plus the ST-37 Luffy and ST-38 Crocodile starters. When the next booster releases, that highlight moves.",
             ),
         ]
     )
@@ -823,7 +823,7 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
         <div class="crumb"><a href="/">Home</a> / Tier List</div>
         <h2>OP-18 Meta tier list</h2>
         <p>{html.escape(intro)}</p>
-        <p class="muted">Updated {date.today().isoformat()}. Leader pictures link to the 50-card lists on this site. {html.escape(seo.NEW_SET)} leaders have a red border while they are the new set.</p>
+        <p class="muted">Updated {date.today().isoformat()}. Leader pictures link to the 50-card lists on this site. OP-18, ST-37, and ST-38 leaders have a red border while they are the new English product.</p>
         <div class="tier-board" aria-label="OP-18 leader tier list">
 {board}
         </div>
@@ -848,7 +848,7 @@ def page_html(board: str, table: str, sources_html: str, rows: list[dict], sourc
           </details>
           <details>
             <summary>Why do some leaders have a red border?</summary>
-            <p>Red borders mark leaders from the newest English set ({html.escape(seo.NEW_SET)}). When the next set releases, that highlight moves to the new leaders.</p>
+            <p>Red borders mark leaders from the newest English product (OP-18, ST-37 Luffy, ST-38 Crocodile). When the next booster releases, that highlight moves.</p>
           </details>
         </section>
       </div>

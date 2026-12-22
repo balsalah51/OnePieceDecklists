@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-22",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
@@ -23,7 +23,7 @@
       "recent_lists": 76,
       "recent_wins": 2,
       "recent_top8": 21,
-      "community": 77,
+      "community": 89,
       "best": 1
     },
     {
@@ -39,14 +39,14 @@
       "votes": {
         "S+": 1
       },
-      "lists": 55,
+      "lists": 61,
       "wins": 4,
       "top8": 13,
       "top4": 6,
-      "recent_lists": 55,
+      "recent_lists": 61,
       "recent_wins": 4,
       "recent_top8": 13,
-      "community": 36,
+      "community": 38,
       "best": 1
     },
     {
@@ -64,14 +64,14 @@
         "A": 3,
         "S+": 1
       },
-      "lists": 638,
+      "lists": 650,
       "wins": 19,
-      "top8": 133,
-      "top4": 70,
-      "recent_lists": 146,
+      "top8": 134,
+      "top4": 71,
+      "recent_lists": 158,
       "recent_wins": 4,
-      "recent_top8": 30,
-      "community": 187,
+      "recent_top8": 31,
+      "community": 195,
       "best": 1
     },
     {
@@ -87,14 +87,14 @@
       "votes": {
         "S": 1
       },
-      "lists": 61,
+      "lists": 65,
       "wins": 3,
       "top8": 13,
       "top4": 10,
-      "recent_lists": 45,
+      "recent_lists": 49,
       "recent_wins": 3,
       "recent_top8": 10,
-      "community": 25,
+      "community": 30,
       "best": 1
     },
     {
@@ -113,14 +113,14 @@
         "A": 2,
         "B": 1
       },
-      "lists": 326,
+      "lists": 332,
       "wins": 4,
       "top8": 47,
       "top4": 25,
-      "recent_lists": 18,
+      "recent_lists": 24,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 109,
+      "community": 111,
       "best": 1
     },
     {
@@ -131,21 +131,21 @@
       "color": "color-purple",
       "color_label": "Purple",
       "tier": "A",
-      "score": 27.1,
+      "score": 28.98,
       "sources": 12,
       "votes": {
-        "A": 6,
-        "B": 3,
+        "A": 7,
+        "B": 2,
         "S": 3
       },
-      "lists": 340,
+      "lists": 342,
       "wins": 17,
-      "top8": 186,
+      "top8": 187,
       "top4": 88,
-      "recent_lists": 18,
+      "recent_lists": 20,
       "recent_wins": 0,
-      "recent_top8": 7,
-      "community": 190,
+      "recent_top8": 8,
+      "community": 196,
       "best": 1
     },
     {
@@ -236,15 +236,15 @@
       "votes": {
         "A": 1
       },
-      "lists": 64,
-      "wins": 0,
-      "top8": 17,
-      "top4": 7,
-      "recent_lists": 35,
-      "recent_wins": 0,
-      "recent_top8": 10,
-      "community": 38,
-      "best": 2
+      "lists": 68,
+      "wins": 1,
+      "top8": 19,
+      "top4": 9,
+      "recent_lists": 39,
+      "recent_wins": 1,
+      "recent_top8": 12,
+      "community": 45,
+      "best": 1
     },
     {
       "id": "OP09-081",
@@ -259,14 +259,14 @@
       "votes": {
         "A": 1
       },
-      "lists": 15,
+      "lists": 16,
       "wins": 1,
       "top8": 4,
       "top4": 3,
-      "recent_lists": 15,
+      "recent_lists": 16,
       "recent_wins": 1,
       "recent_top8": 4,
-      "community": 13,
+      "community": 15,
       "best": 1
     },
     {
@@ -334,14 +334,14 @@
         "B": 4,
         "A": 1
       },
-      "lists": 125,
+      "lists": 127,
       "wins": 5,
       "top8": 43,
       "top4": 25,
-      "recent_lists": 20,
+      "recent_lists": 22,
       "recent_wins": 0,
       "recent_top8": 6,
-      "community": 49,
+      "community": 50,
       "best": 1
     },
     {
@@ -436,14 +436,14 @@
         "S": 1,
         "A": 2
       },
-      "lists": 261,
+      "lists": 266,
       "wins": 13,
-      "top8": 58,
-      "top4": 34,
-      "recent_lists": 16,
+      "top8": 59,
+      "top4": 35,
+      "recent_lists": 21,
       "recent_wins": 3,
-      "recent_top8": 3,
-      "community": 69,
+      "recent_top8": 4,
+      "community": 71,
       "best": 1
     },
     {
@@ -508,14 +508,14 @@
       "votes": {
         "B": 1
       },
-      "lists": 19,
+      "lists": 25,
       "wins": 0,
       "top8": 3,
       "top4": 1,
-      "recent_lists": 19,
+      "recent_lists": 25,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 13,
+      "community": 16,
       "best": 2
     },
     {
@@ -539,7 +539,7 @@
       "recent_lists": 26,
       "recent_wins": 0,
       "recent_top8": 5,
-      "community": 47,
+      "community": 48,
       "best": 1
     },
     {
@@ -588,7 +588,7 @@
       "recent_lists": 25,
       "recent_wins": 1,
       "recent_top8": 6,
-      "community": 29,
+      "community": 31,
       "best": 1
     },
     {
@@ -631,11 +631,11 @@
         "D": 1,
         "B": 1
       },
-      "lists": 43,
+      "lists": 44,
       "wins": 0,
       "top8": 8,
       "top4": 3,
-      "recent_lists": 4,
+      "recent_lists": 5,
       "recent_wins": 0,
       "recent_top8": 0,
       "community": 14,
@@ -692,6 +692,29 @@
       "best": 1
     },
     {
+      "id": "OP14-001",
+      "name": "Trafalgar Law",
+      "href": "/decklists/trafalgar-law-op14-001.html",
+      "image": "/img/cards/OP14/OP14-001.webp",
+      "color": "color-red",
+      "color_label": "Red",
+      "tier": "C",
+      "score": 1.25,
+      "sources": 1,
+      "votes": {
+        "C": 1
+      },
+      "lists": 15,
+      "wins": 0,
+      "top8": 2,
+      "top4": 1,
+      "recent_lists": 15,
+      "recent_wins": 0,
+      "recent_top8": 2,
+      "community": 23,
+      "best": 3
+    },
+    {
       "id": "OP01-002",
       "name": "Trafalgar Law",
       "href": "/decklists/trafalgar-law-op01-002.html",
@@ -727,38 +750,15 @@
       "votes": {
         "C": 1
       },
-      "lists": 34,
+      "lists": 35,
       "wins": 2,
       "top8": 9,
       "top4": 3,
-      "recent_lists": 5,
+      "recent_lists": 6,
       "recent_wins": 0,
       "recent_top8": 2,
       "community": 4,
       "best": 1
-    },
-    {
-      "id": "OP18-041",
-      "name": "Ms. All Sunday",
-      "href": "/decklists/ms-all-sunday.html",
-      "image": "/img/cards/OP18/OP18-041.webp",
-      "color": "color-blue",
-      "color_label": "Blue",
-      "tier": "C",
-      "score": 1.25,
-      "sources": 1,
-      "votes": {
-        "C": 1
-      },
-      "lists": 13,
-      "wins": 0,
-      "top8": 1,
-      "top4": 1,
-      "recent_lists": 13,
-      "recent_wins": 0,
-      "recent_top8": 1,
-      "community": 2,
-      "best": 4
     },
     {
       "id": "OP18-021",
@@ -773,23 +773,46 @@
       "votes": {
         "C": 1
       },
-      "lists": 12,
+      "lists": 21,
       "wins": 0,
       "top8": 1,
       "top4": 1,
-      "recent_lists": 12,
+      "recent_lists": 21,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 48,
+      "community": 58,
       "best": 2
     },
     {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
-      "href": "/decklists/trafalgar-law-op14-001.html",
-      "image": "/img/cards/OP14/OP14-001.webp",
-      "color": "color-red",
-      "color_label": "Red",
+      "id": "OP18-041",
+      "name": "Ms. All Sunday",
+      "href": "/decklists/ms-all-sunday.html",
+      "image": "/img/cards/OP18/OP18-041.webp",
+      "color": "color-blue",
+      "color_label": "Blue",
+      "tier": "C",
+      "score": 1.25,
+      "sources": 1,
+      "votes": {
+        "C": 1
+      },
+      "lists": 14,
+      "wins": 0,
+      "top8": 1,
+      "top4": 1,
+      "recent_lists": 14,
+      "recent_wins": 0,
+      "recent_top8": 1,
+      "community": 2,
+      "best": 4
+    },
+    {
+      "id": "ST38-001",
+      "name": "ST38 Crocodile",
+      "href": "/decklists/st38-crocodile.html",
+      "image": "/img/cards/ST38/ST38-001.webp",
+      "color": "color-blue-black",
+      "color_label": "Blue/Black",
       "tier": "C",
       "score": 1.25,
       "sources": 1,
@@ -799,12 +822,12 @@
       "lists": 11,
       "wins": 0,
       "top8": 1,
-      "top4": 1,
+      "top4": 0,
       "recent_lists": 11,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 20,
-      "best": 3
+      "community": 5,
+      "best": 7
     },
     {
       "id": "OP18-022",
@@ -819,11 +842,11 @@
       "votes": {
         "C": 1
       },
-      "lists": 11,
+      "lists": 12,
       "wins": 0,
       "top8": 0,
       "top4": 0,
-      "recent_lists": 11,
+      "recent_lists": 12,
       "recent_wins": 0,
       "recent_top8": 0,
       "community": 0,
@@ -872,7 +895,7 @@
       "recent_lists": 7,
       "recent_wins": 0,
       "recent_top8": 0,
-      "community": 2,
+      "community": 3,
       "best": 21
     },
     {
@@ -899,6 +922,29 @@
       "best": 2
     },
     {
+      "id": "ST29-001",
+      "name": "Monkey.D.Luffy",
+      "href": "/decklists/monkey-d-luffy-st29-001.html",
+      "image": "/img/cards/ST29/ST29-001.webp",
+      "color": "color-yellow",
+      "color_label": "Yellow",
+      "tier": "C",
+      "score": 1.25,
+      "sources": 1,
+      "votes": {
+        "C": 1
+      },
+      "lists": 4,
+      "wins": 0,
+      "top8": 0,
+      "top4": 0,
+      "recent_lists": 4,
+      "recent_wins": 0,
+      "recent_top8": 0,
+      "community": 0,
+      "best": 25
+    },
+    {
       "id": "P-117",
       "name": "Nami",
       "href": "/decklists/nami-p-117.html",
@@ -920,6 +966,31 @@
       "recent_top8": 0,
       "community": 0,
       "best": 20
+    },
+    {
+      "id": "OP13-002",
+      "name": "OP13 Ace",
+      "href": "/decklists/op13-ace.html",
+      "image": "/img/cards/OP13/OP13-002.webp",
+      "color": "color-red-blue",
+      "color_label": "Red/Blue",
+      "tier": "D",
+      "score": 2.28,
+      "sources": 4,
+      "votes": {
+        "D": 2,
+        "A": 1,
+        "C": 1
+      },
+      "lists": 70,
+      "wins": 9,
+      "top8": 50,
+      "top4": 35,
+      "recent_lists": 1,
+      "recent_wins": 0,
+      "recent_top8": 0,
+      "community": 17,
+      "best": 1
     },
     {
       "id": "OP15-002",
@@ -946,28 +1017,27 @@
       "best": 1
     },
     {
-      "id": "OP13-002",
-      "name": "OP13 Ace",
-      "href": "/decklists/op13-ace.html",
-      "image": "/img/cards/OP13/OP13-002.webp",
-      "color": "color-red-blue",
-      "color_label": "Red/Blue",
+      "id": "OP13-079",
+      "name": "Imu",
+      "href": "/decklists/imu.html",
+      "image": "/img/cards/OP13/OP13-079.webp",
+      "color": "color-black",
+      "color_label": "Black",
       "tier": "D",
-      "score": 1.78,
-      "sources": 3,
+      "score": 1.73,
+      "sources": 2,
       "votes": {
         "D": 1,
-        "A": 1,
         "C": 1
       },
-      "lists": 69,
-      "wins": 9,
-      "top8": 50,
-      "top4": 35,
-      "recent_lists": 0,
+      "lists": 205,
+      "wins": 24,
+      "top8": 171,
+      "top4": 102,
+      "recent_lists": 3,
       "recent_wins": 0,
       "recent_top8": 0,
-      "community": 17,
+      "community": 27,
       "best": 1
     },
     {
@@ -1019,29 +1089,6 @@
       "best": 1
     },
     {
-      "id": "OP13-079",
-      "name": "Imu",
-      "href": "/decklists/imu.html",
-      "image": "/img/cards/OP13/OP13-079.webp",
-      "color": "color-black",
-      "color_label": "Black",
-      "tier": "D",
-      "score": 0.98,
-      "sources": 2,
-      "votes": {
-        "D": 2
-      },
-      "lists": 204,
-      "wins": 24,
-      "top8": 171,
-      "top4": 102,
-      "recent_lists": 2,
-      "recent_wins": 0,
-      "recent_top8": 0,
-      "community": 27,
-      "best": 1
-    },
-    {
       "id": "OP12-020",
       "name": "Roronoa Zoro",
       "href": "/decklists/zoro.html",
@@ -1065,6 +1112,29 @@
       "best": 6
     },
     {
+      "id": "ST37-001",
+      "name": "ST37 Luffy",
+      "href": "/decklists/st37-luffy.html",
+      "image": "/img/cards/ST37/ST37-001.webp",
+      "color": "color-red-blue",
+      "color_label": "Red/Blue",
+      "tier": "D",
+      "score": 0.5,
+      "sources": 1,
+      "votes": {
+        "D": 1
+      },
+      "lists": 1,
+      "wins": 0,
+      "top8": 0,
+      "top4": 0,
+      "recent_lists": 1,
+      "recent_wins": 0,
+      "recent_top8": 0,
+      "community": 0,
+      "best": 45
+    },
+    {
       "id": "OP13-001",
       "name": "RG Luffy",
       "href": "/decklists/rg-luffy.html",
@@ -1075,14 +1145,14 @@
       "score": 0.0,
       "sources": 0,
       "votes": {},
-      "lists": 392,
+      "lists": 393,
       "wins": 26,
       "top8": 174,
       "top4": 98,
-      "recent_lists": 104,
+      "recent_lists": 105,
       "recent_wins": 4,
       "recent_top8": 32,
-      "community": 194,
+      "community": 197,
       "best": 1
     },
     {
@@ -1549,8 +1619,9 @@
         "OP17-079": "C",
         "OP11-041": "A",
         "OP16-001": "C",
-        "OP15-058": "B",
-        "OP13-079": "D",
+        "OP15-058": "A",
+        "OP13-079": "C",
+        "OP13-002": "D",
         "OP16-022": "C",
         "OP16-080": "C",
         "OP12-061": "B",
@@ -1592,7 +1663,9 @@
         "OP18-022": "C",
         "OP18-041": "C",
         "OP18-060": "S+",
-        "OP18-079": "B"
+        "OP18-079": "B",
+        "ST37-001": "D",
+        "ST38-001": "C"
       }
     }
   ]

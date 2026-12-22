@@ -289,6 +289,16 @@ TAKES = {
         "ST30 Luffy & Ace is red/green Whitebeard rush. "
         "Hosted lists keep the starter Ace package and splash OP17 Shanks and Newgate cards."
     ),
+    "ST37-001": (
+        "ST37 Luffy is red/blue Alabasta Straw Hat Luffy from The Desert Princess and the Pirates. "
+        "The leader locks the deck to Alabasta-type cards, draws 2 on attack, then trashes down to 7. "
+        "Not OP18 green Luffy and not red/blue OP13 Ace."
+    ),
+    "ST38-001": (
+        "ST38 Crocodile is blue/black Mr.0 from Baroque Works. "
+        "Trash 1 to draw on attack, then K.O. a 3-cost or higher Baroque Works character to draw and fire On K.O. lines. "
+        "Not black OP14-079 Crocodile. Hosted lists splash OP14 Baroque Works and OP18 blue cards."
+    ),
     "OP13-100": (
         "Yellow OP13 Jewelry Bonney is the 5-life Trigger Bonney - not red/yellow EB04 Bonney. "
         "Once per turn when you play a Trigger character, give 2 rested DON!! to your leader or a character. "

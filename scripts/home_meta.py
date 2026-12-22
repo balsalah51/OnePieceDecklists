@@ -679,7 +679,7 @@ def home_tier_html(letters: tuple[str, ...] = HOME_TIER_LETTERS) -> str:
             <h3>Tier list</h3>
             <a href="/tier-list.html">Full board →</a>
           </div>
-          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through C on this page; banned leaders sit unranked. {html.escape(seo.NEW_SET)} leaders have a red border. D on the full board.</p>
+          <p class="muted home-recent-lede">Rebuilt from hosted lists dated 2026-11-08 onward, plus public meta pages. S+ through C on this page; banned leaders sit unranked. OP-18, ST-37, and ST-38 leaders have a red border. D on the full board.</p>
           <div class="tier-board" aria-label="Current format tier list">
 {chr(10).join(chunks)}
           </div>

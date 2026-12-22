@@ -77,6 +77,9 @@ LEADERS = [
     ("Sanji", "/decklists/sanji.html", "OP12 Blue/Purple Sanji"),
     ("Luffy & Ace", "/decklists/luffy-ace.html", "ST30 Red/Green Luffy & Ace"),
     ("Yellow Bonney", "/decklists/yellow-bonney.html", "OP13 Yellow Jewelry Bonney"),
+    ("Crocodile", "/decklists/crocodile.html", "OP14 Black Baroque Works Crocodile"),
+    ("ST37 Luffy", "/decklists/st37-luffy.html", "ST37 Red/Blue Alabasta Luffy"),
+    ("ST38 Crocodile", "/decklists/st38-crocodile.html", "ST38 Blue/Black Mr.0 Crocodile"),
 ]
 
 
@@ -508,7 +511,7 @@ CHARACTERS = [
     ("Marshall D. Teach", "marshall-d-teach", "Blackbeard. Black/Yellow OP16 Marshall D. Teach is the constructed leader on this site.", [15]),
     ("Blackbeard", "blackbeard", "Same person as Marshall D. Teach. Open the OP16 Blackbeard leader page for 50-card lists.", [15]),
     ("Buggy", "buggy", "Warlord and Emperor. Blue OP16 Buggy is the constructed Impel Down leader.", [21, 14]),
-    ("Crocodile", "crocodile", "Former Warlord. No Crocodile leader page yet; the OP17 decklist hub is the start.", [2, 5]),
+    ("Crocodile", "crocodile", "Former Warlord. Blue/Black ST-38 Mr.0 is the new starter leader; black OP14 Crocodile is the older Baroque Works page.", [54, 52]),
     ("Donquixote Doflamingo", "donquixote-doflamingo", "Heavenly Demon. Purple OP14 Doffy is the constructed leader; not blue OP01-060 Doffy.", [20, 16]),
     ("Boa Hancock", "boa-hancock", "Empress of Amazon Lily. Hancock searches can start at the OP17 hub.", [5, 4]),
     ("Gecko Moria", "gecko-moria", "Former Warlord. Use the OPTCG hub while looking for a matching leader.", [8]),

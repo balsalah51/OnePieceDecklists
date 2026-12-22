@@ -1821,6 +1821,16 @@ HUB_INTRO = {
         "Opponent characters cannot be removed by your effects. "
         "K.O. a Baroque Works character to give an opposing character −10 cost."
     ),
+    "ST37-001": (
+        "Red/Blue ST-37 Monkey D. Luffy. Alabasta / Straw Hat Crew. "
+        "The deck can only include Alabasta-type cards. Draw 2 on attack, then trash down to 7 at end of turn. "
+        "Not OP18 green Luffy and not red/blue OP13 Ace."
+    ),
+    "ST38-001": (
+        "Blue/Black ST-38 Mr.0 (Crocodile). Baroque Works. "
+        "Trash 1 to draw on attack, then K.O. a 3-cost or higher Baroque Works body to draw. "
+        "Not black OP14-079 Crocodile."
+    ),
 }
 
 

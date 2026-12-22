@@ -16,12 +16,4 @@ Disallow: /data/
 Disallow: /discord-bot/
 Disallow: /.github/
 
-User-agent: Googlebot-Image
-Allow: /favicon.ico
-Allow: /img/
-Allow: /
-
-User-agent: Mediapartners-Google
-Allow: /
-
 Sitemap: https://onepiecedecklists.com/sitemap.xml
