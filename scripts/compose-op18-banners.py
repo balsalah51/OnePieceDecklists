@@ -63,6 +63,8 @@ FACE_BOX = {
     "OP15-058": (0.08, 0.04, 0.92, 0.38),
     "EB05-010": (0.08, 0.04, 0.90, 0.38),
     "OP09-042": (0.08, 0.04, 0.90, 0.38),
+    "ST37-001": (0.10, 0.04, 0.92, 0.38),
+    "ST38-001": (0.08, 0.04, 0.90, 0.38),
 }
 
 
@@ -148,10 +150,10 @@ def meta_banner(dest: Path) -> None:
     img = canvas()
     faces = [
         ("OP18-060", (720, 40, 560, 780)),
-        ("OP18-119", (1180, 80, 420, 600)),
+        ("ST38-001", (1180, 80, 420, 600)),
         ("OP17-039", (1480, 420, 380, 540)),
         ("OP18-021", (80, 280, 340, 500)),
-        ("EB05-010", (360, 520, 300, 440)),
+        ("ST37-001", (360, 520, 300, 440)),
         ("OP09-042", (90, 720, 240, 320)),
         ("OP18-079", (1280, 700, 280, 340)),
         ("OP18-001", (560, 760, 220, 280)),
@@ -162,7 +164,7 @@ def meta_banner(dest: Path) -> None:
     od = ImageDraw.Draw(overlay)
     od.rectangle((0, 0, 640, H), fill=(12, 6, 14, 110))
     img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
-    label(ImageDraw.Draw(img), "OP-18 META", "One Piece Decklists")
+    label(ImageDraw.Draw(img), "OP-18 · ST-38 CROC", "One Piece Decklists")
     save(img, dest)
 
 
@@ -181,9 +183,9 @@ def gunko_banner(dest: Path) -> None:
 def main() -> None:
     meta_banner(OUT["meta"])
     gunko_banner(OUT["gunko"])
-    portrait_banner("OP18-022", "OP-18 LUFFY", "Green Straw Hat", OUT["luffy"])
+    portrait_banner("ST37-001", "ST-37 LUFFY", "Alabasta Straw Hat", OUT["luffy"])
     portrait_banner("OP17-039", "S TIER", "Rocks D. Xebec", OUT["rocks"])
-    portrait_banner("OP15-058", "P ENEL", "Sky Island God", OUT["enel"])
+    portrait_banner("ST38-001", "ST-38 CROC", "Baroque Works", OUT["enel"])
     portrait_banner("OP18-021", "OP-18 FRANKY", "Iron Pirate", OUT["kaido"])
     portrait_banner("OP18-079", "OP-18 SPANDAM", "CP9 Chief", OUT["hancock"])
 

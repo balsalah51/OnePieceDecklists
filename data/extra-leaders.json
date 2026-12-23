@@ -223,5 +223,35 @@
     "nav_op17": false,
     "pool_heading": "Card pictures",
     "pool_note": "English names and art from Limitless"
+  },
+  {
+    "id": "ST37-001",
+    "key": "st37-luffy",
+    "page": "decklists/st37-luffy.html",
+    "dir": "decklists/st37-luffy",
+    "name": "ST37 Luffy",
+    "color": "color-red-blue",
+    "crumb": [
+      "/st37-st38-lists.html",
+      "ST37/ST38 lists"
+    ],
+    "nav_op17": false,
+    "pool_heading": "Card pictures",
+    "pool_note": "English names and art from Limitless"
+  },
+  {
+    "id": "ST38-001",
+    "key": "st38-crocodile",
+    "page": "decklists/st38-crocodile.html",
+    "dir": "decklists/st38-crocodile",
+    "name": "ST38 Crocodile",
+    "color": "color-blue-black",
+    "crumb": [
+      "/st37-st38-lists.html",
+      "ST37/ST38 lists"
+    ],
+    "nav_op17": false,
+    "pool_heading": "Card pictures",
+    "pool_note": "English names and art from Limitless"
   }
 ]

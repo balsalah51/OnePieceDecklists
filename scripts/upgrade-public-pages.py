@@ -499,9 +499,9 @@ def render_home_body(data: dict | None = None) -> str:
     featured_block = home_meta.featured_html(data.get("featured") or [])
     notes_block = home_notes_html(data)
     gunko = gen.card_image_url("OP18-060")
-    luffy18 = gen.card_image_url("OP18-022")
+    st37 = gen.card_image_url("ST37-001")
     rocks = gen.card_image_url("OP17-039")
-    enel = gen.card_image_url("OP15-058")
+    st38 = gen.card_image_url("ST38-001")
     franky = gen.card_image_url("OP18-021")
     spandam = gen.card_image_url("OP18-079")
     recent = data["recent_home"]
@@ -515,18 +515,18 @@ def render_home_body(data: dict | None = None) -> str:
         <section class="home-splash" id="home-splash" aria-label="One Piece Decklists banners" style="--splash-i:0">
           <div class="home-splash-viewport">
             <div class="home-splash-track">
-              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=dec10g" alt="One Piece Decklists with Saint Gunko, Saint Shamrock, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-gunko.jpg?v=dec10h" alt="One Piece Decklists with Saint Gunko and Saint Shamrock" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=dec10g" alt="One Piece Decklists with OP18 Luffy" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=dec10g" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=dec10g" alt="One Piece Decklists with Enel" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=dec10g" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
-              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=dec10g" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-meta.jpg?v=dec22st" alt="One Piece Decklists with Saint Gunko, ST-38 Crocodile, and OP-18 leaders" width="1920" height="1080" fetchpriority="high" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-gunko.jpg?v=dec22st" alt="One Piece Decklists with Saint Gunko and Saint Shamrock" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-luffy.jpg?v=dec22st" alt="One Piece Decklists with ST-37 Luffy" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-rocks.jpg?v=dec22st" alt="One Piece Decklists with Rocks D. Xebec" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-enel.jpg?v=dec22st" alt="One Piece Decklists with ST-38 Crocodile" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-kaido.jpg?v=dec22st" alt="One Piece Decklists with Franky" width="1920" height="1080" decoding="async" />
+              <img class="home-splash-bg" src="/img/home-banner-hancock.jpg?v=dec22st" alt="One Piece Decklists with Spandam" width="1920" height="1080" decoding="async" />
             </div>
             <div class="home-splash-copy">
-              <p class="home-splash-kicker">OP-18 Meta</p>
+              <p class="home-splash-kicker">OP-18 · ST-38 Croc</p>
               <p class="home-splash-title">One Piece Decklists</p>
-              <p class="home-splash-lede">Independent OPTCG fan site. Tournament lists, tier list, and TCGplayer buy links for The Dominance of God.</p>
+              <p class="home-splash-lede">Independent OPTCG fan site. Tournament lists, tier list, and TCGplayer buy links for The Dominance of God plus ST-37 Luffy and ST-38 Crocodile.</p>
             </div>
           </div>
           <div class="home-splash-fade" aria-hidden="true"></div>
@@ -555,9 +555,9 @@ def render_home_body(data: dict | None = None) -> str:
           var faces=[
             {{name:"Saint Gunko",href:"/decklists/saint-gunko.html",img:"{gunko}"}},
             {{name:"Saint Gunko",href:"/decklists/saint-gunko/gunko.html",img:"{gunko}"}},
-            {{name:"OP18 Luffy",href:"/decklists/op18-luffy.html",img:"{luffy18}"}},
+            {{name:"ST37 Luffy",href:"/decklists/st37-luffy.html",img:"{st37}"}},
             {{name:"Rocks D. Xebec",href:"/decklists/op17/rocks-d-xebec.html",img:"{rocks}"}},
-            {{name:"Enel",href:"/decklists/enel.html",img:"{enel}"}},
+            {{name:"ST38 Crocodile",href:"/decklists/st38-crocodile.html",img:"{st38}"}},
             {{name:"Franky",href:"/decklists/franky-op18.html",img:"{franky}"}},
             {{name:"Spandam",href:"/decklists/spandam.html",img:"{spandam}"}}
           ];

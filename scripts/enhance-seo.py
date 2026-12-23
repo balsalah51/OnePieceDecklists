@@ -73,6 +73,7 @@ CORE_RELS = {
     "tier-list.html",
     "decklists/op17.html",
     "newsletter.html",
+    "st37-st38-lists.html",
 }
 
 

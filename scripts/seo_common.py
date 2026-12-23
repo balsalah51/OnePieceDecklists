@@ -25,6 +25,7 @@ GITHUB = "https://github.com/balsalah51/OnePieceDecklists"
 # Red border on the newest English set's leaders. When OP-19 releases, set
 # this to "OP19" so OP-18 leaders lose the highlight and OP-19 gains it.
 NEW_SET = "OP18"
+NEW_SET_PREFIXES = ("OP18", "ST37", "ST38")
 BRAND_LOGO_HTML = (
     '<img class="logo" src="/img/opdl-avatar.png" width="56" height="56" alt="One Piece Decklists" />'
 )
@@ -37,10 +38,12 @@ THEME_BOOT_SCRIPT = (
     "  </script>\n"
 )
 def is_new_set_leader(cid: str) -> bool:
-    prefix = (NEW_SET or "").strip().upper()
-    if not prefix:
-        return False
-    return (cid or "").upper().startswith(prefix + "-")
+    cid = (cid or "").upper()
+    prefixes = [p.strip().upper() for p in NEW_SET_PREFIXES if p and str(p).strip()]
+    if not prefixes:
+        prefix = (NEW_SET or "").strip().upper()
+        prefixes = [prefix] if prefix else []
+    return any(cid.startswith(prefix + "-") for prefix in prefixes)
 
 
 def new_set_class(cid: str) -> str:
@@ -155,6 +158,9 @@ RELATED_LEADERS: dict[str, list[str]] = {
     "OP12-041": ["OP14-040", "OP11-040", "OP17-079"],
     "OP12-020": ["OP14-020", "OP13-004", "OP17-079"],
     "ST30-001": ["OP16-001", "OP13-002", "OP17-001"],
+    "ST37-001": ["OP18-022", "OP13-002", "ST38-001"],
+    "ST38-001": ["OP14-079", "OP18-041", "ST37-001"],
+    "OP14-079": ["ST38-001", "OP18-041", "OP09-042"],
 }
 
 LEADER_GUIDE: dict[str, str] = {
@@ -206,9 +212,12 @@ LEADER_GUIDE: dict[str, str] = {
     "op06-yamato": "yamato",
     "st14-luffy": "monkey-d-luffy",
     "eb02-luffy": "monkey-d-luffy",
+    "st37-luffy": "monkey-d-luffy",
     "jinbe": "jinbe",
     "sanji": "sanji",
     "zoro": "roronoa-zoro",
+    "st38-crocodile": "crocodile",
+    "crocodile": "crocodile",
 }
 
 SHOP_PAGES = [
@@ -592,6 +601,7 @@ FOOTER_LINKS = (
     '<a href="/eb05-spoilers.html" data-google-vignette="false">EB05</a> · '
     '<a href="/op18-lists.html" data-google-vignette="false">OP18 lists</a> · '
     '<a href="/op18-spoilers.html" data-google-vignette="false">OP18</a> · '
+    '<a href="/st37-st38-lists.html" data-google-vignette="false">ST37/ST38 lists</a> · '
     '<a href="/format.html" data-google-vignette="false">Format</a> · '
     '<a href="/search.html" data-google-vignette="false">Search</a> · '
     '<a href="/shop/" data-google-vignette="false">Shop</a> · '
@@ -730,6 +740,7 @@ def primary_nav_html(*, current: str | None = None, home: bool = False) -> str:
                 ("/eb05-spoilers.html", "EB05 spoilers", "eb05"),
                 ("/op18-lists.html", "OP18 lists", "op18-lists"),
                 ("/op18-spoilers.html", "OP18 spoilers", "op18"),
+                ("/st37-st38-lists.html", "ST37/ST38 lists", "st-lists"),
             ],
         ),
         (

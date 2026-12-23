@@ -61,6 +61,8 @@ OPDL_SLUGS = {
     "OP13-100": "jewelry-bonney-op13-100",
     "EB04-001": "jewelry-bonney-eb04-001",
     "OP18-060": "saint-gunko-op18-060",
+    "ST37-001": "monkey-d-luffy-st37-001",
+    "ST38-001": "mr-0-crocodile-st38-001",
 }
 YOUTUBE_ID_RE = re.compile(r"(?:youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{8,})", re.I)
 DECK_HREF_RE = re.compile(r'href="(https?://onepiecedb\.io/[^"]+)"')
@@ -162,6 +164,10 @@ YOUTUBE_QUERIES = [
     "OP18 Ms All Sunday OP18-041 decklist youtube",
     "OP18 Luffy OP18-022 decklist youtube",
     "OP18 The Dominance of God decklist youtube",
+    "ST38 Crocodile Mr.0 decklist youtube",
+    "ST38-001 Crocodile decklist youtube",
+    "ST37 Luffy Alabasta decklist youtube",
+    "ST37-001 Monkey D Luffy decklist youtube",
 ]
 OP18_YOUTUBE_QUERIES = [q for q in YOUTUBE_QUERIES if "OP18" in q]
 

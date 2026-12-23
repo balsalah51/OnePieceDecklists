@@ -2017,6 +2017,78 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm3ca580036js084ke6ovg3",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-5th-julienkhn-ppg-events-monroeville-regionals",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-julienkhn-ppg-events-monroeville-regionals.html",
+      "title": "Julienkhn - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/2de2e0e5-eb3c-4be7-b33c-b597eb1938c0",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-9th-tk-cbp-ppg-events-monroeville-regionals",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-9th-tk-cbp-ppg-events-monroeville-regionals.html",
+      "title": "TK [CBP] - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/f51f53f7-1ee0-4724-bb7c-d80a06e5d0f1",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-3rd-carlo-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-3rd-carlo-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "Carlo - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/2ff11ce7-2489-48eb-a037-bd40194811b4",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-5th-agentx-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-agentx-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "AgentX - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/a650563c-512a-4fdb-a0c3-3b7d25718f3d",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex.html",
+      "title": "羅聖勛 - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/e347de45-2cf9-4421-843b-e8e3b479e7bb",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-2nd-johnson-bandai-card-games-fest-26-27-in-taiwan-championshi",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-2nd-johnson-bandai-card-games-fest-26-27-in-taiwan-championshi.html",
+      "title": "張博鈞Johnson - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/9b09e96b-3508-4727-8ca1-7704f2e4d19d",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-5th-sgf-mathew-december-championship-26-27-offline-regionals-s",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-5th-sgf-mathew-december-championship-26-27-offline-regionals-s.html",
+      "title": "SGF Mathew - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/9e80e53a-9714-40b5-802c-a053aa8088cf",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-8th-mikehendrix123-chinoizecup-150",
+      "href": "/decklists/op17/rocks-d-xebec/optcggg-8th-mikehendrix123-chinoizecup-150.html",
+      "title": "mikehendrix123 - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/a6510b66-0ff6-4a36-9f95-47cc36281804",
+      "kind": "web",
+      "date": "2026-12-16"
     }
   ],
   "OP17-058": [
@@ -5182,6 +5254,33 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm4ogjf0039jq07w6zqi3m5",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-4th-zockerdima-chinoizecup-149",
+      "href": "/decklists/rg-luffy/optcggg-4th-zockerdima-chinoizecup-149.html",
+      "title": "zockerdima - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/173573c2-0de8-4c72-acb6-831c0f351a24",
+      "kind": "web",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "optcggg-9th-gts-ppg-events-monroeville-regionals",
+      "href": "/decklists/rg-luffy/optcggg-9th-gts-ppg-events-monroeville-regionals.html",
+      "title": "GTS - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/35efa267-88fc-4686-b783-c541989db6ce",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-2nd-brefe-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/rg-luffy/optcggg-2nd-brefe-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "BRefe - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/a87f2ff1-5158-48e7-ac38-ccae197a0303",
+      "kind": "web",
+      "date": "2026-12-19"
     }
   ],
   "OP11-041": [
@@ -12021,6 +12120,60 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm2nedy001kl808h2f1w8x4",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-1st-wl-mati24mayo-ppg-events-monroeville-regionals",
+      "href": "/decklists/enel/optcggg-1st-wl-mati24mayo-ppg-events-monroeville-regionals.html",
+      "title": "WL mati24mayo - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/c043766e-3f45-4166-91c9-e43159546e31",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-banana-ppg-events-monroeville-regionals",
+      "href": "/decklists/enel/optcggg-17th-banana-ppg-events-monroeville-regionals.html",
+      "title": "Banana - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/0ece9271-c05d-4dcd-a3bb-4c4b3d89b23c",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-yithan-ppg-events-monroeville-regionals",
+      "href": "/decklists/enel/optcggg-17th-yithan-ppg-events-monroeville-regionals.html",
+      "title": "Yithan - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/7d531b0a-53f6-4079-afed-63d521bd3190",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-8th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex",
+      "href": "/decklists/enel/optcggg-8th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex.html",
+      "title": "張榮峻 - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/1004f31b-cac7-4df4-90e2-2c25ee8a8f04",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-3rd-huang-shin-en-bandai-card-games-fest-26-27-in-taiwan-champ",
+      "href": "/decklists/enel/optcggg-3rd-huang-shin-en-bandai-card-games-fest-26-27-in-taiwan-champ.html",
+      "title": "黃新恩 HUANG SHIN EN - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/df1b3ceb-f291-4d9b-b9b8-7e0e3d2a2bce",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-6th-martix-chinoizecup-149",
+      "href": "/decklists/enel/optcggg-6th-martix-chinoizecup-149.html",
+      "title": "Martix - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/58c45507-950f-436d-adf3-aee948eab977",
+      "kind": "web",
+      "date": "2026-12-15"
     }
   ],
   "OP16-060": [
@@ -12529,6 +12682,15 @@
       "source_url": "https://www.optcg.gg/deck-lists/816f415d-f1b3-4931-a8f5-82dd7097e1bf",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-3rd-paulskie-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/boa-hancock/optcggg-3rd-paulskie-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "Paulskie - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/e29940f7-bd76-4f46-9b61-951784ac4efc",
+      "kind": "web",
+      "date": "2026-12-19"
     }
   ],
   "ST13-001": [
@@ -14517,6 +14679,24 @@
       "source_url": "https://www.optcg.gg/deck-lists/d8f2d8d3-ecc4-44ad-ae73-933513d23f71",
       "kind": "web",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "optcggg-6th-wladimir99-chinoizecup-150",
+      "href": "/decklists/luffy-ace/optcggg-6th-wladimir99-chinoizecup-150.html",
+      "title": "Wladimir99 - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/2ee209c9-5310-4ec3-b582-0229982d2fa3",
+      "kind": "web",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "optcggg-2nd-cloudman-chinoizecup-149",
+      "href": "/decklists/luffy-ace/optcggg-2nd-cloudman-chinoizecup-149.html",
+      "title": "cloudman - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/9b664160-ecd5-4108-bffb-e2e552c2faec",
+      "kind": "web",
+      "date": "2026-12-15"
     }
   ],
   "OP09-061": [
@@ -15511,6 +15691,24 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm40ro9004ijv0816zh1loc",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-1st-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o",
+      "href": "/decklists/sabo/optcggg-1st-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o.html",
+      "title": "谷肇宸 - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/ccfc8fb1-b559-4128-9504-8c536c7a463a",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-5th-haydos623-december-championship-26-27-offline-regionals-se",
+      "href": "/decklists/sabo/optcggg-5th-haydos623-december-championship-26-27-offline-regionals-se.html",
+      "title": "Haydos623 - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/9171c301-5f10-441d-b86f-a394f31c602c",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "OP16-022": [
@@ -17309,6 +17507,15 @@
       "source_url": "https://www.optcg.gg/deck-lists/36d6e1bf-a071-411d-9c19-98602338b9ad",
       "kind": "web",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o",
+      "href": "/decklists/rosinante/optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o.html",
+      "title": "楊東海 - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/ceb078f5-90bc-4f7d-9b67-7bffd68951d8",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "OP11-062": [
@@ -18459,6 +18666,69 @@
       "source_url": "https://www.optcg.gg/deck-lists/4a059890-bd4d-4150-b01c-a7fe272408c0",
       "kind": "web",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "optcggg-5th-chris-pak-ppg-events-monroeville-regionals",
+      "href": "/decklists/st10-luffy/optcggg-5th-chris-pak-ppg-events-monroeville-regionals.html",
+      "title": "Chris Pak - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/d588a485-6257-40f6-97b2-78ff6ed2d1ac",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-d-ppg-events-monroeville-regionals",
+      "href": "/decklists/st10-luffy/optcggg-17th-d-ppg-events-monroeville-regionals.html",
+      "title": "d - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/85399e44-7f76-4432-ad6d-6f3f7976f609",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-1st-hui-man-tsun-bandai-card-games-fest-26-27-in-taiwan-flagsh",
+      "href": "/decklists/st10-luffy/optcggg-1st-hui-man-tsun-bandai-card-games-fest-26-27-in-taiwan-flagsh.html",
+      "title": "許文駿 Hui Man Tsun - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/d870701d-32b8-4aab-a57e-56182e5cac56",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-8th-wards-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/st10-luffy/optcggg-8th-wards-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "Wards - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/c0a09607-5d14-4908-966b-4e8b4f7de3b4",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-1st-louis-december-championship-26-27-offline-regionals-season",
+      "href": "/decklists/st10-luffy/optcggg-1st-louis-december-championship-26-27-offline-regionals-season.html",
+      "title": "Louis - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/2c7bd150-35b6-4ebf-b93c-664f152e783e",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-3rd-spartacus2224-chinoizecup-150",
+      "href": "/decklists/st10-luffy/optcggg-3rd-spartacus2224-chinoizecup-150.html",
+      "title": "Spartacus2224 - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/e68ef605-833d-4ef7-a9b2-619776f16bee",
+      "kind": "web",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "optcggg-4th-kereminator-chinoizecup-150",
+      "href": "/decklists/st10-luffy/optcggg-4th-kereminator-chinoizecup-150.html",
+      "title": "Kereminator - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/4292e32f-95e2-40fe-bc03-c08565adfd7f",
+      "kind": "web",
+      "date": "2026-12-16"
     }
   ],
   "OP13-100": [
@@ -18932,6 +19202,24 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm3yz3l0038l3089mcxkob7",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-2nd-tk-championship-26-27-season-2-regional-finals-my",
+      "href": "/decklists/op05-enel/optcggg-2nd-tk-championship-26-27-season-2-regional-finals-my.html",
+      "title": "TK - Championship 26-27 Season 2 Regional Finals [MY] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [MY]  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/f6bae016-637b-40ca-b6c7-4dabfdd40673",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o",
+      "href": "/decklists/op05-enel/optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o.html",
+      "title": "王邦旭 - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/125c7efa-c84a-42f8-a9f3-1d86e59a597c",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "EB05-010": [
@@ -19159,6 +19447,51 @@
       "source_url": "https://www.optcg.gg/deck-lists/821227fe-59d6-42cf-830c-a4bf8e322b4f",
       "kind": "web",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "optcggg-17th-tony-ppg-events-monroeville-regionals",
+      "href": "/decklists/eb05-nico-robin/optcggg-17th-tony-ppg-events-monroeville-regionals.html",
+      "title": "tony - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/6afeb529-4aa2-43e6-b5ec-41117758c3d9",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-kyle-t-fkp-ppg-events-monroeville-regionals",
+      "href": "/decklists/eb05-nico-robin/optcggg-17th-kyle-t-fkp-ppg-events-monroeville-regionals.html",
+      "title": "Kyle T {FKP} - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/8f01da76-846d-4070-ad8e-27794a9bd0c9",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-2nd-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex",
+      "href": "/decklists/eb05-nico-robin/optcggg-2nd-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex.html",
+      "title": "南庭茂 - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/0404feb7-5030-4f1f-8e20-648511daafd4",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-6th-aldiz0ne-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/eb05-nico-robin/optcggg-6th-aldiz0ne-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "阿爾迪 aldiz0ne - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/26abfa62-4445-4b18-af76-32cfd7d74a73",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-5th-jack-yoon-championship-26-27-season-2-regional-finals-my",
+      "href": "/decklists/eb05-nico-robin/optcggg-5th-jack-yoon-championship-26-27-season-2-regional-finals-my.html",
+      "title": "JacK YooN - Championship 26-27 Season 2 Regional Finals [MY] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [MY]  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/84e21a45-43cc-41c5-ba5a-b34ce8fd9560",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "OP14-079": [
@@ -19896,6 +20229,114 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm38kjc001kjs082nh1kgs3",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-5th-kyll-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-5th-kyll-ppg-events-monroeville-regionals.html",
+      "title": "kyll - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/e65fd297-9bda-4085-accc-238c40ebe0ce",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-9th-benjiperm-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-9th-benjiperm-ppg-events-monroeville-regionals.html",
+      "title": "BenjiPerm - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/c8865a85-af35-49a6-b016-e2722dc8046f",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-kz-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-kz-ppg-events-monroeville-regionals.html",
+      "title": "KZ - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/7cda6682-f71d-4b05-a684-cfefc9b23b6b",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-lunatik-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-lunatik-ppg-events-monroeville-regionals.html",
+      "title": "Lunatik - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/7d13897b-1539-4619-ad49-1fa20e58787a",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-gary-h-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-gary-h-ppg-events-monroeville-regionals.html",
+      "title": "Gary H - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/92e6686f-0f12-4883-8423-e5fe9ce39653",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-kira-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-kira-ppg-events-monroeville-regionals.html",
+      "title": "Kira - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/a6beb92c-9b1c-4d3f-bb26-545778db08d4",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-jeff-b-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-jeff-b-ppg-events-monroeville-regionals.html",
+      "title": "Jeff B - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/a9e94703-4f54-4965-95b9-98ff61d815c5",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-samba-wfb-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-samba-wfb-ppg-events-monroeville-regionals.html",
+      "title": "Samba {WFB} - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/d45bec01-5a0e-4f96-ad7e-8dbf771d59f1",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-alexander-gonzalez-zoru-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-alexander-gonzalez-zoru-ppg-events-monroeville-regionals.html",
+      "title": "Alexander Gonzalez (Zoru) - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/d6376058-743c-410b-9815-3d06f8ee6b9d",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-5th-capt-karoo-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-5th-capt-karoo-ppg-events-monroeville-regionals.html",
+      "title": "Capt_Karoo - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/ec9a4875-c2d2-4f39-82ad-1f1eb301c164",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-9th-zelcom-night-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-9th-zelcom-night-ppg-events-monroeville-regionals.html",
+      "title": "ZelCoM Night - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/f5fa0a44-093c-4982-b0d2-b60d0a7e0193",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-sitti-ppg-events-monroeville-regionals",
+      "href": "/decklists/buggy-op09-042/optcggg-17th-sitti-ppg-events-monroeville-regionals.html",
+      "title": "Sitti - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/e602eca9-7fcd-43a2-a5dc-97b8aeb00a41",
+      "kind": "web",
+      "date": "2026-12-20"
     }
   ],
   "OP09-081": [
@@ -20015,6 +20456,24 @@
       "source_url": "https://www.optcg.gg/deck-lists/e422b8ae-678b-430f-b20a-92ed785457ee",
       "kind": "web",
       "date": "2026-12-12"
+    },
+    {
+      "slug": "optcggg-9th-gt-lafinte-ppg-events-monroeville-regionals",
+      "href": "/decklists/marshall-d-teach-op09-081/optcggg-9th-gt-lafinte-ppg-events-monroeville-regionals.html",
+      "title": "[GT] Lafinte - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/6ee84850-dc52-4d36-a028-2e9c27241a30",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-5th-liz-beh-championship-26-27-season-2-regional-finals-my",
+      "href": "/decklists/marshall-d-teach-op09-081/optcggg-5th-liz-beh-championship-26-27-season-2-regional-finals-my.html",
+      "title": "Liz Beh - Championship 26-27 Season 2 Regional Finals [MY] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [MY]  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/744edd25-fd4e-48f9-91a8-2d6513ae9eb8",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "OP14-001": [
@@ -20197,6 +20656,33 @@
       "source_url": "https://www.optcg.gg/deck-lists/86229e66-20fe-47b6-8889-b03c81a006a6",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-9th-medo-ppg-events-monroeville-regionals",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-9th-medo-ppg-events-monroeville-regionals.html",
+      "title": "Medo - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/5aff4545-637e-437f-9f7d-c8a9c62ed4e0",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-doubled-ppg-events-monroeville-regionals",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-17th-doubled-ppg-events-monroeville-regionals.html",
+      "title": "DoubleD - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/c8b4fd70-8dbd-45f1-b079-108f29d23a5f",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-4th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex",
+      "href": "/decklists/trafalgar-law-op14-001/optcggg-4th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex.html",
+      "title": "徐柏元 - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/395c28c8-8294-478b-b132-8e1947e2df07",
+      "kind": "web",
+      "date": "2026-12-19"
     }
   ],
   "OP01-002": [
@@ -20246,6 +20732,15 @@
       "source_url": "https://www.optcg.gg/deck-lists/f28dd104-371c-42d8-9775-2a7f77c27318",
       "kind": "web",
       "date": "2026-12-08"
+    },
+    {
+      "slug": "optcggg-3rd-mokuzon-championship-26-27-season-2-regional-finals-my",
+      "href": "/decklists/sugar-op10-003/optcggg-3rd-mokuzon-championship-26-27-season-2-regional-finals-my.html",
+      "title": "Mokuzon - Championship 26-27 Season 2 Regional Finals [MY] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [MY]  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/04dc6554-b16f-4114-b301-633d2adc17f3",
+      "kind": "web",
+      "date": "2026-12-18"
     }
   ],
   "OP18-079": [
@@ -20365,6 +20860,33 @@
       "source_url": "https://www.optcg.gg/deck-lists/ed4b9a79-7013-4bb3-ad54-ad35ff05cd6b",
       "kind": "web",
       "date": "2026-12-12"
+    },
+    {
+      "slug": "optcggg-9th-a-man-s-cope-will-never-die-ppg-events-monroeville-regiona",
+      "href": "/decklists/spandam/optcggg-9th-a-man-s-cope-will-never-die-ppg-events-monroeville-regiona.html",
+      "title": "A man's cope will never die - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/3c1fb837-8527-443b-94f6-187fe2dd5cbe",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-seiji-ppg-events-monroeville-regionals",
+      "href": "/decklists/spandam/optcggg-17th-seiji-ppg-events-monroeville-regionals.html",
+      "title": "Seiji - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/bb61118a-3d11-4a39-a76e-8e640c4adb93",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-6th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex",
+      "href": "/decklists/spandam/optcggg-6th-bandai-card-games-fest-26-27-in-taiwan-flagship-battle-ex.html",
+      "title": "林欣頤 - BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Flagship Battle EX  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/d208b663-8a28-4b20-9f39-c8649090c295",
+      "kind": "web",
+      "date": "2026-12-19"
     }
   ],
   "OP18-060": [
@@ -20691,6 +21213,24 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm3ja33001kl608f59e64mm",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o",
+      "href": "/decklists/saint-gunko/optcggg-5th-bandai-card-games-fest-26-27-in-taiwan-championship2026-1o.html",
+      "title": "杜浩源 - BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1 ",
+      "subtitle": "Public OPTCG.GG list · BANDAI CARD GAMES Fest 26-27 in Taiwan Championship2026 -1on1  · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/8e36adab-1f06-4506-a827-e1a0993fd9c2",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-5th-invictus-chinoizecup-149",
+      "href": "/decklists/saint-gunko/optcggg-5th-invictus-chinoizecup-149.html",
+      "title": "Invictus - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/7175939a-e513-43b4-8ca5-573d49f3c0f8",
+      "kind": "web",
+      "date": "2026-12-15"
     }
   ],
   "OP18-041": [
@@ -21145,6 +21685,143 @@
       "source_url": "https://tcg-portal.jp/onepiece/tournament-results/cmxm2yg5t001kld08h7tjnarl",
       "kind": "web",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "optcggg-1st-twopair-championship-26-27-season-2-regional-finals-ph",
+      "href": "/decklists/franky-op18/optcggg-1st-twopair-championship-26-27-season-2-regional-finals-ph.html",
+      "title": "Twopair - Championship 26-27 Season 2 Regional Finals [PH] ",
+      "subtitle": "Public OPTCG.GG list · Championship 26-27 Season 2 Regional Finals [PH]  · 2026-12-19",
+      "source_url": "https://www.optcg.gg/deck-lists/cb1e1259-16a4-4fe6-bc7b-94809d964d19",
+      "kind": "web",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "optcggg-3rd-sirisx-december-championship-26-27-offline-regionals-seaso",
+      "href": "/decklists/franky-op18/optcggg-3rd-sirisx-december-championship-26-27-offline-regionals-seaso.html",
+      "title": "SirisX - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/fcdefe39-7982-4f8d-963c-356ae9f81200",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-2nd-ayden-ppg-events-monroeville-regionals",
+      "href": "/decklists/franky-op18/optcggg-2nd-ayden-ppg-events-monroeville-regionals.html",
+      "title": "Ayden - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/3f87da91-20cf-4a66-b2ad-dbd50d8e78d5",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-3rd-billy-ppg-events-monroeville-regionals",
+      "href": "/decklists/franky-op18/optcggg-3rd-billy-ppg-events-monroeville-regionals.html",
+      "title": "Billy - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/3bc3b220-1503-425c-bd7e-8ee73c576503",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-3rd-bubby-ppg-events-monroeville-regionals",
+      "href": "/decklists/franky-op18/optcggg-3rd-bubby-ppg-events-monroeville-regionals.html",
+      "title": "BUBBY - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/5b2cd9b3-d17b-448c-98ea-06f211b9918e",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-9th-michael-cross-ppg-events-monroeville-regionals",
+      "href": "/decklists/franky-op18/optcggg-9th-michael-cross-ppg-events-monroeville-regionals.html",
+      "title": "Michael (Cross) - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/18b49a0c-8510-424e-9051-ce357237e88b",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-17th-adam-ppg-events-monroeville-regionals",
+      "href": "/decklists/franky-op18/optcggg-17th-adam-ppg-events-monroeville-regionals.html",
+      "title": "Adam - PPG Events Monroeville Regionals",
+      "subtitle": "Public OPTCG.GG list · PPG Events Monroeville Regionals · 2026-12-20",
+      "source_url": "https://www.optcg.gg/deck-lists/78540cc2-344d-4457-9e6a-0f2ae09db470",
+      "kind": "web",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "optcggg-2nd-jack-wang-december-championship-26-27-offline-regionals-se",
+      "href": "/decklists/franky-op18/optcggg-2nd-jack-wang-december-championship-26-27-offline-regionals-se.html",
+      "title": "Jack Wang - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/30c36d30-0fa1-4ec9-a377-4e878ecb7b13",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-3rd-dannythighs-december-championship-26-27-offline-regionals-",
+      "href": "/decklists/franky-op18/optcggg-3rd-dannythighs-december-championship-26-27-offline-regionals-.html",
+      "title": "DannyThighs - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/c6d8085a-8c0a-4439-9047-bb3393326efe",
+      "kind": "web",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "optcggg-5th-peakz-december-championship-26-27-offline-regionals-season",
+      "href": "/decklists/franky-op18/optcggg-5th-peakz-december-championship-26-27-offline-regionals-season.html",
+      "title": "Peakz - 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC",
+      "subtitle": "Public OPTCG.GG list · 【December】Championship 26-27 Offline Regionals Season 2 [OCE] TAK Games presents the One Piece Regional Championships in Melbourne, VIC · 2026-12-18",
+      "source_url": "https://www.optcg.gg/deck-lists/0212f2f5-ca50-4157-9bb1-329e6c49e0e5",
+      "kind": "web",
+      "date": "2026-12-18"
+    }
+  ],
+  "ST38-001": [
+    {
+      "slug": "optcggg-2nd-themarcoguy-chinoizecup-150",
+      "href": "/decklists/st38-crocodile/optcggg-2nd-themarcoguy-chinoizecup-150.html",
+      "title": "themarcoguy - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/53c6b381-2cc5-40a9-870f-d4a9972dd514",
+      "kind": "web",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "optcggg-5th-asmodeus-chinoizecup-150",
+      "href": "/decklists/st38-crocodile/optcggg-5th-asmodeus-chinoizecup-150.html",
+      "title": "Asmodeus - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/041d9134-a328-4135-a852-909440354e8b",
+      "kind": "web",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "optcggg-7th-rinsvinjd-chinoizecup-150",
+      "href": "/decklists/st38-crocodile/optcggg-7th-rinsvinjd-chinoizecup-150.html",
+      "title": "Rinsvinjd - ChinoizeCup #150",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #150 · 2026-12-16",
+      "source_url": "https://www.optcg.gg/deck-lists/18d37da7-0be1-41f1-a9db-c1222691f1d4",
+      "kind": "web",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "optcggg-7th-phoenixshiba-chinoizecup-149",
+      "href": "/decklists/st38-crocodile/optcggg-7th-phoenixshiba-chinoizecup-149.html",
+      "title": "PhoenixShiba - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/7429cc47-ed75-4c0f-95a0-a333ba1f826c",
+      "kind": "web",
+      "date": "2026-12-15"
+    },
+    {
+      "slug": "optcggg-1st-otakuprowder-chinoizecup-149",
+      "href": "/decklists/st38-crocodile/optcggg-1st-otakuprowder-chinoizecup-149.html",
+      "title": "OtakuProwder - ChinoizeCup #149",
+      "subtitle": "Public OPTCG.GG list · ChinoizeCup #149 · 2026-12-15",
+      "source_url": "https://www.optcg.gg/deck-lists/bd5c7fa6-384b-4064-abc4-5cfc4e80345c",
+      "kind": "web",
+      "date": "2026-12-15"
     }
   ]
 }
