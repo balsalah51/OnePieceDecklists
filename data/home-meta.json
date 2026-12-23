@@ -2,19 +2,14 @@
   "window": 200,
   "home_leaders": [
     {
+      "id": "ST38-001",
+      "name": "ST38 Crocodile",
+      "count": 31
+    },
+    {
       "id": "OP17-039",
       "name": "Rocks D. Xebec",
       "count": 25
-    },
-    {
-      "id": "OP18-021",
-      "name": "Franky",
-      "count": 25
-    },
-    {
-      "id": "OP09-042",
-      "name": "Buggy",
-      "count": 22
     },
     {
       "id": "ST10-002",
@@ -22,9 +17,14 @@
       "count": 19
     },
     {
-      "id": "ST38-001",
-      "name": "ST38 Crocodile",
-      "count": 16
+      "id": "OP18-021",
+      "name": "Franky",
+      "count": 19
+    },
+    {
+      "id": "OP09-042",
+      "name": "Buggy",
+      "count": 14
     },
     {
       "id": "OP15-058",
@@ -47,86 +47,86 @@
       "count": 9
     },
     {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
+      "id": "OP18-060",
+      "name": "Saint Gunko",
       "count": 8
     }
   ],
   "set": "OP18",
-  "pie_lists": 244,
+  "pie_lists": 249,
   "pie": [
     {
       "id": "OP09-042",
       "name": "Buggy",
       "count": 52,
-      "pct": 21.3
+      "pct": 20.9
     },
     {
       "id": "OP18-021",
       "name": "Franky",
       "count": 51,
-      "pct": 20.9
+      "pct": 20.5
+    },
+    {
+      "id": "ST38-001",
+      "name": "ST38 Crocodile",
+      "count": 31,
+      "pct": 12.4
     },
     {
       "id": "OP18-060",
       "name": "Saint Gunko",
-      "count": 27,
-      "pct": 11.1
+      "count": 25,
+      "pct": 10.0
     },
     {
       "id": "EB05-010",
       "name": "Nico Robin",
       "count": 17,
-      "pct": 7.0
-    },
-    {
-      "id": "OP18-079",
-      "name": "Spandam",
-      "count": 17,
-      "pct": 7.0
-    },
-    {
-      "id": "ST38-001",
-      "name": "ST38 Crocodile",
-      "count": 16,
-      "pct": 6.6
+      "pct": 6.8
     },
     {
       "id": "OP14-001",
       "name": "Trafalgar Law",
       "count": 12,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "id": "OP13-004",
       "name": "Sabo",
       "count": 12,
-      "pct": 4.9
+      "pct": 4.8
+    },
+    {
+      "id": "OP18-079",
+      "name": "Spandam",
+      "count": 11,
+      "pct": 4.4
     },
     {
       "id": "OP13-001",
       "name": "RG Luffy",
-      "count": 12,
-      "pct": 4.9
+      "count": 11,
+      "pct": 4.4
     },
     {
       "id": "ST30-001",
       "name": "Luffy & Ace",
       "count": 10,
-      "pct": 4.1
+      "pct": 4.0
     },
     {
       "id": "",
       "name": "Other",
-      "count": 18,
-      "pct": 7.4
+      "count": 17,
+      "pct": 6.8
     }
   ],
   "hole": {
-    "id": "OP09-042",
-    "name": "Buggy",
+    "id": "ST38-001",
+    "name": "ST38 Crocodile",
     "wins": 0,
-    "lists": 52,
+    "lists": 25,
     "win_pct": 0.0
   }
 }
