@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
@@ -16,13 +16,13 @@
       "votes": {
         "S+": 1
       },
-      "lists": 76,
+      "lists": 86,
       "wins": 2,
-      "top8": 21,
-      "top4": 11,
-      "recent_lists": 76,
+      "top8": 25,
+      "top4": 12,
+      "recent_lists": 86,
       "recent_wins": 2,
-      "recent_top8": 21,
+      "recent_top8": 25,
       "community": 89,
       "best": 1
     },
@@ -39,14 +39,14 @@
       "votes": {
         "S+": 1
       },
-      "lists": 61,
+      "lists": 65,
       "wins": 4,
       "top8": 13,
       "top4": 6,
-      "recent_lists": 61,
+      "recent_lists": 65,
       "recent_wins": 4,
       "recent_top8": 13,
-      "community": 38,
+      "community": 40,
       "best": 1
     },
     {
@@ -87,14 +87,14 @@
       "votes": {
         "S": 1
       },
-      "lists": 65,
+      "lists": 73,
       "wins": 3,
       "top8": 13,
       "top4": 10,
-      "recent_lists": 49,
+      "recent_lists": 57,
       "recent_wins": 3,
       "recent_top8": 10,
-      "community": 30,
+      "community": 32,
       "best": 1
     },
     {
@@ -113,14 +113,14 @@
         "A": 2,
         "B": 1
       },
-      "lists": 332,
+      "lists": 336,
       "wins": 4,
       "top8": 47,
       "top4": 25,
-      "recent_lists": 24,
+      "recent_lists": 28,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 111,
+      "community": 113,
       "best": 1
     },
     {
@@ -371,6 +371,31 @@
       "best": 1
     },
     {
+      "id": "ST30-001",
+      "name": "Luffy & Ace",
+      "href": "/decklists/luffy-ace.html",
+      "image": "/img/cards/ST30/ST30-001.webp",
+      "color": "color-red-green",
+      "color_label": "Red/Green",
+      "tier": "B",
+      "score": 12.75,
+      "sources": 4,
+      "votes": {
+        "C": 1,
+        "S": 2,
+        "A": 1
+      },
+      "lists": 276,
+      "wins": 13,
+      "top8": 62,
+      "top4": 37,
+      "recent_lists": 31,
+      "recent_wins": 3,
+      "recent_top8": 7,
+      "community": 71,
+      "best": 1
+    },
+    {
       "id": "OP11-041",
       "name": "Nami",
       "href": "/decklists/nami.html",
@@ -419,31 +444,6 @@
       "recent_wins": 0,
       "recent_top8": 0,
       "community": 68,
-      "best": 1
-    },
-    {
-      "id": "ST30-001",
-      "name": "Luffy & Ace",
-      "href": "/decklists/luffy-ace.html",
-      "image": "/img/cards/ST30/ST30-001.webp",
-      "color": "color-red-green",
-      "color_label": "Red/Green",
-      "tier": "B",
-      "score": 10.88,
-      "sources": 4,
-      "votes": {
-        "C": 1,
-        "S": 1,
-        "A": 2
-      },
-      "lists": 266,
-      "wins": 13,
-      "top8": 59,
-      "top4": 35,
-      "recent_lists": 21,
-      "recent_wins": 3,
-      "recent_top8": 4,
-      "community": 71,
       "best": 1
     },
     {
@@ -508,14 +508,14 @@
       "votes": {
         "B": 1
       },
-      "lists": 25,
+      "lists": 33,
       "wins": 0,
       "top8": 3,
       "top4": 0,
-      "recent_lists": 25,
+      "recent_lists": 33,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 6,
+      "community": 8,
       "best": 6
     },
     {
@@ -531,14 +531,60 @@
       "votes": {
         "B": 1
       },
-      "lists": 25,
+      "lists": 28,
       "wins": 0,
       "top8": 3,
       "top4": 1,
-      "recent_lists": 25,
+      "recent_lists": 28,
       "recent_wins": 0,
       "recent_top8": 3,
       "community": 16,
+      "best": 2
+    },
+    {
+      "id": "OP14-001",
+      "name": "Trafalgar Law",
+      "href": "/decklists/trafalgar-law-op14-001.html",
+      "image": "/img/cards/OP14/OP14-001.webp",
+      "color": "color-red",
+      "color_label": "Red",
+      "tier": "B",
+      "score": 2.5,
+      "sources": 1,
+      "votes": {
+        "B": 1
+      },
+      "lists": 19,
+      "wins": 0,
+      "top8": 3,
+      "top4": 2,
+      "recent_lists": 19,
+      "recent_wins": 0,
+      "recent_top8": 3,
+      "community": 25,
+      "best": 3
+    },
+    {
+      "id": "OP18-021",
+      "name": "Franky",
+      "href": "/decklists/franky-op18.html",
+      "image": "/img/cards/OP18/OP18-021.webp",
+      "color": "color-green-purple",
+      "color_label": "Green/Purple",
+      "tier": "B",
+      "score": 2.5,
+      "sources": 1,
+      "votes": {
+        "B": 1
+      },
+      "lists": 29,
+      "wins": 0,
+      "top8": 2,
+      "top4": 1,
+      "recent_lists": 29,
+      "recent_wins": 0,
+      "recent_top8": 2,
+      "community": 60,
       "best": 2
     },
     {
@@ -715,29 +761,6 @@
       "best": 1
     },
     {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
-      "href": "/decklists/trafalgar-law-op14-001.html",
-      "image": "/img/cards/OP14/OP14-001.webp",
-      "color": "color-red",
-      "color_label": "Red",
-      "tier": "C",
-      "score": 1.25,
-      "sources": 1,
-      "votes": {
-        "C": 1
-      },
-      "lists": 15,
-      "wins": 0,
-      "top8": 2,
-      "top4": 1,
-      "recent_lists": 15,
-      "recent_wins": 0,
-      "recent_top8": 2,
-      "community": 23,
-      "best": 3
-    },
-    {
       "id": "OP01-002",
       "name": "Trafalgar Law",
       "href": "/decklists/trafalgar-law-op01-002.html",
@@ -782,29 +805,6 @@
       "recent_top8": 2,
       "community": 4,
       "best": 1
-    },
-    {
-      "id": "OP18-021",
-      "name": "Franky",
-      "href": "/decklists/franky-op18.html",
-      "image": "/img/cards/OP18/OP18-021.webp",
-      "color": "color-green-purple",
-      "color_label": "Green/Purple",
-      "tier": "C",
-      "score": 1.25,
-      "sources": 1,
-      "votes": {
-        "C": 1
-      },
-      "lists": 21,
-      "wins": 0,
-      "top8": 1,
-      "top4": 1,
-      "recent_lists": 21,
-      "recent_wins": 0,
-      "recent_top8": 1,
-      "community": 58,
-      "best": 2
     },
     {
       "id": "OP18-041",
@@ -1152,7 +1152,7 @@
       "recent_lists": 105,
       "recent_wins": 4,
       "recent_top8": 32,
-      "community": 197,
+      "community": 199,
       "best": 1
     },
     {
@@ -1645,7 +1645,7 @@
         "EB02-010": "C",
         "OP12-041": "D",
         "OP12-020": "D",
-        "ST30-001": "A",
+        "ST30-001": "S",
         "OP13-100": "C",
         "EB05-010": "S",
         "OP14-079": "D",
@@ -1653,13 +1653,13 @@
         "OP09-081": "A",
         "OP01-002": "C",
         "OP10-003": "C",
-        "OP14-001": "C",
+        "OP14-001": "B",
         "P-117": "C",
         "OP08-098": "D",
         "ST29-001": "C",
         "OP12-001": "D",
         "OP18-001": "C",
-        "OP18-021": "C",
+        "OP18-021": "B",
         "OP18-022": "C",
         "OP18-041": "C",
         "OP18-060": "S+",
