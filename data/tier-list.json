@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-30",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
@@ -16,13 +16,13 @@
       "votes": {
         "S+": 1
       },
-      "lists": 86,
+      "lists": 96,
       "wins": 2,
-      "top8": 25,
-      "top4": 12,
-      "recent_lists": 86,
+      "top8": 26,
+      "top4": 13,
+      "recent_lists": 96,
       "recent_wins": 2,
-      "recent_top8": 25,
+      "recent_top8": 26,
       "community": 89,
       "best": 1
     },
@@ -39,14 +39,37 @@
       "votes": {
         "S+": 1
       },
-      "lists": 65,
+      "lists": 69,
       "wins": 4,
       "top8": 13,
       "top4": 6,
-      "recent_lists": 65,
+      "recent_lists": 69,
       "recent_wins": 4,
       "recent_top8": 13,
-      "community": 40,
+      "community": 41,
+      "best": 1
+    },
+    {
+      "id": "EB05-010",
+      "name": "Nico Robin",
+      "href": "/decklists/eb05-nico-robin.html",
+      "image": "/img/cards/EB05/EB05-010.webp",
+      "color": "color-green-yellow",
+      "color_label": "Green/Yellow",
+      "tier": "S+",
+      "score": 8.12,
+      "sources": 1,
+      "votes": {
+        "S+": 1
+      },
+      "lists": 81,
+      "wins": 3,
+      "top8": 15,
+      "top4": 10,
+      "recent_lists": 65,
+      "recent_wins": 3,
+      "recent_top8": 12,
+      "community": 32,
       "best": 1
     },
     {
@@ -75,29 +98,6 @@
       "best": 1
     },
     {
-      "id": "EB05-010",
-      "name": "Nico Robin",
-      "href": "/decklists/eb05-nico-robin.html",
-      "image": "/img/cards/EB05/EB05-010.webp",
-      "color": "color-green-yellow",
-      "color_label": "Green/Yellow",
-      "tier": "S",
-      "score": 6.25,
-      "sources": 1,
-      "votes": {
-        "S": 1
-      },
-      "lists": 73,
-      "wins": 3,
-      "top8": 13,
-      "top4": 10,
-      "recent_lists": 57,
-      "recent_wins": 3,
-      "recent_top8": 10,
-      "community": 32,
-      "best": 1
-    },
-    {
       "id": "OP13-004",
       "name": "Sabo",
       "href": "/decklists/sabo.html",
@@ -113,11 +113,11 @@
         "A": 2,
         "B": 1
       },
-      "lists": 336,
+      "lists": 340,
       "wins": 4,
       "top8": 47,
       "top4": 25,
-      "recent_lists": 28,
+      "recent_lists": 32,
       "recent_wins": 0,
       "recent_top8": 1,
       "community": 113,
@@ -385,13 +385,13 @@
         "S": 2,
         "A": 1
       },
-      "lists": 276,
+      "lists": 286,
       "wins": 13,
-      "top8": 62,
-      "top4": 37,
-      "recent_lists": 31,
+      "top8": 64,
+      "top4": 38,
+      "recent_lists": 41,
       "recent_wins": 3,
-      "recent_top8": 7,
+      "recent_top8": 9,
       "community": 71,
       "best": 1
     },
@@ -508,15 +508,38 @@
       "votes": {
         "B": 1
       },
-      "lists": 33,
+      "lists": 43,
+      "wins": 0,
+      "top8": 5,
+      "top4": 1,
+      "recent_lists": 43,
+      "recent_wins": 0,
+      "recent_top8": 5,
+      "community": 8,
+      "best": 2
+    },
+    {
+      "id": "OP18-021",
+      "name": "Franky",
+      "href": "/decklists/franky-op18.html",
+      "image": "/img/cards/OP18/OP18-021.webp",
+      "color": "color-green-purple",
+      "color_label": "Green/Purple",
+      "tier": "B",
+      "score": 2.5,
+      "sources": 1,
+      "votes": {
+        "B": 1
+      },
+      "lists": 37,
       "wins": 0,
       "top8": 3,
-      "top4": 0,
-      "recent_lists": 33,
+      "top4": 1,
+      "recent_lists": 37,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 8,
-      "best": 6
+      "community": 62,
+      "best": 2
     },
     {
       "id": "OP18-079",
@@ -531,11 +554,11 @@
       "votes": {
         "B": 1
       },
-      "lists": 28,
+      "lists": 33,
       "wins": 0,
       "top8": 3,
       "top4": 1,
-      "recent_lists": 28,
+      "recent_lists": 33,
       "recent_wins": 0,
       "recent_top8": 3,
       "community": 16,
@@ -554,38 +577,15 @@
       "votes": {
         "B": 1
       },
-      "lists": 19,
+      "lists": 29,
       "wins": 0,
       "top8": 3,
       "top4": 2,
-      "recent_lists": 19,
+      "recent_lists": 29,
       "recent_wins": 0,
       "recent_top8": 3,
       "community": 25,
       "best": 3
-    },
-    {
-      "id": "OP18-021",
-      "name": "Franky",
-      "href": "/decklists/franky-op18.html",
-      "image": "/img/cards/OP18/OP18-021.webp",
-      "color": "color-green-purple",
-      "color_label": "Green/Purple",
-      "tier": "B",
-      "score": 2.5,
-      "sources": 1,
-      "votes": {
-        "B": 1
-      },
-      "lists": 29,
-      "wins": 0,
-      "top8": 2,
-      "top4": 1,
-      "recent_lists": 29,
-      "recent_wins": 0,
-      "recent_top8": 2,
-      "community": 60,
-      "best": 2
     },
     {
       "id": "OP12-061",
@@ -1145,11 +1145,11 @@
       "score": 0.0,
       "sources": 0,
       "votes": {},
-      "lists": 393,
+      "lists": 394,
       "wins": 26,
       "top8": 174,
       "top4": 98,
-      "recent_lists": 105,
+      "recent_lists": 106,
       "recent_wins": 4,
       "recent_top8": 32,
       "community": 199,
@@ -1647,7 +1647,7 @@
         "OP12-020": "D",
         "ST30-001": "S",
         "OP13-100": "C",
-        "EB05-010": "S",
+        "EB05-010": "S+",
         "OP14-079": "D",
         "OP09-042": "S+",
         "OP09-081": "A",
