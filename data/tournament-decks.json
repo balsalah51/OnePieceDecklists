@@ -18262,6 +18262,17 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262b10b0fde77631df216/standings",
       "format": ""
+    },
+    {
+      "slug": "19th-palziejp-op18-chinoizecup-154-monday",
+      "href": "/decklists/rg-luffy/19th-palziejp-op18-chinoizecup-154-monday.html",
+      "player": "PalzieJP",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 19,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "OP11-041": [
@@ -49388,6 +49399,50 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
       "format": ""
+    },
+    {
+      "slug": "41st-ttp-kuchen-op18-chinoizecup-154-monday",
+      "href": "/decklists/sabo/41st-ttp-kuchen-op18-chinoizecup-154-monday.html",
+      "player": "TTP Kuchen",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 41,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "74th-nytrex-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/sabo/74th-nytrex-op18-chinoizecup-155-tuesday.html",
+      "player": "nytrex",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 74,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "76th-rain-g-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/sabo/76th-rain-g-op18-chinoizecup-155-tuesday.html",
+      "player": "Rain G",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 76,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "77th-roman325-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/sabo/77th-roman325-op18-chinoizecup-155-tuesday.html",
+      "player": "roman325",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 77,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
     }
   ],
   "OP09-062": [
@@ -62313,6 +62368,116 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
       "format": ""
+    },
+    {
+      "slug": "4th-cloudman-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/luffy-ace/4th-cloudman-op18-chinoizecup-155-tuesday.html",
+      "player": "cloudman",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 4,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "8th-shyshy-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/luffy-ace/8th-shyshy-op18-chinoizecup-155-tuesday.html",
+      "player": "shyshy",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 8,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "12th-deviljho77-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/luffy-ace/12th-deviljho77-op18-chinoizecup-155-tuesday.html",
+      "player": "Deviljho77",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 12,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "18th-mblawluffy-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/18th-mblawluffy-op18-chinoizecup-154-monday.html",
+      "player": "mblawluffy",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 18,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "24th-pfilippo92-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/luffy-ace/24th-pfilippo92-op18-chinoizecup-155-tuesday.html",
+      "player": "pfilippo92",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 24,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "27th-pfilippo92-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/27th-pfilippo92-op18-chinoizecup-154-monday.html",
+      "player": "pfilippo92",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 27,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "43rd-shyshy-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/43rd-shyshy-op18-chinoizecup-154-monday.html",
+      "player": "shyshy",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 43,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "46th-cloudman-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/46th-cloudman-op18-chinoizecup-154-monday.html",
+      "player": "cloudman",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 46,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "66th-david10352-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/66th-david10352-op18-chinoizecup-154-monday.html",
+      "player": "David10352",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 66,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "71st-beton1996-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/71st-beton1996-op18-chinoizecup-154-monday.html",
+      "player": "Beton1996",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 71,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "OP13-100": [
@@ -63522,6 +63687,94 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
       "format": ""
+    },
+    {
+      "slug": "5th-aro1579-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/eb05-nico-robin/5th-aro1579-op18-chinoizecup-155-tuesday.html",
+      "player": "aro1579",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 5,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "6th-soupyduck-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/6th-soupyduck-op18-chinoizecup-154-monday.html",
+      "player": "soupyduck",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 6,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "16th-rukyy-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/16th-rukyy-op18-chinoizecup-154-monday.html",
+      "player": "Rukyy",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 16,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "48th-ignacio-h-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/48th-ignacio-h-op18-chinoizecup-154-monday.html",
+      "player": "Ignacio H",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 48,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "52nd-omersalihg-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/52nd-omersalihg-op18-chinoizecup-154-monday.html",
+      "player": "omersalihg",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 52,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "76th-tenmaple-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/76th-tenmaple-op18-chinoizecup-154-monday.html",
+      "player": "TenMaple",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 76,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "80th-joller-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/eb05-nico-robin/80th-joller-op18-chinoizecup-155-tuesday.html",
+      "player": "Joller",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 80,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "82nd-tenn10-op18-chinoizecup-154-monday",
+      "href": "/decklists/eb05-nico-robin/82nd-tenn10-op18-chinoizecup-154-monday.html",
+      "player": "Tenn10",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 82,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "OP14-079": [
@@ -64593,6 +64846,116 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
       "format": ""
+    },
+    {
+      "slug": "4th-sanjifeetpics-op18-chinoizecup-154-monday",
+      "href": "/decklists/buggy-op09-042/4th-sanjifeetpics-op18-chinoizecup-154-monday.html",
+      "player": "SanjiFeetPics",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 4,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-koby808-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/buggy-op09-042/10th-koby808-op18-chinoizecup-155-tuesday.html",
+      "player": "koby808",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 10,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-niederstrecken-op18-chinoizecup-154-monday",
+      "href": "/decklists/buggy-op09-042/11th-niederstrecken-op18-chinoizecup-154-monday.html",
+      "player": "niederstrecken",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 11,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "18th-sanjifeetpics-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/buggy-op09-042/18th-sanjifeetpics-op18-chinoizecup-155-tuesday.html",
+      "player": "SanjiFeetPics",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 18,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "20th-yaroyarodaze-op18-chinoizecup-154-monday",
+      "href": "/decklists/buggy-op09-042/20th-yaroyarodaze-op18-chinoizecup-154-monday.html",
+      "player": "yaroyarodaze",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 20,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "25th-martix-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/buggy-op09-042/25th-martix-op18-chinoizecup-155-tuesday.html",
+      "player": "Martix",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 25,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "51st-scarecrown-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/buggy-op09-042/51st-scarecrown-op18-chinoizecup-155-tuesday.html",
+      "player": "ScareCrown",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 51,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "54th-koby808-op18-chinoizecup-154-monday",
+      "href": "/decklists/buggy-op09-042/54th-koby808-op18-chinoizecup-154-monday.html",
+      "player": "koby808",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 54,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "72nd-bmkid-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/buggy-op09-042/72nd-bmkid-op18-chinoizecup-155-tuesday.html",
+      "player": "BMKid",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 72,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "74th-ttp-matzel0307-op18-chinoizecup-154-monday",
+      "href": "/decklists/buggy-op09-042/74th-ttp-matzel0307-op18-chinoizecup-154-monday.html",
+      "player": "TTP Matzel0307",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 74,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "OP09-081": [
@@ -65162,6 +65525,116 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
       "format": ""
+    },
+    {
+      "slug": "19th-canepis-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/trafalgar-law-op14-001/19th-canepis-op18-chinoizecup-155-tuesday.html",
+      "player": "Canepis",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 19,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "21st-talos41-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/21st-talos41-op18-chinoizecup-154-monday.html",
+      "player": "talos41",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 21,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "21st-cyranorock-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/trafalgar-law-op14-001/21st-cyranorock-op18-chinoizecup-155-tuesday.html",
+      "player": "Cyranorock",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 21,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "22nd-cyranorock-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/22nd-cyranorock-op18-chinoizecup-154-monday.html",
+      "player": "Cyranorock",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 22,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "32nd-tenn10-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/trafalgar-law-op14-001/32nd-tenn10-op18-chinoizecup-155-tuesday.html",
+      "player": "Tenn10",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 32,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "38th-loki3-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/38th-loki3-op18-chinoizecup-154-monday.html",
+      "player": "Loki3",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 38,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "40th-legit1m-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/40th-legit1m-op18-chinoizecup-154-monday.html",
+      "player": "legit1m",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 40,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "45th-poilito-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/45th-poilito-op18-chinoizecup-154-monday.html",
+      "player": "Poilito",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 45,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "53rd-canepis-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/53rd-canepis-op18-chinoizecup-154-monday.html",
+      "player": "Canepis",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 53,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "58th-relouch-op18-chinoizecup-154-monday",
+      "href": "/decklists/trafalgar-law-op14-001/58th-relouch-op18-chinoizecup-154-monday.html",
+      "player": "Relouch",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 58,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "P-117": [
@@ -65690,6 +66163,94 @@
       "date": "2026-12-23",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
+      "format": ""
+    },
+    {
+      "slug": "43rd-zockerdima-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/franky-op18/43rd-zockerdima-op18-chinoizecup-155-tuesday.html",
+      "player": "zockerdima",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 43,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "7th-petesaad4-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/franky-op18/7th-petesaad4-op18-chinoizecup-155-tuesday.html",
+      "player": "petesaad4",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 7,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "14th-anbornsky-op18-chinoizecup-154-monday",
+      "href": "/decklists/franky-op18/14th-anbornsky-op18-chinoizecup-154-monday.html",
+      "player": "AnbornSky",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 14,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "26th-xx-stanckyboyjr-xx-op18-chinoizecup-154-monday",
+      "href": "/decklists/franky-op18/26th-xx-stanckyboyjr-xx-op18-chinoizecup-154-monday.html",
+      "player": "xx_Stanckyboyjr_xx",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 26,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "44th-dinosaurtime-op18-chinoizecup-154-monday",
+      "href": "/decklists/franky-op18/44th-dinosaurtime-op18-chinoizecup-154-monday.html",
+      "player": "Dinosaurtime",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 44,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "44th-coasterjit-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/franky-op18/44th-coasterjit-op18-chinoizecup-155-tuesday.html",
+      "player": "CoasterJit",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 44,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "65th-petesaad4-op18-chinoizecup-154-monday",
+      "href": "/decklists/franky-op18/65th-petesaad4-op18-chinoizecup-154-monday.html",
+      "player": "petesaad4",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 65,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "67th-rain-g-op18-chinoizecup-154-monday",
+      "href": "/decklists/franky-op18/67th-rain-g-op18-chinoizecup-154-monday.html",
+      "player": "Rain G",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 67,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
       "format": ""
     }
   ],
@@ -66698,6 +67259,50 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
       "format": ""
+    },
+    {
+      "slug": "64th-stardrake-op18-chinoizecup-154-monday",
+      "href": "/decklists/saint-gunko/64th-stardrake-op18-chinoizecup-154-monday.html",
+      "player": "Stardrake",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 64,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "50th-timmy1551-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/saint-gunko/50th-timmy1551-op18-chinoizecup-155-tuesday.html",
+      "player": "Timmy1551",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 50,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "75th-themadham-op18-chinoizecup-154-monday",
+      "href": "/decklists/saint-gunko/75th-themadham-op18-chinoizecup-154-monday.html",
+      "player": "TheMadHam",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 75,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "86th-rookae-op18-chinoizecup-154-monday",
+      "href": "/decklists/saint-gunko/86th-rookae-op18-chinoizecup-154-monday.html",
+      "player": "rookae",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 86,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
     }
   ],
   "OP18-079": [
@@ -67007,6 +67612,61 @@
       "date": "2026-12-23",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
+      "format": ""
+    },
+    {
+      "slug": "25th-kettensaege-op18-chinoizecup-154-monday",
+      "href": "/decklists/spandam/25th-kettensaege-op18-chinoizecup-154-monday.html",
+      "player": "Kettensaege",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 25,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "54th-thebest00154-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/spandam/54th-thebest00154-op18-chinoizecup-155-tuesday.html",
+      "player": "Thebest00154",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 54,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "63rd-nytrex-op18-chinoizecup-154-monday",
+      "href": "/decklists/spandam/63rd-nytrex-op18-chinoizecup-154-monday.html",
+      "player": "nytrex",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 63,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "71st-kettensaege-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/spandam/71st-kettensaege-op18-chinoizecup-155-tuesday.html",
+      "player": "Kettensaege",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 71,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "72nd-mrupperhand-op18-chinoizecup-154-monday",
+      "href": "/decklists/spandam/72nd-mrupperhand-op18-chinoizecup-154-monday.html",
+      "player": "MrUpperhand",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 72,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
       "format": ""
     }
   ],
@@ -67385,6 +68045,116 @@
       "date": "2026-12-23",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
+      "format": ""
+    },
+    {
+      "slug": "2nd-tonybojji-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/2nd-tonybojji-op18-chinoizecup-155-tuesday.html",
+      "player": "TonyBojji",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 2,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "5th-tonybojji-op18-chinoizecup-154-monday",
+      "href": "/decklists/st38-crocodile/5th-tonybojji-op18-chinoizecup-154-monday.html",
+      "player": "TonyBojji",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 5,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-mage-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/11th-mage-op18-chinoizecup-155-tuesday.html",
+      "player": "MaGe",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 11,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "12th-domenico1997-op18-chinoizecup-154-monday",
+      "href": "/decklists/st38-crocodile/12th-domenico1997-op18-chinoizecup-154-monday.html",
+      "player": "DOMENICO1997",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 12,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "13th-gefen-h-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/13th-gefen-h-op18-chinoizecup-155-tuesday.html",
+      "player": "Gefen H",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 13,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "15th-wiggi-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/15th-wiggi-op18-chinoizecup-155-tuesday.html",
+      "player": "Wiggi",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 15,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "20th-boris-l-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/20th-boris-l-op18-chinoizecup-155-tuesday.html",
+      "player": "Boris L",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 20,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "26th-rodolfos-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/26th-rodolfos-op18-chinoizecup-155-tuesday.html",
+      "player": "Rodolfos",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 26,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "27th-tommy-n-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/27th-tommy-n-op18-chinoizecup-155-tuesday.html",
+      "player": "Tommy N",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 27,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
+      "format": ""
+    },
+    {
+      "slug": "31st-domenico1997-op18-chinoizecup-155-tuesday",
+      "href": "/decklists/st38-crocodile/31st-domenico1997-op18-chinoizecup-155-tuesday.html",
+      "player": "DOMENICO1997",
+      "tournament": "[OP18] ChinoizeCup #155 TUESDAY",
+      "placing": 31,
+      "date": "2026-12-29",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbe7a5f0cd3586df61d45/standings",
       "format": ""
     }
   ]

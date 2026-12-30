@@ -25,19 +25,36 @@ UA = "OnePieceDecklists/1.0 (+https://onepiecedecklists.com; public OPTCG list s
 UNTIL = date.today().isoformat()
 SINCE = (date.today() - timedelta(days=7)).isoformat()
 PER_LEADER = 10
-# Homepage pie order, excluding Other.
-TOP_IDS = (
-    "OP09-042",  # Buggy
+# Homepage pie order, excluding Other. Read at runtime from data/home-meta.json.
+FALLBACK_TOP_IDS = (
     "OP18-021",  # Franky
     "ST38-001",  # ST38 Crocodile
+    "OP09-042",  # Buggy
     "OP18-060",  # Saint Gunko
     "EB05-010",  # Nico Robin
-    "OP14-001",  # Trafalgar Law
     "OP13-004",  # Sabo
+    "ST30-001",  # Luffy & Ace
+    "OP14-001",  # Trafalgar Law
     "OP18-079",  # Spandam
     "OP13-001",  # RG Luffy
-    "ST30-001",  # Luffy & Ace
 )
+
+
+def load_top_ids() -> tuple[str, ...]:
+    path = ROOT / "data/home-meta.json"
+    if path.exists():
+        data = json.loads(path.read_text())
+        ids = tuple(
+            row["id"]
+            for row in data.get("pie") or []
+            if row.get("id") and row.get("name") != "Other"
+        )
+        if len(ids) >= 10:
+            return ids[:10]
+    return FALLBACK_TOP_IDS
+
+
+TOP_IDS = load_top_ids()
 TOP_SET = set(TOP_IDS)
 OPDECK_HUBS = (
     "https://opdeckguide.com/tournaments-decklists/",
@@ -101,7 +118,25 @@ def date_from_opdeck_slug(slug_tail: str, opdeck) -> str:
     return f"2026-{month:02d}-{day:02d}"
 
 
-def keep_item(item: dict, per: dict[str, int]) -> bool:
+EXISTING_KEYS: set[tuple[str, str, str]] = set()
+
+
+def load_existing_keys(gen) -> None:
+    EXISTING_KEYS.clear()
+    for name in ("data/tournament-decks.json", "data/community-decks.json"):
+        path = ROOT / name
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text())
+        for lid, rows in data.items():
+            for row in rows or []:
+                player = gen.slugify(row.get("player") or "")
+                day = (row.get("date") or "")[:10]
+                if player and day:
+                    EXISTING_KEYS.add((lid, player, day))
+
+
+def keep_item(item: dict, per: dict[str, int], gen=None) -> bool:
     lid = item.get("leader") or ""
     if lid not in TOP_SET:
         return False
@@ -110,16 +145,25 @@ def keep_item(item: dict, per: dict[str, int]) -> bool:
     day = (item.get("date") or "")[:10]
     if not in_window(day):
         return False
+    if gen is not None:
+        player = gen.slugify(item.get("player") or "")
+        if player and (lid, player, day) in EXISTING_KEYS:
+            return False
     return True
 
 
-def add_item(found: list[dict], item: dict, seen: set[str], per: dict[str, int], commsrc) -> bool:
-    if not keep_item(item, per):
+def add_item(found: list[dict], item: dict, seen: set[str], per: dict[str, int], commsrc, gen=None) -> bool:
+    if not keep_item(item, per, gen):
         return False
     before = len(found)
     commsrc.record(found, item, seen)
     if len(found) > before:
         per[item["leader"]] += 1
+        if gen is not None:
+            player = gen.slugify(item.get("player") or "")
+            day = (item.get("date") or "")[:10]
+            if player and day:
+                EXISTING_KEYS.add((item["leader"], player, day))
         return True
     return False
 
@@ -187,7 +231,7 @@ def collect_opdeck(gen, commsrc, opdeck, found, seen, per) -> None:
             "cards": sum(n for cid, n in counts.items() if cid != lid),
             "date": day,
         }
-        add_item(found, item, seen, per, commsrc)
+        add_item(found, item, seen, per, commsrc, gen)
 
 
 def collect_optcg(gen, commsrc, optcggg, found, seen, per) -> None:
@@ -262,7 +306,7 @@ def collect_optcg(gen, commsrc, optcggg, found, seen, per) -> None:
                     "cards": sum(n for cid, n in counts.items() if cid != lid),
                     "date": day,
                 }
-                if add_item(found, item, seen, per, commsrc):
+                if add_item(found, item, seen, per, commsrc, gen):
                     seen_keys.add(key)
                     seen_urls.add(source_url)
                 time.sleep(0.08)
@@ -318,7 +362,7 @@ def collect_portal(gen, commsrc, portal, found, seen, per) -> None:
             "cards": sum(n for cid, n in counts.items() if cid != lid),
             "date": day,
         }
-        if add_item(found, item, seen, per, commsrc):
+        if add_item(found, item, seen, per, commsrc, gen):
             known.add(url.rstrip("/"))
         time.sleep(0.12)
 
@@ -349,7 +393,7 @@ def collect_opdb(gen, commsrc, opdb, found, seen, per) -> None:
         time.sleep(0.12)
         if not item:
             continue
-        add_item(found, item, seen, per, commsrc)
+        add_item(found, item, seen, per, commsrc, gen)
 
 
 def list_rels(found: list[dict], gen, before: dict, index: dict) -> list[str]:
@@ -438,6 +482,7 @@ def main() -> None:
 
     print("=== top 10 last week", SINCE, "to", UNTIL, "cap", PER_LEADER, "===", flush=True)
     print("leaders", [(lid, by_id[lid]["name"]) for lid in TOP_IDS], flush=True)
+    load_existing_keys(gen)
 
     per: dict[str, int] = defaultdict(int)
     found: list[dict] = []
@@ -504,6 +549,9 @@ def main() -> None:
         "pages": rels,
     }
     (ROOT / "data/top10-last-week-summary.json").write_text(
+        json.dumps(summary, indent=2, ensure_ascii=False) + "\n"
+    )
+    (ROOT / f"data/top10-last-week-{UNTIL}-summary.json").write_text(
         json.dumps(summary, indent=2, ensure_ascii=False) + "\n"
     )
     print("top10 last week", json.dumps({"hosted": len(rels), "per_leader": summary["per_leader"]}), flush=True)
