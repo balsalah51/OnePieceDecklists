@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-30",
   "format": "EXTRA",
-  "list_count": 615,
+  "list_count": 618,
   "leaders": [
     {
       "id": "OP13-001",
@@ -149,16 +149,16 @@
       "color": "color-purple",
       "color_label": "Purple",
       "tier": "A",
-      "score": 11.28,
+      "score": 11.64,
       "sources": 1,
       "votes": {
         "A": 1
       },
-      "lists": 24,
+      "lists": 27,
       "wins": 0,
       "top8": 6,
       "top4": 2,
-      "recent_lists": 24,
+      "recent_lists": 27,
       "recent_wins": 0,
       "recent_top8": 6,
       "community": 0,
