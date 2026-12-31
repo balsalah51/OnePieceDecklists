@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "recent_from": "2026-11-01",
   "source_count": 25,
   "leaders": [
@@ -736,6 +736,31 @@
       "best": 1
     },
     {
+      "id": "OP13-002",
+      "name": "OP13 Ace",
+      "href": "/decklists/op13-ace.html",
+      "image": "/img/cards/OP13/OP13-002.webp",
+      "color": "color-red-blue",
+      "color_label": "Red/Blue",
+      "tier": "C",
+      "score": 3.03,
+      "sources": 4,
+      "votes": {
+        "D": 1,
+        "A": 1,
+        "C": 2
+      },
+      "lists": 90,
+      "wins": 9,
+      "top8": 64,
+      "top4": 35,
+      "recent_lists": 3,
+      "recent_wins": 0,
+      "recent_top8": 0,
+      "community": 17,
+      "best": 1
+    },
+    {
       "id": "OP12-040",
       "name": "Kuzan",
       "href": "/decklists/kuzan.html",
@@ -966,31 +991,6 @@
       "recent_top8": 0,
       "community": 0,
       "best": 20
-    },
-    {
-      "id": "OP13-002",
-      "name": "OP13 Ace",
-      "href": "/decklists/op13-ace.html",
-      "image": "/img/cards/OP13/OP13-002.webp",
-      "color": "color-red-blue",
-      "color_label": "Red/Blue",
-      "tier": "D",
-      "score": 2.28,
-      "sources": 4,
-      "votes": {
-        "D": 2,
-        "A": 1,
-        "C": 1
-      },
-      "lists": 70,
-      "wins": 9,
-      "top8": 50,
-      "top4": 35,
-      "recent_lists": 1,
-      "recent_wins": 0,
-      "recent_top8": 0,
-      "community": 17,
-      "best": 1
     },
     {
       "id": "OP15-002",
@@ -1621,7 +1621,7 @@
         "OP16-001": "C",
         "OP15-058": "A",
         "OP13-079": "C",
-        "OP13-002": "D",
+        "OP13-002": "C",
         "OP16-022": "C",
         "OP16-080": "C",
         "OP12-061": "B",

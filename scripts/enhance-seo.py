@@ -999,6 +999,7 @@ def search_catalog(index: dict) -> tuple[list[dict], list[dict]]:
     pages.append({"kind": "page", "title": "Guides", "note": "Topics and characters", "href": "/guides/", "q": "guides one piece tcg optcg"})
     pages.append({"kind": "page", "title": "Sunday newsletter", "note": "Weekly hosted-list brief", "href": "/newsletter.html", "q": "newsletter sunday brief gunko pie tier hosted lists optcg"})
     pages.append({"kind": "page", "title": "Red Ace Alts", "note": "Card pictures, prices, and alt price history", "href": "/red-ace-alts.html", "q": "red ace alts portgas d ace prices parallel manga"})
+    pages.append({"kind": "page", "title": "UR Ace Alts", "note": "Card pictures, prices, and alt price history", "href": "/ur-ace-alts.html", "q": "ur ace alts op13 portgas d ace red blue prices parallel manga"})
     pages.append({"kind": "page", "title": "Gunko Alts", "note": "Card pictures, prices, and alt price history", "href": "/gunko-alts.html", "q": "gunko alts saint gunko prices parallel manga"})
     pages.append({"kind": "page", "title": "Karoo Alts", "note": "Card pictures, prices, and alt price history", "href": "/karoo-alts.html", "q": "karoo alts prices parallel"})
     pages.append({"kind": "page", "title": "Enel Alts", "note": "Card pictures, prices, and alt price history", "href": "/enel-alts.html", "q": "enel penel alts prices parallel"})
