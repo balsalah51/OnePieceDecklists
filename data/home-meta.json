@@ -7,13 +7,13 @@
       "count": 39
     },
     {
-      "id": "OP18-021",
-      "name": "Franky",
-      "count": 25
-    },
-    {
       "id": "ST30-001",
       "name": "Luffy & Ace",
+      "count": 24
+    },
+    {
+      "id": "OP18-021",
+      "name": "Franky",
       "count": 24
     },
     {
@@ -34,80 +34,80 @@
     {
       "id": "OP18-060",
       "name": "Saint Gunko",
-      "count": 15
+      "count": 13
     },
     {
       "id": "OP18-079",
       "name": "Spandam",
-      "count": 11
-    },
-    {
-      "id": "OP17-039",
-      "name": "Rocks D. Xebec",
       "count": 10
     },
     {
       "id": "OP13-004",
       "name": "Sabo",
       "count": 9
+    },
+    {
+      "id": "OP17-039",
+      "name": "Rocks D. Xebec",
+      "count": 9
     }
   ],
   "set": "OP18",
-  "pie_lists": 309,
+  "pie_lists": 314,
   "pie": [
-    {
-      "id": "OP18-021",
-      "name": "Franky",
-      "count": 52,
-      "pct": 16.8
-    },
     {
       "id": "ST38-001",
       "name": "ST38 Crocodile",
       "count": 51,
-      "pct": 16.5
+      "pct": 16.2
+    },
+    {
+      "id": "OP18-021",
+      "name": "Franky",
+      "count": 50,
+      "pct": 15.9
     },
     {
       "id": "OP09-042",
       "name": "Buggy",
-      "count": 48,
-      "pct": 15.5
-    },
-    {
-      "id": "EB05-010",
-      "name": "Nico Robin",
-      "count": 29,
-      "pct": 9.4
+      "count": 43,
+      "pct": 13.7
     },
     {
       "id": "ST30-001",
       "name": "Luffy & Ace",
-      "count": 27,
-      "pct": 8.7
+      "count": 32,
+      "pct": 10.2
+    },
+    {
+      "id": "EB05-010",
+      "name": "Nico Robin",
+      "count": 26,
+      "pct": 8.3
     },
     {
       "id": "OP18-060",
       "name": "Saint Gunko",
       "count": 25,
-      "pct": 8.1
-    },
-    {
-      "id": "OP14-001",
-      "name": "Trafalgar Law",
-      "count": 19,
-      "pct": 6.1
+      "pct": 8.0
     },
     {
       "id": "OP18-079",
       "name": "Spandam",
-      "count": 19,
-      "pct": 6.1
+      "count": 25,
+      "pct": 8.0
     },
     {
       "id": "OP13-004",
       "name": "Sabo",
       "count": 19,
       "pct": 6.1
+    },
+    {
+      "id": "OP14-001",
+      "name": "Trafalgar Law",
+      "count": 18,
+      "pct": 5.7
     },
     {
       "id": "OP13-001",
@@ -118,8 +118,8 @@
     {
       "id": "",
       "name": "Other",
-      "count": 11,
-      "pct": 3.6
+      "count": 16,
+      "pct": 5.1
     }
   ],
   "hole": {

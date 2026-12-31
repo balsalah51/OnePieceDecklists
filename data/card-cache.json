@@ -24671,5 +24671,37 @@
     "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-088_EN.webp",
     "source": "https://onepiece.limitlesstcg.com/cards/OP09-088",
     "tcgplayer_id": 597029
+  },
+  "EB03-002": {
+    "id": "EB03-002",
+    "name": "Ain",
+    "category": "Character",
+    "color": "Red",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "+2000",
+    "attribute": "Special",
+    "types": "FILM/Neo Navy",
+    "effect": "",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB03/EB03-002_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/EB03-002",
+    "tcgplayer_id": 672741
+  },
+  "OP07-014": {
+    "id": "OP07-014",
+    "name": "Moda",
+    "category": "Character",
+    "color": "Red",
+    "life": null,
+    "cost": "1",
+    "power": "0",
+    "counter": "+2000",
+    "attribute": "Wisdom",
+    "types": "Lulucia Kingdom",
+    "effect": "[Your Turn] [On Play] Up to 1 of your [Portgas.D.Ace] cards gains +2000 power during this turn.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-014_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP07-014",
+    "tcgplayer_id": 545793
   }
 }

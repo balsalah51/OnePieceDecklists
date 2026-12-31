@@ -30874,6 +30874,226 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2262b10b0fde77631df216/standings",
       "format": ""
+    },
+    {
+      "slug": "1st-izidab-op18-chinoizecup-154-monday",
+      "href": "/decklists/enel/1st-izidab-op18-chinoizecup-154-monday.html",
+      "player": "izidab",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 1,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "8th-wakkaftw-op18-chinoizecup-153-wednesday",
+      "href": "/decklists/enel/8th-wakkaftw-op18-chinoizecup-153-wednesday.html",
+      "player": "WakkaFTW",
+      "tournament": "[OP18] ChinoizeCup #153 WEDNESDAY",
+      "placing": 8,
+      "date": "2026-12-23",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
+      "format": ""
+    },
+    {
+      "slug": "9th-blue-tcg-ger-dressrosa-tournament-op15-remote",
+      "href": "/decklists/enel/9th-blue-tcg-ger-dressrosa-tournament-op15-remote.html",
+      "player": "Blue_TCG",
+      "tournament": "[GER] Dressrosa Tournament - OP15 -Remote",
+      "placing": 9,
+      "date": "2026-04-13",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69c5acefd478313a15a33842/standings",
+      "format": ""
+    },
+    {
+      "slug": "9th-kalil-lanfredi-phoenix-la-plata-one-piece-3",
+      "href": "/decklists/enel/9th-kalil-lanfredi-phoenix-la-plata-one-piece-3.html",
+      "player": "Kalil Lanfredi",
+      "tournament": "PHOENIX LA PLATA ONE PIECE 3°",
+      "placing": 9,
+      "date": "2026-05-07",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69fbcf47e23aab068aadcd73/standings",
+      "format": ""
+    },
+    {
+      "slug": "9th-rhaexo-ger-dressrosa-tournament-extra-battle",
+      "href": "/decklists/enel/9th-rhaexo-ger-dressrosa-tournament-extra-battle.html",
+      "player": "Rhaexo",
+      "tournament": "[GER] Dressrosa Tournament-EXTRA Battle!",
+      "placing": 9,
+      "date": "2026-05-18",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a0ac87fdfbdf089cbbdc8e1/standings",
+      "format": "EXTRA"
+    },
+    {
+      "slug": "9th-rhaexo-ger-dressrosa-tournament-op15-remote",
+      "href": "/decklists/enel/9th-rhaexo-ger-dressrosa-tournament-op15-remote.html",
+      "player": "Rhaexo",
+      "tournament": "[GER] Dressrosa Tournament - OP15 -Remote",
+      "placing": 9,
+      "date": "2026-04-16",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69c5ad1836f5b5c303dbe3c4/standings",
+      "format": ""
+    },
+    {
+      "slug": "9th-beton1996-ger-dressrosa-tournament-extra-battle",
+      "href": "/decklists/enel/9th-beton1996-ger-dressrosa-tournament-extra-battle.html",
+      "player": "Beton1996",
+      "tournament": "[GER] Dressrosa Tournament - EXTRA Battle!",
+      "placing": 9,
+      "date": "2026-05-14",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69f706904f71d664893eb3f1/standings",
+      "format": "EXTRA"
+    },
+    {
+      "slug": "9th-rhaexo-ger-dressrosa-tournament-op16",
+      "href": "/decklists/enel/9th-rhaexo-ger-dressrosa-tournament-op16.html",
+      "player": "Rhaexo",
+      "tournament": "[GER] Dressrosa Tournament, OP16",
+      "placing": 9,
+      "date": "2026-06-11",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a25c87756b11a587a94b9bb/standings",
+      "format": "CUSTOM"
+    },
+    {
+      "slug": "9th-kalil-lanfredi-liga-phoenix-2026-one-piece-mana-15",
+      "href": "/decklists/enel/9th-kalil-lanfredi-liga-phoenix-2026-one-piece-mana-15.html",
+      "player": "Kalil Lanfredi",
+      "tournament": "Liga Phoenix 2026 -  ONE PIECE - MANA 15°",
+      "placing": 9,
+      "date": "2026-04-21",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69e554d348d465883f718616/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-andres-siri-liga-phoenix-2026-one-piece-mana-18",
+      "href": "/decklists/enel/10th-andres-siri-liga-phoenix-2026-one-piece-mana-18.html",
+      "player": "Andres Siri",
+      "tournament": "Liga Phoenix 2026 -  ONE PIECE - MANA 18°",
+      "placing": 10,
+      "date": "2026-05-12",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a01dbec13f957d6d4b45a98/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-lykoi763-ger-dressrosa-tournament-extra-battle",
+      "href": "/decklists/enel/10th-lykoi763-ger-dressrosa-tournament-extra-battle.html",
+      "player": "Lykoi763",
+      "tournament": "[GER] Dressrosa Tournament-EXTRA Battle!",
+      "placing": 10,
+      "date": "2026-05-21",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a0ac8b8dfbdf089cbbdc8e2/standings",
+      "format": "EXTRA"
+    },
+    {
+      "slug": "10th-victor-a-versus-cup-picking",
+      "href": "/decklists/enel/10th-victor-a-versus-cup-picking.html",
+      "player": "Victor A",
+      "tournament": "Versus Cup Picking",
+      "placing": 10,
+      "date": "2026-05-14",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69eb68ab48d465883f71ba66/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-kalil-lanfredi-phoenix-la-plata-one-piece-1",
+      "href": "/decklists/enel/10th-kalil-lanfredi-phoenix-la-plata-one-piece-1.html",
+      "player": "Kalil Lanfredi",
+      "tournament": "PHOENIX LA PLATA ONE PIECE 1°",
+      "placing": 10,
+      "date": "2026-04-23",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69e9243178b359b789d69884/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-javier-ludue-a-liga-phoenix-2026-one-piece-mana-19",
+      "href": "/decklists/enel/10th-javier-ludue-a-liga-phoenix-2026-one-piece-mana-19.html",
+      "player": "Javier Ludueña",
+      "tournament": "Liga Phoenix 2026 -  ONE PIECE - MANA 19°",
+      "placing": 10,
+      "date": "2026-05-19",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a0b8c7113f957d6d4b4b055/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-beton1996-ger-dressrosa-tournament-op15-remote",
+      "href": "/decklists/enel/10th-beton1996-ger-dressrosa-tournament-op15-remote.html",
+      "player": "Beton1996",
+      "tournament": "[GER] Dressrosa Tournament - OP15 -Remote",
+      "placing": 10,
+      "date": "2026-04-16",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69c5ad1836f5b5c303dbe3c4/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-onislash21-versus-cup-picking",
+      "href": "/decklists/enel/10th-onislash21-versus-cup-picking.html",
+      "player": "OniSlash21",
+      "tournament": "Versus Cup Picking",
+      "placing": 10,
+      "date": "2026-04-09",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69cec6a036f5b5c303dc525c/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-argal-portutorneo-one-piece-2026",
+      "href": "/decklists/enel/11th-argal-portutorneo-one-piece-2026.html",
+      "player": "Argal",
+      "tournament": "PortuTorneo One Piece 2026",
+      "placing": 11,
+      "date": "2026-05-30",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69cfba6f0e548b5c2fbe187a/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-lordrafa-versus-cup-picking",
+      "href": "/decklists/enel/11th-lordrafa-versus-cup-picking.html",
+      "player": "lordRafa",
+      "tournament": "Versus Cup Picking",
+      "placing": 11,
+      "date": "2026-04-30",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69ea753178b359b789d6a4a3/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-matias-aguilera-phoenix-la-plata-one-piece-1",
+      "href": "/decklists/enel/11th-matias-aguilera-phoenix-la-plata-one-piece-1.html",
+      "player": "Matias Aguilera",
+      "tournament": "PHOENIX LA PLATA ONE PIECE 1°",
+      "placing": 11,
+      "date": "2026-04-23",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/69e9243178b359b789d69884/standings",
+      "format": ""
+    },
+    {
+      "slug": "11th-javier-ludue-a-liga-phoenix-2026-one-piece-mana-21",
+      "href": "/decklists/enel/11th-javier-ludue-a-liga-phoenix-2026-one-piece-mana-21.html",
+      "player": "Javier Ludueña",
+      "tournament": "Liga Phoenix 2026 -  ONE PIECE - MANA 21°",
+      "placing": 11,
+      "date": "2026-06-02",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a1e074f47f3797bf6ba95fc/standings",
+      "format": ""
     }
   ],
   "OP11-062": [
@@ -62478,6 +62698,50 @@
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
       "format": ""
+    },
+    {
+      "slug": "81st-prootipie-op18-chinoizecup-154-monday",
+      "href": "/decklists/luffy-ace/81st-prootipie-op18-chinoizecup-154-monday.html",
+      "player": "prootipie",
+      "tournament": "[OP18] ChinoizeCup #154 MONDAY",
+      "placing": 81,
+      "date": "2026-12-28",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2bbdc1ef9304f9b97ac3bb/standings",
+      "format": ""
+    },
+    {
+      "slug": "6th-dave2358-versus-cup",
+      "href": "/decklists/luffy-ace/6th-dave2358-versus-cup.html",
+      "player": "Dave2358",
+      "tournament": "Versus Cup",
+      "placing": 6,
+      "date": "2026-06-11",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a26bc5c47f3797bf6baf0c0/standings",
+      "format": ""
+    },
+    {
+      "slug": "7th-fsm-genda-true-fans-tournament",
+      "href": "/decklists/luffy-ace/7th-fsm-genda-true-fans-tournament.html",
+      "player": "FSM_Genda",
+      "tournament": "True Fans Tournament",
+      "placing": 7,
+      "date": "2026-06-14",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a13522e8c163b8097996886/standings",
+      "format": ""
+    },
+    {
+      "slug": "10th-rahegon-versus-cup",
+      "href": "/decklists/luffy-ace/10th-rahegon-versus-cup.html",
+      "player": "rahegon",
+      "tournament": "Versus Cup",
+      "placing": 10,
+      "date": "2026-06-11",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6a26bc5c47f3797bf6baf0c0/standings",
+      "format": ""
     }
   ],
   "OP13-100": [
@@ -65842,6 +66106,50 @@
       "date": "2026-11-25",
       "kind": "tournament",
       "source_url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/standings",
+      "format": ""
+    },
+    {
+      "slug": "71st-vanitasaequitas-op18-chinoizecup-152-tuesday",
+      "href": "/decklists/karoo/71st-vanitasaequitas-op18-chinoizecup-152-tuesday.html",
+      "player": "vanitasaequitas",
+      "tournament": "[OP18] ChinoizeCup #152 TUESDAY",
+      "placing": 71,
+      "date": "2026-12-22",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
+      "format": ""
+    },
+    {
+      "slug": "31st-murc-op18-chinoizecup-152-tuesday",
+      "href": "/decklists/karoo/31st-murc-op18-chinoizecup-152-tuesday.html",
+      "player": "Murc",
+      "tournament": "[OP18] ChinoizeCup #152 TUESDAY",
+      "placing": 31,
+      "date": "2026-12-22",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b2262f70b0fde77631df218/standings",
+      "format": ""
+    },
+    {
+      "slug": "34th-aarn0ud-op18-chinoizecup-153-wednesday",
+      "href": "/decklists/karoo/34th-aarn0ud-op18-chinoizecup-153-wednesday.html",
+      "player": "Aarn0ud",
+      "tournament": "[OP18] ChinoizeCup #153 WEDNESDAY",
+      "placing": 34,
+      "date": "2026-12-23",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
+      "format": ""
+    },
+    {
+      "slug": "38th-skepasg-op18-chinoizecup-153-wednesday",
+      "href": "/decklists/karoo/38th-skepasg-op18-chinoizecup-153-wednesday.html",
+      "player": "Skepasg",
+      "tournament": "[OP18] ChinoizeCup #153 WEDNESDAY",
+      "placing": 38,
+      "date": "2026-12-23",
+      "kind": "tournament",
+      "source_url": "https://play.limitlesstcg.com/tournament/6b226327d3a8bbad6366af72/standings",
       "format": ""
     }
   ],

@@ -46,7 +46,7 @@
       "recent_lists": 69,
       "recent_wins": 4,
       "recent_top8": 13,
-      "community": 41,
+      "community": 61,
       "best": 1
     },
     {
@@ -138,13 +138,13 @@
         "B": 2,
         "S": 3
       },
-      "lists": 342,
-      "wins": 17,
-      "top8": 187,
-      "top4": 88,
-      "recent_lists": 20,
-      "recent_wins": 0,
-      "recent_top8": 8,
+      "lists": 362,
+      "wins": 18,
+      "top8": 189,
+      "top4": 89,
+      "recent_lists": 22,
+      "recent_wins": 1,
+      "recent_top8": 10,
       "community": 196,
       "best": 1
     },
@@ -170,7 +170,7 @@
       "recent_lists": 2,
       "recent_wins": 0,
       "recent_top8": 1,
-      "community": 64,
+      "community": 84,
       "best": 1
     },
     {
@@ -385,14 +385,14 @@
         "S": 2,
         "A": 1
       },
-      "lists": 286,
+      "lists": 290,
       "wins": 13,
-      "top8": 64,
+      "top8": 66,
       "top4": 38,
-      "recent_lists": 41,
+      "recent_lists": 42,
       "recent_wins": 3,
       "recent_top8": 9,
-      "community": 71,
+      "community": 87,
       "best": 1
     },
     {
@@ -561,7 +561,7 @@
       "recent_lists": 33,
       "recent_wins": 0,
       "recent_top8": 3,
-      "community": 16,
+      "community": 36,
       "best": 2
     },
     {
@@ -865,14 +865,14 @@
       "votes": {
         "C": 1
       },
-      "lists": 7,
+      "lists": 11,
       "wins": 0,
       "top8": 0,
       "top4": 0,
-      "recent_lists": 7,
+      "recent_lists": 11,
       "recent_wins": 0,
       "recent_top8": 0,
-      "community": 0,
+      "community": 3,
       "best": 31
     },
     {
