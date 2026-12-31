@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Host new complete public lists for the alt-page leaders.
 
-Leaders: Red Ace (OP16-001), Saint Gunko, Karoo, Enel (OP15-058), Spandam,
-and Luffy & Ace. Only writes 1 hosted leader + 50 cards with no bans.
+Leaders: Red Ace (OP16-001), UR Ace (OP13-002), Saint Gunko, Karoo,
+Enel (OP15-058), Spandam, and Luffy & Ace. Only writes 1 hosted leader
++ 50 cards with no bans.
 Does not invent cards or wipe existing pages.
 """
 
@@ -10,6 +11,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -17,6 +19,7 @@ ROOT = Path("/workspace")
 SITE = "https://onepiecedecklists.com"
 LEADER_IDS = (
     "OP16-001",  # Red Ace
+    "OP13-002",  # UR Ace
     "OP18-060",  # Saint Gunko
     "OP18-001",  # Karoo
     "OP15-058",  # Enel
@@ -37,6 +40,7 @@ OPDECK_HUBS = (
 OPDB_LEADER_PAGES = (
     "https://onepiecedb.io/deck-search?sort=Newest",
     "https://onepiecedb.io/category/leader/portgas-d-ace-op16-001",
+    "https://onepiecedb.io/category/leader/portgas-d-ace-op13-002",
     "https://onepiecedb.io/category/leader/saint-gunko-op18-060",
     "https://onepiecedb.io/category/leader/karoo-op18-001",
     "https://onepiecedb.io/category/leader/enel-op15-058",
@@ -69,35 +73,42 @@ def main() -> None:
     op18lists = load("op18lists", "/workspace/scripts/build-op18-lists.py")
     egbbuild = load("egbbuild", "/workspace/scripts/build-egb.py")
 
+    leader_ids = tuple(sys.argv[1:]) or LEADER_IDS
+    unknown = [lid for lid in leader_ids if lid not in LEADER_IDS]
+    if unknown:
+        raise SystemExit(f"unknown alt leaders: {unknown}")
+
     until = date.today().isoformat()
     ing.SINCE = SINCE
     ing.UNTIL = until
     ing.PER_LEADER = PER_LEADER
-    ing.TOP_IDS = LEADER_IDS
-    ing.TOP_SET = set(LEADER_IDS)
+    ing.TOP_IDS = leader_ids
+    ing.TOP_SET = set(leader_ids)
     ing.OPDECK_HUBS = OPDECK_HUBS
     ing.OPDB_LEADER_PAGES = OPDB_LEADER_PAGES
 
     by_id = {L["id"]: L for L in gen.LEADERS}
-    missing = [lid for lid in LEADER_IDS if lid not in by_id]
+    missing = [lid for lid in leader_ids if lid not in by_id]
     if missing:
         raise SystemExit(f"missing hosted leaders: {missing}")
 
     print("=== pull alt leaders", SINCE, "to", until, "cap", PER_LEADER, "===", flush=True)
-    print("leaders", [(lid, by_id[lid]["name"]) for lid in LEADER_IDS], flush=True)
+    print("leaders", [(lid, by_id[lid]["name"]) for lid in leader_ids], flush=True)
     ing.load_existing_keys(gen)
 
-    per: dict[str, int] = {lid: 0 for lid in LEADER_IDS}
+    per: dict[str, int] = {lid: 0 for lid in leader_ids}
     found: list[dict] = []
     seen: set[str] = set()
 
     print("=== Limitless ===", flush=True)
     index = more.load_index()
-    before = {lid: len(index.get(lid) or []) for lid in LEADER_IDS}
+    before = {lid: len(rows or []) for lid, rows in index.items()}
+    for lid in leader_ids:
+        before.setdefault(lid, 0)
     index = more.fetch_more(
         index,
         pages=16,
-        only_ids=set(LEADER_IDS),
+        only_ids=set(leader_ids),
         extra_limit=PER_LEADER,
         per_event=999,
         since=SINCE,
@@ -105,8 +116,8 @@ def main() -> None:
         require_legal=True,
     )
     more.save_index(index)
-    after = {lid: len(index.get(lid) or []) for lid in LEADER_IDS}
-    for lid in LEADER_IDS:
+    after = {lid: len(index.get(lid) or []) for lid in leader_ids}
+    for lid in leader_ids:
         gained = after[lid] - before[lid]
         if gained:
             per[lid] += gained
@@ -120,7 +131,7 @@ def main() -> None:
     if found:
         commsrc.write_lists(found)
 
-    changed = {lid for lid in LEADER_IDS if after[lid] > before[lid]}
+    changed = {lid for lid in leader_ids if after[lid] > before[lid]}
     changed |= {item.get("leader") for item in found if item.get("leader")}
     changed.discard(None)
 
@@ -144,9 +155,9 @@ def main() -> None:
     summary = {
         "window": {"since": SINCE, "until": until},
         "per_leader_cap": PER_LEADER,
-        "leaders": list(LEADER_IDS),
+        "leaders": list(leader_ids),
         "community": len(found),
-        "limitless": {lid: after[lid] - before[lid] for lid in LEADER_IDS},
+        "limitless": {lid: after[lid] - before[lid] for lid in leader_ids},
         "per_leader": per,
         "changed_leaders": sorted(changed),
         "pages": rels,

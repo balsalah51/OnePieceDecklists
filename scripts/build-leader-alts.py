@@ -12,6 +12,7 @@ import html
 import importlib.util
 import json
 import re
+import sys
 import threading
 import time
 import urllib.error
@@ -46,6 +47,16 @@ LEADERS = (
         "hub": "/decklists/portgas-d-ace.html",
         "dir": "decklists/portgas-d-ace",
         "note": "OP16 Portgas D. Ace",
+    },
+    {
+        "id": "OP13-002",
+        "key": "op13-ace",
+        "name": "UR Ace",
+        "page_title": "UR Ace Alts",
+        "file": "ur-ace-alts.html",
+        "hub": "/decklists/op13-ace.html",
+        "dir": "decklists/op13-ace",
+        "note": "OP13 Portgas D. Ace",
     },
     {
         "id": "OP18-060",
@@ -519,6 +530,23 @@ def stamp_hub(leader: dict) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def refresh_nav() -> None:
+    for leader in LEADERS:
+        path = ROOT / leader["file"]
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        updated = re.sub(
+            r'(<div class="stat-row alt-page-nav">\s*).*?(\s*</div>)',
+            rf"\1{nav_links(leader['file'])}\2",
+            text,
+            count=1,
+            flags=re.S,
+        )
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+
+
 def update_sitemap() -> None:
     today = date.today().isoformat()
     core_path = ROOT / "sitemap-core.xml"
@@ -557,10 +585,14 @@ def main() -> None:
     dates = index_dates()
     price_cache = load_json(CACHE_PATH, {})
     fetched = date.today().isoformat()
+    only_ids = set(sys.argv[1:])
+    leaders = [leader for leader in LEADERS if not only_ids or leader["id"] in only_ids]
+    if only_ids and len(leaders) != len(only_ids):
+        raise SystemExit(f"unknown alt leaders: {sorted(only_ids - {L['id'] for L in LEADERS})}")
 
     needed: set[str] = set()
     selected: dict[str, list[dict]] = {}
-    for leader in LEADERS:
+    for leader in leaders:
         lists = recent_lists(leader, dates)
         selected[leader["id"]] = lists
         for row in lists:
@@ -609,8 +641,9 @@ def main() -> None:
 
     CACHE_PATH.write_text(json.dumps(price_cache, indent=2, sort_keys=True) + "\n")
 
-    pages = {}
-    for leader in LEADERS:
+    existing = load_json(DATA_PATH, {})
+    pages = dict(existing.get("leaders") or {})
+    for leader in leaders:
         lists = selected[leader["id"]]
         counts: dict[str, int] = {}
         copies: dict[str, int] = {}
@@ -649,6 +682,7 @@ def main() -> None:
         print("wrote", leader["file"], "cards", len(cards), flush=True)
 
     DATA_PATH.write_text(json.dumps({"fetched": fetched, "leaders": pages}, indent=2, ensure_ascii=False) + "\n")
+    refresh_nav()
     update_sitemap()
     print("leader alts done", flush=True)
 

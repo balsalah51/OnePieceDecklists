@@ -24703,5 +24703,21 @@
     "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-014_EN.webp",
     "source": "https://onepiece.limitlesstcg.com/cards/OP07-014",
     "tcgplayer_id": 545793
+  },
+  "OP13-047": {
+    "id": "OP13-047",
+    "name": "Fossa",
+    "category": "Character",
+    "color": "Blue",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "+1000",
+    "attribute": "Slash",
+    "types": "Whitebeard Pirates",
+    "effect": "If your Character with a type including \"Whitebeard Pirates\" would be K.O.'d by your opponent's effect, you may trash this Character instead.",
+    "image": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP13/OP13-047_EN.webp",
+    "source": "https://onepiece.limitlesstcg.com/cards/OP13-047",
+    "tcgplayer_id": 657306
   }
 }
